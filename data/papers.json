@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T04:56:27.194464+00:00",
-  "last_successful_collection": "2026-11-28T04:43:57.071603Z",
+  "generated_at": "2026-11-29T03:50:12.567245+00:00",
+  "last_successful_collection": "2026-11-29T03:44:04.172617Z",
   "mode": "live",
   "papers": [
     {
@@ -7140,6 +7140,72 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Serological response to extralabel use of parenteral rabies vaccines in 28 mammalian species.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-11-01",
+      "online_publication_date": "2026-07-08",
+      "publication_date_raw": "2026-Nov-01",
+      "doi": "10.2460/javma.26.04.0246",
+      "pmid": "42419365",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.04.0246",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42419365/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 다양한 포유류 종에 대해 extralabel parenteral rabies vaccination의 면역원성, 항체 지속성, 백신 접종 후 생존율 및 부스터 반응을 개와 비교하여 평가하였으며, 이는 임상에서 비표준 예방접종 관련 결정에 직접적인 근거를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "infectious_disease",
+        "internal_medicine"
+      ],
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "disease_or_topic": "rabies vaccination",
+      "study_design": "systematic_review",
+      "sample_size": 2630,
+      "sample_size_quote": "representing 2,630 animals from 28 species in 17 families",
+      "objective": "각기 다른 포유류 종에서 extralabel parenteral rabies vaccination 후 면역학적 반응 및 백신 효과의 지속 기간, 도전 실험 후 생존율, 그리고 부스터 접종에 따른 면역 반응을 평가하였다.",
+      "study_methods": "1980년부터 2025년까지의 문헌을 체계적으로 검색하여, extralabel parenteral rabies vaccination 후 혈청학적 반응 또는 도전 실험 결과를 보고한 연구를 포함하였다. 총 32편의 논문, 41개의 연구가 포함되어, 총 2,630마리 동물(28종, 17과)이 분석되었다. 각 연구에서 백신 종류, 접종 일정, 혈청 채취 시기, 항체 역가, 도전 실험 후 생존율 및 부스터 반응 데이터를 추출하였고, 무작위 효과 메타분석을 통해 포유류 과 별 및 전체 분석을 수행하였다.",
+      "one_sentence_summary": "이 체계적 문헌 검토는 28종 17과의 2,630마리 포유류를 대상으로 extralabel parenteral rabies vaccination 후 면역 반응과 생존율을 평가하였다. 주요 결과로는 접종 후 84.4%가 0.5 IU/mL 이상의 항체 역가를 달성하였고 6개월 이상 경과 후에는 63.7%가 역가를 유지했으며, 79마리 중 89.0%가 생존하였다. 부스터 접종에서도 89.1%가 적절한 항체 역가를 보였으나, Elephantidae와 Ursidae 과에서는 감소된 반응이 관찰되었다.",
+      "key_results": [
+        {
+          "result": "접종 후 84.4 ± 4.1%가 0.5 IU/mL 이상의 항체 역가를 달성하였다.",
+          "evidence_quote": "After primary vaccination, 84.4 ± 4.1% achieved titers ≥ 0.5 IU/mL"
+        },
+        {
+          "result": "6개월 이상 경과 후 63.7 ± 10.6%가 0.5 IU/mL 이상의 항체 역가를 유지하였다.",
+          "evidence_quote": "At ≥ 6 months, 63.7 ± 10.6% maintained titers ≥ 0.5 IU/mL"
+        },
+        {
+          "result": "79마리 백신 접종 동물 중 89.0 ± 9.8%가 rabies virus 도전 실험 후 생존하였다.",
+          "evidence_quote": "Among 79 vaccinated animals challenged with rabies virus, 89.0 ± 9.8% survived"
+        },
+        {
+          "result": "부스터 접종 후 275마리 중 89.1 ± 8.0%가 적절한 항체 역가를 보였지만, Elephantidae와 Ursidae 과에서는 반응이 감소하였다.",
+          "evidence_quote": "Booster vaccination produced adequate titers in 89.1 ± 8.0% of 275 animals, with reduced responses in the families Elephantidae and Ursidae"
+        }
+      ],
+      "authors_conclusion": "현대의 광견병 백신은 다양한 포유류 과에서 강력한 항체 반응을 유도하며, 야생에 서식하는 비가축 canid들도 가축 개와 유사한 면역 반응을 보인다. 이는 extralabel 접종 역시 생물학적 보호 효과가 있음을 뒷받침한다.",
+      "clinical_takeaway": "이 연구는 다양한 포유류 종을 포함하여 extralabel parenteral rabies vaccination이 충분한 항체 생성과 유지, 실제 바이러스 도전 후 생존율까지 개와 유사한 수준으로 보장됨을 보여준다. 이를 통해 비표준 용법의 광견병 예방접종도 적절한 면역 보호를 제공할 수 있음을 시사하며, 국내외에서 야생동물 및 비표준 종에 대한 예방접종 정책 수립에 근거로 활용될 수 있다. 다만 특정 과(예: Elephantidae, Ursidae)에서는 부스터 접종 후 면역 반응 감소가 관찰되어 해당 종에 적용 시 주의가 필요하다. 또한 대부분의 증거가 문헌 기반 메타분석 결과임을 고려하면, 임상적 개별 사례에서는 추가 평가가 필요할 수 있다.",
+      "limitations": [
+        "본 연구는 문헌 기반 체계적 리뷰로 임상적 무작위 대조 실험이 아니며, 연구 간 백신 종류, 접종 일정 및 평가 방법이 다양하여 이질성이 존재한다.",
+        "포유류 중 일부 과는 데이터가 제한적이며, 특히 Elephantidae와 Ursidae 과에서 부스터 반응 감소가 관찰되어 추가 연구가 필요하다.",
+        "다양한 종을 포함하고 있지만, 개 및 고양이 임상 적용에 한정된 직접적 연구는 상대적으로 적다.",
+        "초록 정보만으로는 연구별 구체적 방법론과 편향 위험 평가가 제한적이다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "포유류 다양한 과에서 extralabel parenteral rabies vaccination이 충분한 면역원성과 생존율을 입증하여, 임상 현장에서 비가축 동물 예방접종과 관련된 의사결정이나 정책 수립에 직접적으로 활용할 수 있는 강력한 증거를 제공한다.",
+      "id": "doi:10.2460/javma.26.04.0246",
+      "discovered_at": "2026-10-18 01:01:13.336150+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42419365/",
+      "summary_generated_at": "2026-11-29 03:49:21.557223+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Urolithiasis and crystalluria in dogs with primary portal vein hypoplasia: a retrospective study (2010-2023).",
       "journal": "Journal of Small Animal Practice",
       "journal_id": "jsap",
@@ -10215,6 +10281,144 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Identification of an F13A1 frameshift variant associated with factor XIII deficiency in a Coonhound dog with severe coagulopathy.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-05-04",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-May-04",
+      "doi": "10.1093/jvimsj/aalag093",
+      "pmid": "42184124",
+      "pmcid": "PMC13200534",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag093",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42184124/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 4개월령 Black and Tan Coonhound에서 발생한 심한 출혈증과 관련된 FXIII 결핍의 임상적 및 유전적 특성을 직접 평가하고 있어, 같은 품종 또는 유사 임상 양상을 가진 개를 진단 및 관리하는 데 직접적으로 적용할 수 있다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "factor XIII deficiency",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "Black and Tan Coonhound에서 자연발생적인 FXIII 결핍을 임상 및 유전학적으로 규명하는 것",
+      "study_methods": "4개월령 Black and Tan Coonhound가 지속 출혈, 혈전구성감소, 자발적 복강내 출혈 등을 동반하여 내원 후 표준 혈액 응고 검사, 혈소판 기능 검사, FXIII 활성도 검사 및 차세대 전장 유전체 분석을 시행하였다. 유전분석은 Illumina NovaSeq X 플랫폼에서 30배 커버리지로 시행하였으며, 3023개의 개 게놈과 대조하여 환자에서 독특하게 존재하는 변이를 탐색하고 후보 유전자(F13A1 및 F13B)를 중점적으로 분석하였다.",
+      "one_sentence_summary": "4개월령 Black and Tan Coonhound 한 마리에서 자발 출혈 및 수술 후 지속 출혈로 FXIII 결핍이 의심되어, 혈액 응고 검사 및 FXIII 활성 검사에서 기능적 결핍을 확인하였다. 이후 전장 유전체 시퀀싱을 통해 F13A1 유전자 exon 11에 프레임시프트 및 조기 종결 코돈을 암호화하는 c.1234_1239delinsTCAA 변이를 발견하였다. 이러한 유전적 변이는 이 증례에서 보고된 FXIII 결핍의 원인으로 추정되며, 추가 증례 발생 시 유전 진단과 검사를 가능하게 한다.",
+      "key_results": [
+        {
+          "result": "FXIII 활성도는 정상에 비해 5%로 매우 낮게 측정되어 기능적 결핍을 시사하였다.",
+          "evidence_quote": "Plasma FXIII activity measured by chromogenic assay was 5% relative to a pooled normal canine plasma standard assigned a value of 100%."
+        },
+        {
+          "result": "혈액 응고 검사상 자발 출혈과 지속 출혈을 보였으나 전통적인 응고 인자 결핍은 확인되지 않았다.",
+          "evidence_quote": "Results of coagulation screening tests and factor assays, however, ruled out specific coagulation factor or VWF deficiency as the cause of clinical signs."
+        },
+        {
+          "result": "환자의 F13A1 유전자에서 c.1234_1239delinsTCAA라는 프레임시프트를 일으키는 독특한 변이가 동형접합으로 발견되었다.",
+          "evidence_quote": "a private, homozygous variant (c.1234_1239delinsTCAA) was found in exon 11 of F13A1 that predicts a frameshift and premature stop codon"
+        },
+        {
+          "result": "환자는 출혈 경향이 심해 수술 후 과다 출혈과 자발적 혈종 등이 반복적으로 발생하였고, 신선동결혈장 및 항섬유소 용해제로 치료하였다.",
+          "evidence_quote": "excessive postoperative bleeding at the incision site that was treated with a transfusion of fresh-frozen plasma (FFP) and the administration of ε-aminocaproic acid (ε-ACA"
+        },
+        {
+          "result": "유전체 분석 결과, 환자 개에서만 존재하는 79개의 단백질 변이를 초래하는 변이가 확인되었으며, 그 중 9개는 동형접합 상태였다.",
+          "evidence_quote": "Variant consequences on protein sequence revealed a total of 79 variants that were protein-coding or within splice sites (Table S5). Of these, 9 were homozygous, consistent with inheritance identical by descent."
+        }
+      ],
+      "authors_conclusion": "Black and Tan Coonhound에서 나타난 FXIII 결핍은 F13A1 유전자의 희귀한 homozygous deletion–insertion 변이로 인해 발생한 것으로 보이며, 이는 개에서 FXIII 결핍의 두 번째 임상 사례이자 첫 유전적 규명 사례이다.",
+      "clinical_takeaway": "이 보고는 Black and Tan Coonhound에서 드물게 발생하는 심한 출혈증을 동반한 FXIII 결핍의 임상적, 유전학적 특징을 제시한다. 종래의 혈액 응고 검사로는 진단이 어려운 FXIII 결핍을 의심할 경우, 클로트 용해 시험 및 FXIII 활성도 측정과 함께 유전체 분석이 효과적일 수 있음을 시사한다. 특히 본 사례에서 확인된 F13A1의 frameshift 변이는 이 품종에서 유전성 출혈 질환의 분자 진단 및 유전 검사 개발에 중요한 근거가 된다. 다만 증례가 한정적이고 후속 연구가 필요하며, 타 품종이나 비슷한 임상 양상을 보이는 개에 일반화하기에는 제한적이다.",
+      "limitations": [
+        "단일 증례 보고로, 결과의 일반화 및 통계적 해석이 제한적이다.",
+        "장기 예후 및 치료 반응에 관한 후속 데이터가 부족하다.",
+        "유전체 연구는 비교군 3023개체를 포함했으나, 일부 드문 변이는 놓칠 수 있다.",
+        "혈우병 등 다른 응고 장애와의 감별 진단 과정이 제한적일 수 있다.",
+        "전장 유전체 분석의 기술적 한계나 변이의 기능적 검증은 이루어지지 않았다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 증례 보고는 개에서 매우 드문 FXIII 결핍의 임상적 특징과 최초의 유전적 변이를 명확히 규명함으로써, 유사 임상 증세를 보이는 Black and Tan Coonhound 및 관련 품종에 적용할 수 있는 유의미한 진단적 정보를 제공한다.",
+      "id": "doi:10.1093/jvimsj/aalag093",
+      "discovered_at": "2026-09-17 05:57:10.435459+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13200534",
+      "summary_generated_at": "2026-11-29 03:48:10.748959+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Serial evaluation of clinical, functional, and structural pulmonary changes in 10 dogs with leptospirosis.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-05-04",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-May-04",
+      "doi": "10.1093/jvimsj/aalag101",
+      "pmid": "42224492",
+      "pmcid": "PMC13225261",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag101",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42224492/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 client-owned dog 10마리를 대상으로 급성 leptospirosis의 임상, 기능적, 그리고 구조적 폐 변화를 연속적으로 평가하여 이에 대한 직접적인 임상 정보를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease",
+        "respiratory"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "leptospirosis",
+      "study_design": "prospective",
+      "sample_size": 10,
+      "sample_size_quote": "Ten client-owned dogs diagnosed with leptospirosis.",
+      "objective": "급성 leptospirosis를 가진 개에서 입원 초기 8일 동안 임상적, 기능적 및 구조적 폐 변화를 연속적으로 평가하는 것을 목적으로 하였다.",
+      "study_methods": "스위스 벨른 대학교 수의과대학 소동물 진료소에서 2012년 6월부터 9월 사이에 leptospirosis로 진단된 10마리 client-owned 개를 대상으로 하였다. 매일 임상 검사와 함께 입원 1, 2, 3, 4, 6, 8일차에 동맥혈 가스 분석을 시행하였고, 1, 4, 8일차에는 가슴 CT를 수행하여 자동폐 분할 및 폐 밀도 분석을 시행하였다. 임상 호흡 점수, 산소포화도(SpO2), 혈액 검사, 그리고 영상학적 소견을 종합적으로 평가하였다.",
+      "one_sentence_summary": "벨른대학교에서 급성 leptospirosis로 진단받은 client-owned 개 10마리를 대상으로 전향적 관찰 연구를 수행하였다. 입원 초기 8일간 매일 임상 검사와 선택적 일자에 동맥혈 가스분석 및 가슴 CT를 실시하였다. 이 연구에서 대부분의 개에서 임상적 호흡 장애, 절반의 개에서 hypoxemia 및 증가된 alveolar-arterial PO2 gradient가 관찰되었으며, CT에서는 초기 전 개체에서 증가된 폐 밀도(mean lung attenuation)를 보였고 시간이 지남에 따라 대부분 완화되는 경향을 확인하였다. 임상 지표와 CT 소견은 점진적 개선을 보였으나, 동맥혈 가스 지표는 일별 변동성을 보여 기능적 평가는 신중히 해석해야 함을 시사하였다.",
+      "key_results": [
+        {
+          "result": "대부분 개에서 임상적 호흡 장애가 관찰되었고, 1마리는 치명적 폐출혈을 겪음.",
+          "evidence_quote": "Clinical respiratory impairment was observed in most dogs during the measurement period, including 1 dog with fatal pulmonary hemorrhage."
+        },
+        {
+          "result": "전체 개의 절반에서 hypoxemia가 관찰되었으며, 동맥 혈중 산소 분압의 중앙값은 56.6 mmHg(범위 49.6-67.8 mmHg)였음.",
+          "evidence_quote": "Half of the dogs showed hypoxemia (arterial partial pressure of oxygen: median, 56.6 mmHg; range, 49.6-67.8 mmHg) with increased alveolar-arterial PO2 gradient (A-a gradient) (37.9 mmHg [21.9-405.4 mmHg]) over the study period."
+        },
+        {
+          "result": "대부분 개에서 동맥혈 가스 분석 결과 alveolar ventilation은 경미하게만 영향을 받음(폐포 이산화탄소 분압 중앙값 35.2 mmHg).",
+          "evidence_quote": "Alveolar ventilation was only minimally affected (arterial partial pressure of carbon dioxide 35.2 mmHg [25.9-42.1 mmHg])."
+        },
+        {
+          "result": "임상 호흡 점수와 CT 변화는 대부분 개에서 점진적으로 호전되었으나, 혈액 가스 결과는 변동 양상을 나타냄.",
+          "evidence_quote": "Whereas clinical score and CT changes improved progressively in most dogs, the blood gas results showed a fluctuating pattern."
+        }
+      ],
+      "authors_conclusion": "leptospirosis를 가진 개에서 폐 증상은 hypoxemia, 증가된 A-a gradient 및 폐 밀도 증가로 특징지어졌으며, 임상 경과는 동맥혈 가스보다는 CT에서 관찰된 구조적 변화와 더 잘 일치하는 것으로 보인다.",
+      "clinical_takeaway": "본 연구는 급성 leptospirosis 환자 개에서 hypoxemia와 증가된 alveolar-arterial PO2 gradient가 흔히 동반되며, 폐 출혈과 폐 부종으로 인한 폐 조직 밀도 증가가 확인됨을 보여준다. 호흡곤란이 임상적으로 나타난 경우가 많았으나, SpO2 측정은 hypoxemia를 정확히 반영하지 않아 동맥혈 가스 분석을 통한 산소포화도 평가가 권장된다. 또한, CT를 통한 폐 구조적 평가가 임상 경과 예측에 있어 동맥혈 가스보다 더 일관된 정보를 제공하므로, leptospirosis 환자의 폐 손상 정도 평가에 있어 임상 관찰과 기능적 검사뿐 아니라 영상학적 검사를 병행하는 것이 중요하다. 다만 본 연구는 소수의 환자와 비객관적 호흡 곤란 평가, 비호흡 정지 상태에서 시행된 CT 기법 등 한계가 있어 결과 해석 시 주의가 필요하다.",
+      "limitations": [
+        "호흡곤란 평가는 비검증된 주관적 점수로 이루어져 비교 및 재현성에 한계가 있음.",
+        "진정제 및 진통제 투여가 호흡 깊이 및 빈도에 영향을 미쳤을 가능성 존재.",
+        "CT는 호흡 정지가 없는 상태에서 수행되어 호흡에 의한 영상 왜곡 가능성 있음.",
+        "조직 검사 자료 부재로 CT 영상 소견의 원인 확증 불가.",
+        "소규모 연구로 일반화에 제한이 있음.",
+        "동맥혈 가스 변동성으로 기능평가 해석에 신중을 기해야 함."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 직접 연락한 client-owned dog을 대상으로 leptospirosis 관련 폐 증상과 기능, 구조 변화를 연속적이고 종합적으로 평가하여 실제 임상에서 ABG와 CT 검사 병행의 중요성을 보여, 임상 진료에 유용한 근거를 제공함.",
+      "id": "doi:10.1093/jvimsj/aalag101",
+      "discovered_at": "2026-09-17 05:57:10.413226+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13225261",
+      "summary_generated_at": "2026-11-29 03:45:54.605112+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Pyogranulomatous lymphadenitis with Splendore-Hoeppli phenomenon caused by Neisseria species in a domestic shorthair cat.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -11004,19 +11208,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 801
+        "received": 796
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 601
+        "received": 607
       }
     },
-    "started_at": "2026-11-28T04:43:57.071657+00:00",
-    "since": "2026-10-14",
-    "processed": 5,
+    "started_at": "2026-11-29T03:44:04.172672+00:00",
+    "since": "2026-10-15",
+    "processed": 3,
     "refreshed": 0,
-    "failed": 15,
-    "deferred": 1367,
-    "finished_at": "2026-11-28T04:56:27.033072+00:00"
+    "failed": 14,
+    "deferred": 1366,
+    "finished_at": "2026-11-29T03:50:12.391865+00:00"
   }
 }
