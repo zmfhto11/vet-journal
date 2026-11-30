@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T03:50:12.567245+00:00",
+  "generated_at": "2026-11-30T04:25:10.170723+00:00",
   "last_successful_collection": "2026-11-29T03:44:04.172617Z",
   "mode": "live",
   "papers": [
@@ -7555,6 +7555,141 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Clinical, imaging, and neuropathological characterization of multiple system degeneration associated with a novel SERAC1 variant in a mixed-breed dog.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-07-01",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Jul-01",
+      "doi": "10.1093/jvimsj/aalag141",
+      "pmid": "42442369",
+      "pmcid": "PMC13363255",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag141",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42442369/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 mixed-breed 개에서 새로이 발견된 SERAC1 유전자 변이와 연관된 multiple system degeneration (MSD)을 임상, 영상, 신경병리학적으로 상세히 기술하여, MSD 진단과 이해에 직접적인 임상적 정보를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "neurology",
+        "oncology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "multiple system degeneration associated with novel SERAC1 variant",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "mixed-breed 개에서 진행성 cerebellar syndrome과 caudate nuclei 병변을 동반한 neurodegenerative disorder로 의심되는 multiple system degeneration의 임상, MRI, 신경병리학적 특징과 새로운 SERAC1 변이를 확인하고자 하였다.",
+      "study_methods": "7개월 된 spayed female mixed-breed 개가 progressive cerebellar syndrome 증상으로 내원하였으며, 혈액검사, 뇌 MRI, 뇌척수액 검사 실시하였다. 2년간 임상 경과를 추적하며 반복 MRI로 진행 정도 평가하였고, 최종적으로 안락사 후 병리조직검사와 whole-genome sequencing 으로 변이 유전자 확인하였다.",
+      "one_sentence_summary": "7개월령 spayed female mixed-breed dog에서 cerebellar syndrome과 bilateral symmetrical caudate nucleus 병변 소견의 neurodegenerative disorder가 의심되어 MRI 및 병리검사를 시행하였다. 2년간 진행성 증상과 뇌 위축이 관찰되었고, 최종 조직검사에서 Purkinje cell과 cerebellar layer의 결손 및 caudate nuclei의 심각한 괴사가 확인되었다. 유전체 전장 분석에서 SERAC1 유전자의 frameshift 변이가 신규 발견되었으며, 이는 인간 MEGD(H)EL 증후군과 유사한 MSD로 진단되었다.",
+      "key_results": [
+        {
+          "result": "MRI에서 cerebellar atrophy와 bilateral symmetrical caudate nuclei 내 T2W hyperintensity 병변이 진행성으로 관찰되었다.",
+          "evidence_quote": "A 7-month-old spayed female mixed-breed dog was evaluated for a subacute, progressive, cerebellar syndrome characterized by ataxia and intention tremors. Brain magnetic resonance imaging (MRI) revealed moderate cerebellar atrophy and mild bilateral symmetrical intra-axial lesions at the level of the caudate nuclei."
+        },
+        {
+          "result": "병리조직 검사에서 Purkinje cell의 광범위한 소실과 granular 및 molecular layer의 고갈, 뇌미상핵(caudate nuclei) 부위의 광범위한 괴사 및 malacic 영역이 확인되었다.",
+          "evidence_quote": "Histopathology revealed severe cerebellar degeneration with a loss of Purkinje cells and depletion of the granular and molecular layers. Malacic areas at the level of the caudate nuclei characterized by extensive necrosis were observed."
+        },
+        {
+          "result": "혈액 검사 및 뇌척수액 분석에서는 특이적 이상 소견이 없었으며, 간 수치 및 혈중 암모니아 수치도 정상이었다.",
+          "evidence_quote": "They were characterized by smooth margins and an irregular shape, with mild T2W and FLAIR hyperintensity and T1W isointensity without contrast enhancement. Cerebrospinal fluid collected from the cisterna magna had a total nucleated cell count and protein concentrations within normal limits."
+        },
+        {
+          "result": "Phenobarbital과 acetylcarnitine 치료 후 myoclonic episode 발생이 중단되었으나 신경학적 증상은 호전되지 않았다.",
+          "evidence_quote": "Medical treatment was initiated with phenobarbital (2.5 mg/kg PO q12h), and acetylcarnitine (50 mg/kg PO q24h). No further myoclonic episodes were reported, although neurological signs remained stable."
+        }
+      ],
+      "authors_conclusion": "저자들은 본 증례가 기존 Kerry Blue Terrier, Chinese Crested dog에서 보고된 것과 유사한 SERAC1 관련 multiple system degeneration의 새로운 변이형을 가진 mixed-breed 개의 진행성 신경퇴행성 질환임을 확인하였으며, 임상과 영상, 신경병리 소견이 인간 MEGD(H)EL 증후군과 유사함을 밝혔다.",
+      "clinical_takeaway": "mixed-breed 개에서 cerebellar syndrome과 bilateral caudate nucleus 병변이 있는 progressive neurodegenerative disease 의심 시, SERAC1 gene 변이에 의한 multiple system degeneration을 감별해야 한다. 본 연구는 임상증상 및 MRI에서 관찰되는 뇌 및 소뇌 위축, bilateral caudate lesions 소견이 진단에 중요한 단서가 될 수 있음을 보여준다. 또한 조직병리에서 Purkinje cell loss와 caudate nuclei의 malacia 병변 확인은 확진에 필수적이다. 유전자 검사는 진단적 확증과 유전성 여부 판단에 필수적이며, 아직 치료법은 없으나 조기 진단으로 예후 안내 및 품종 확대에 따른 인지 증진에 기여할 수 있다. 다만 단일 증례 보고로 일반화에 한계가 있다.",
+      "limitations": [
+        "단일 증례 보고로서 일반화하기 어렵다.",
+        "유전자 변이에 대한 친족 동반 분석 및 임상 연관성 확인이 제한적이다.",
+        "발작 양상에 대한 EEG 평가가 이루어지지 않아 운동장애와 구분이 불명확하다.",
+        "치료 효과 평가가 제한적이며, 장기 생존 및 추적 관찰자료가 부족하다.",
+        "소변 유기산 분석이 실시되지 않아 대사 장애 평가가 제한적이다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 증례는 canine multiple system degeneration 진단에 필수적인 임상, 영상 및 병리 소견을 상세히 제시하며, 기존 알려진 품종 범위를 넘어선 mixed-breed 개에서의 신규 SERAC1 변이를 보고하여 임상 현장에서 진단 시 고려해야 할 새로운 유전자 변이를 알렸기 때문에 진료 시 직접 참고할 만한 가치가 충분하다.",
+      "id": "doi:10.1093/jvimsj/aalag141",
+      "discovered_at": "2026-09-17 05:57:10.248186+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13363255",
+      "summary_generated_at": "2026-11-30 04:23:22.886894+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Effect of postoperative underwater treadmill therapy on functional recovery in dogs undergoing intervertebral disc surgery: a retrospective matched cohort study.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-07-01",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Jul-01",
+      "doi": "10.1093/jvimsj/aalag134",
+      "pmid": "42456055",
+      "pmcid": "PMC13372091",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag134",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42456055/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 척추간판질환(IVDD) 수술 후 실제 임상 환경에서 수중 트레드밀 치료를 받은 개와 표준 가정 재활을 받은 개를 비교하여 신경학적 기능 회복에 미치는 영향을 평가했습니다. 이는 수술 후 재활 방법 결정과 회복 예측에 직접적 임상 의의를 제공하기 때문입니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "neurology",
+        "soft_tissue_surgery",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "intervertebral disc disease",
+      "study_design": "retrospective",
+      "sample_size": 34,
+      "sample_size_quote": "A total of 34 client-owned dogs undergoing surgical decompression for thoracolumbar or cervical IVDE were enrolled, with 17 dogs allocated to the underwater treadmill group (UWTM) and 17 to the control group (CONTROL).",
+      "objective": "수중 트레드밀 치료(UWTM)와 표준 가정 재활을 받은 개에서 수술 후 신경학적 기능 회복 속도와 독립 보행 재개 시기를 비교하여 UWTM의 효과를 객관적으로 평가하는 것.",
+      "study_methods": "2018~2025년간 IVDE로 수술적 감압을 받은 보행 불가능하며 심부통각이 있는 34마리 개를 후향적 매칭 코호트 연구로 평가했습니다. UWTM 그룹 17마리는 표준화된 6주간 주 2회의 수중 트레드밀 치료를 받았고, 대조군 17마리는 동일 품종, 수술 유형, 체중(±10%)으로 매칭되어 가정 기반 운동을 실시했습니다. 신경학적 기능은 Olby Open Field Score(OFS)로 수술 전과 수술 후 매주 6주간 평가했으며, 주된 결과는 OFS≥12에 도달하여 독립 보행을 재개하는 데 걸린 시간입니다.",
+      "one_sentence_summary": "수중 트레드밀 치료(UWTM)를 받은 17마리 개와 가정 재활을 받은 17마리 개에서 총 34마리 개가 수술 후 6주간 신경학적 기능 변화와 독립 보행 재개 시간을 비교했습니다. UWTM 그룹은 2주차부터 OFS의 변화량(ΔOFS)이 대조군보다 높았고, 중위 보행 재개 일수는 14일(IQR 7–21)로 대조군 28일(IQR 21–35)보다 유의하게 빠르게 회복되었습니다. 두 그룹은 품종, 수술 유형, 체중으로 매칭되어 비슷한 기초 특성을 갖추었으며, UWTM는 합병증 없이 안전하게 시행되었습니다.",
+      "key_results": [
+        {
+          "result": "2주차부터 UWTM 그룹은 ΔOFS가 +5(4–6)로 대조군 +3(2–4)보다 높았으며, 이는 2, 3, 4주차에서 모두 유의한 차이를 보였다.",
+          "evidence_quote": "At week 2, median ΔOFS was +5 (interquartile range IQR 4–6) in UWTM vs +3 (IQR 2–4) in CONTROL; at week 3, +6 (5–8) vs +4 (3–5); and at week 4, +7 (6–8) vs +5 (4–6). Mann–Whitney U tests demonstrated significant between-group differences at multiple time points, and significance persisted at key improvement weeks after the Holm–Bonferroni correction (Table 2)."
+        },
+        {
+          "result": "UWTM 그룹의 중위 독립 보행 재개 시간은 14일(IQR 7–21)로 대조군 28일(IQR 21–35)보다 유의하게 짧았다 (P = .0069).",
+          "evidence_quote": "The median time to walking was 14 days (IQR 7–21) in the UWTM group compared with 28 days (IQR 21–35) in the CONTROL group. This difference was statistically significant (Mann–Whitney U, P = .0069)."
+        },
+        {
+          "result": "UWTM 그룹은 시간 경과에 따라 OFS 점수 개선이 더 가파르고 유의하게 빠른 회복 경향을 보였으며, 수중 트레드밀 치료는 신경학적 기능 개선의 오즈비를 2.88배 증가시켰다.",
+          "evidence_quote": "Dogs in the UWTM group had significantly higher odds of achieving better OFS scores over time compared with controls (β = 1.06 ± 0.22, P < .001), corresponding to an odds ratio (OR) of 2.88 (95% CI, 1.88-4.40)."
+        },
+        {
+          "result": "UWTM 치료 중 수술부위 감염, 상처 합병증 또는 신경 악화 등 부작용은 관찰되지 않았다.",
+          "evidence_quote": "No UWTM-related adverse events, including infection or wound complications, were observed."
+        }
+      ],
+      "authors_conclusion": "후향적 매칭 코호트 연구 결과, 수중 트레드밀 치료를 포함한 구조화된 재활은 IVDE 수술 후 신경학적 기능 회복을 가속화하며 독립 보행 재개 시기를 유의하게 단축시켰다. 따라서 수중 트레드밀 치료는 수술 후 재활에 통합할 만한 효과적이고 안전한 치료법이다.",
+      "clinical_takeaway": "IVDE로 hemilaminectomy 또는 ventral slot 수술을 받은 개에서 수술 후 수중 트레드밀 치료는 표준 가정 기반 재활보다 신경학적 기능 회복을 빠르게 촉진하고 독립 보행 재개 시간을 단축시킵니다. 이는 수술 후 재활 프로그램에 수중 트레드밀 세션을 포함시키는 근거가 되며, 특히 통제된 환경에서의 반복적인 보행 훈련과 감각 자극이 환자의 운동 회복에 긍정적으로 작용함을 시사합니다. 다만, 연구는 단일 센터에서 후향적으로 시행되었고, 조기 입원기간과 집중적 재활의 차이가 초기 회복에 영향을 미쳤을 수 있으므로, 이러한 한계를 고려해 보완 연구가 필요합니다.",
+      "limitations": [
+        "단일 기관에서 수행된 후향적 연구로 일반화 가능성이 제한적이다.",
+        "조기 입원 기간 중 집중적 재활과 가정 재활 간 차이가 초기 신경학적 회복에 영향을 미쳤다.",
+        "주간 평가 간 급격한 신경학적 변화를 포착하지 못할 수 있다.",
+        "재활 프로그램의 가정 내 준수도가 객관적으로 측정되지 않았다.",
+        "소규모 표본으로 세부 하위 그룹 분석에 대한 통계적 파워가 제한적이다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "후향적 매칭 설계임에도 불구하고 동일 품종, 수술 유형, 체중 매칭과 표준화된 신경학적 평가로 신뢰할 수 있는 객관적 결과를 제시하였고, 수중 트레드밀 치료가 수술 후 회복에 명확한 유익성과 안전성을 보여 실제 임상 적용에 강력히 추천할 수 있습니다.",
+      "id": "doi:10.1093/jvimsj/aalag134",
+      "discovered_at": "2026-09-17 05:57:06.142863+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13372091",
+      "summary_generated_at": "2026-11-30 04:21:53.295621+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Renoprotective effects of curcumin in cats with chronic kidney disease.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -10281,6 +10416,218 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Correlation between serum cobalamin concentration, histopathologic changes, and outcome in cats with chronic enteropathy.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-05-04",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-May-04",
+      "doi": "10.1093/jvimsj/aalag084",
+      "pmid": "42132356",
+      "pmcid": "PMC13173423",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag084",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42132356/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 만성 장질환이 있는 고양이를 대상으로 혈청 cobalamin 농도와 소장 조직병리학적 병변의 연관성을 평가하였고, 이는 임상에서 cobalamin 수치를 통해 조직병리학적 심각성을 예측하는 데 직접적인 근거를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "gastroenterology"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "chronic enteropathy in cats",
+      "study_design": "retrospective",
+      "sample_size": 73,
+      "sample_size_quote": "Seventy-three cases were included.",
+      "objective": "혈청 cobalamin 및 folate 농도와 만성 장질환 고양이의 소장 조직병리 병변 및 임상 결과 간의 상관관계를 규명하였다.",
+      "study_methods": "후향적 연구로, 혈청 cobalamin 농도가 기록된 만성 장질환 고양이 73마리의 파라핀 포매된 십이지장과 회장 생검 조직을 대상으로 한 편광 병리학자가 WSAVA 수정 점수 시스템을 적용하여 조직 소견을 평가하고, 수정된 Feline Chronic Enteropathy Activity Index (FCEAI)로 임상 결과를 측정하였다.",
+      "one_sentence_summary": "만성 장질환 고양이 73마리를 대상으로 혈청 cobalamin 농도와 소장 조직병리학적 병변 간의 상관관계를 후향적으로 평가하였다. 혈청 cobalamin은 회장 WSAVA 점수(r = -0.44) 및 세포 침윤 점수(r = -0.50)와 유의한 음의 상관관계를 보였고, folate와는 상관성이 없었다. 51마리의 저cobalamin혈증 고양이 중 50마리는 회장 또는 십이지장에서 조직병리 병변이 발견되었으나, cobalamin 농도는 FCEAI나 임상 결과와는 연관되지 않았다.",
+      "key_results": [
+        {
+          "result": "혈청 cobalamin 농도는 회장 WSAVA 점수와 중간 정도의 음의 상관관계(r = -0.44, P < .001)를 보였다.",
+          "evidence_quote": "Serum cobalamin concentrations showed a moderate negative correlation with total ileal WSAVA and cellular infiltrate scores (r = -0.44, P < .001 and r = -0.50, P < .001)."
+        },
+        {
+          "result": "혈청 cobalamin 농도는 회장 세포 침윤 점수와 중간 정도의 음의 상관관계(r = -0.50, P < .001)를 보였다.",
+          "evidence_quote": "Serum cobalamin concentrations showed a moderate negative correlation with total ileal WSAVA and cellular infiltrate scores (r = -0.44, P < .001 and r = -0.50, P < .001)."
+        },
+        {
+          "result": "혈청 folate 농도는 조직병리학적 병변과 유의한 상관관계가 없었다.",
+          "evidence_quote": "Serum folate concentration did not show any significant correlations."
+        },
+        {
+          "result": "저cobalamin혈증이 있는 51마리의 고양이 중 50마리에서 회장 및/또는 십이지장에 조직병리학적 병변이 관찰되었으며, 5마리는 회장 병변 없이 십이지장에만 병변이 있었다.",
+          "evidence_quote": "Out of 51 cats with hypocobalaminemia, 50 had histologic lesions in either the ileum, the duodenum, or both, and 5 had histologic lesions confined to the duodenum with no ileal involvement."
+        },
+        {
+          "result": "혈청 cobalamin 농도는 FCEAI 점수나 임상 결과와는 연관성이 없었다.",
+          "evidence_quote": "Serum cobalamin concentration was not associated with FCEAI or outcome."
+        }
+      ],
+      "authors_conclusion": "혈청 cobalamin 농도는 고양이 만성 장질환에서 주로 십이지장과 회장 내 세포 침윤과 같은 조직병리학적 심각성을 반영하는 음의 상관관계를 보였으나, 저cobalamin혈증은 반드시 회장 병변 유무를 신뢰성 있게 예측하지는 못한다.",
+      "clinical_takeaway": "만성 장질환 고양이의 혈청 cobalamin 농도는 십이지장과 회장의 세포 침윤 정도를 반영하여 조직병리 소견의 중증도와 음의 상관관계를 보였습니다. 하지만 저cobalamin혈증이 있다고 해서 반드시 회장 병변이 있다고 단정할 수 없으므로, 회장 병변의 존재 여부를 판단할 때는 혈청 cobalamin 농도만으로 의존하기는 어렵습니다. 따라서 임상에서는 혈청 cobalamin 수치를 조직병리 검사 필요성 판단의 참고자료로 사용하되, 회장 생검 등 추가 검사를 통해 병변 여부를 직접 확인하는 것이 중요합니다. 또한 folate 농도는 조직병리학적 변화와 유의한 연관을 보이지 않아 장내 상태 평가 도구로서의 한계가 있음을 명심해야 합니다.",
+      "limitations": [
+        "후향적 연구 디자인으로 인과관계 해석에 제한이 있다.",
+        "진단 및 치료 과정에 관한 임상 데이터와 추적 관찰 기간이 명확히 제시되지 않았다.",
+        "혈청 cobalamin과 조직병리학적 점수 간 상관관계는 있으나 임상 결과와의 연관성은 제한적으로 보고되어 예후 예측에는 추가 연구가 필요하다.",
+        "본문은 초록 정보만 제공되어 전체 논문 내용과 세부 방법, 통계적 조정 등에 대한 상세한 검토가 불가능하다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 직접적으로 만성 장질환 고양이에서 혈청 cobalamin 농도와 병리학적 변화의 연관성을 체계적으로 평가하여 임상 진단 및 평가 시 혈청 cobalamin 해석에 중요한 실증적 근거를 제공합니다.",
+      "id": "doi:10.1093/jvimsj/aalag084",
+      "discovered_at": "2026-09-17 05:57:10.500050+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42132356/",
+      "summary_generated_at": "2026-11-30 04:25:07.426591+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Urine protein electrophoresis analysis in dogs with systemic inflammatory response syndrome.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-05-04",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-May-04",
+      "doi": "10.1093/jvimsj/aalag012",
+      "pmid": "42132357",
+      "pmcid": "PMC13174387",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag012",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42132357/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 systemic inflammatory response syndrome (SIRS)을 가진 단백뇨가 있는 반려견에서 SDS-PAGE를 이용한 urine protein electrophoresis 분석을 시행하여, 단백뇨 패턴 차이 및 LMW/HMW 비율이 조기 진단 및 예후인자로서 유용함을 보고했습니다. 이는 임상에서 SIRS 개의 조기 신장손상 진단과 예후 평가에 직접 적용될 수 있는 증거입니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "systemic inflammatory response syndrome (SIRS) and proteinuria",
+      "study_design": "retrospective",
+      "sample_size": 31,
+      "sample_size_quote": "Thirty-one dogs in the non-SIRS (n = 21) and SIRS (n = 10) groups were included.",
+      "objective": "SDS-PAGE를 이용해 SIRS 유무에 따른 단백뇨 패턴 차이를 확인하고, LMW/HMW 비율이 조기 진단 및 예후 인자로서의 가치를 평가함.",
+      "study_methods": "2019~2023년 기간에 proteinuria가 있는 반려견 31두(10두는 SIRS, 21두는 non-SIRS)를 후향적으로 선정, SIRS는 체온, 심박수, 호흡수, 백혈구수 등 기존 기준에 따라 분류. 요는 cystocentesis로 채취하여 원심분리 후 -80°C 보관하며, SDS-PAGE를 통해 LMW (분자량 <42 kDa) 및 HMW 단백질을 분리, 면적비(LMW/HMW ratio)를 산출. APPLEfull과 APPLEfast 점수, 염증 및 신장마커, 사망률과 상관관계를 분석함.",
+      "one_sentence_summary": "proteinuria가 있는 반려견 31두(10두는 SIRS, 21두는 non-SIRS)를 대상으로 SDS-PAGE를 시행하여 LMW/HMW 단백비율을 비교하였다. SIRS 그룹에서 LMW/HMW 비율(1.8±0.6 vs 0.6±0.4, P<.001)과 20-30 kDa 단백질 비율(17.8%±5.6% vs 11.0%±7.7%, P=.018)이 유의하게 높았고, LMW/HMW 비율은 CRP, BUN, SDMA 등 염증 및 신장 손상 표지자와 양의 상관을 보였다. 또한, LMW/HMW 비율은 2주 내 사망 예측의 ROC AUC가 0.844로 높은 예측력을 보여 조기 신장손상 평가에 유용하였다.",
+      "key_results": [
+        {
+          "result": "SIRS 그룹의 LMW/HMW ratio가 1.8 ± 0.6로 non-SIRS 그룹 0.6 ± 0.4에 비해 유의하게 높았다 (P < .001).",
+          "evidence_quote": "The LMW/HMW ratio was calculated based on the quantification of LMW and HMW proteins separated by SDS-PAGE; it was significantly higher in the SIRS group compared to that in the non-SIRS group (1.8 ± 0.6 and 0.6 ± 0.4, respectively, P < .001) (Figure 4)."
+        },
+        {
+          "result": "SIRS 그룹에서 20-30 kDa 범위 단백 비율이 17.8% ± 5.6%로, non-SIRS 그룹 11.0% ± 7.7% 보다 유의하게 높았다 (P = .018).",
+          "evidence_quote": "The relative area occupied by proteins with molecular weights of 20-30 kDa, calculated as the ratio of the 20-30 kDa band area to the total area of all bands, was significantly higher in the SIRS group than in the non-SIRS group (17.8% ± 5.6% vs 11.0% ± 7.7%, P = .018) (Figure 5)."
+        },
+        {
+          "result": "LMW/HMW ratio는 2주 사망률 예측에서 AUC = 0.844, 4주 AUC = 0.867, 8주 AUC = 0.944로 높은 예측력을 보였다.",
+          "evidence_quote": "The LMW/HMW ratio showed a high predictive value for death within 2 (area under the curve [AUC] = 0.844, 95%CI, 0.597-1.091), 4 (AUC = 0.867, 95%CI, 0.682-1.041), and 8 weeks (AUC = 0.944, 95%CI, 0.802-1.087)."
+        },
+        {
+          "result": "SIRS 그룹의 APPLEfull 및 APPLEfast 점수가 non-SIRS 그룹 대비 유의하게 높았다 (각 P = .001, P < .001).",
+          "evidence_quote": "The APPLEfull and APPLEfast scores were significantly higher (P = .001; P < .001) in the SIRS group than in the non-SIRS group (16.4 ± 7.6 vs 2.5 ± 0.8; 39.0 ± 5.3 vs 8.9 ± 1.9, respectively) (Figure 3B)."
+        },
+        {
+          "result": "LMW/HMW ratio는 APPLEfull 점수(ρ = 0.540, P = .006)와 APPLEfast 점수(ρ = 0.661, P < .001)와 유의한 양의 상관관계를 보였다.",
+          "evidence_quote": "Both scores significantly and positively correlated with the LMW/HMW ratio (ρ = 0.540, P = .006 and ρ = 0.661, P < .001, respectively"
+        },
+        {
+          "result": "UPC ratio 와 SSA turbidimetric test 결과가 SIRS 그룹에서 각각 4.5 ± 1.3, 3.3 ± 0.5로 non-SIRS 그룹(1.1 ± 0.3, 1.8 ± 0.3)보다 유의하게 높았다 (P = .003, P = .001).",
+          "evidence_quote": "Urine protein-to-creatinine ratio was 1.1 ± 0.3 in the non-SIRS and 4.5 ± 1.3 in the SIRS groups (P = .003), and SSA scores were 1.8 ± 0.3 in the non-SIRS and 3.3 ± 0.5 in the SIRS groups (P = .001"
+        }
+      ],
+      "authors_conclusion": "SIRS가 동반된 proteinuria 반려견에서 LMW/HMW ratio 상승은 신장 세뇨관 손상을 반영하며, 조기 진단 및 예후 예측에 신뢰할 수 있는 지표가 될 수 있다.",
+      "clinical_takeaway": "이 연구는 SIRS가 있는 반려견에서 SDS-PAGE로 평가한 urinary protein 패턴 중 LMW/HMW ratio가 신장 세뇨관 손상의 조기 지표이자 예후 예측 인자로서 유용함을 보여준다. 기존 혈청 renal biomarker(sCr, BUN 등)는 초기 신장 손상 진단에 민감하지 않았으나, LMW/HMW ratio는 염증 및 신장 손상 표지자와 상관관계가 높고 사망 예측력이 뛰어났다. 따라서 중증 전신염증 상태인 개에서 신장 손상 조기진단 및 치료 전략 수립에 urine protein electrophoresis 통한 LMW/HMW ratio 평가를 고려할 수 있다. 다만, 연구는 소수 표본과 후향적 설계로 제한되며 조직학적 확인이 없어 내재적 한계가 있으므로, 임상 적용 시 보완 연구 결과와 함께 신중하게 해석해야 한다.",
+      "limitations": [
+        "표본수가 적어 통계적 오류 가능성과 일반화 제한 가능성 존재",
+        "신장 손상 위치 확인을 위한 조직학적 데이터 부재",
+        "SIRS 그룹 내 감염성과 비감염성 분리 불가 및 세부 기전 미확인",
+        "SDS-PAGE의 분자량 감지 한계로 20kDa 이하 단백질 검출 제한",
+        "일부 임상 정보 및 치료 경과 데이터가 부족함",
+        "연구가 후향적 관찰 연구로 인과관계 확립 한계"
+      ],
+      "recommended": true,
+      "recommendation_reason": "SIRS 반려견에서 조기 신장 손상 진단과 예후 예측을 위한 민감한 바이오마커로서 LMW/HMW ratio 평가의 임상 적용 가능성을 실증적으로 보여, 실제 임상집단에 직접 적용 가능한 가치 있는 연구로 판단됨.",
+      "id": "doi:10.1093/jvimsj/aalag012",
+      "discovered_at": "2026-09-17 05:57:10.496213+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13174387",
+      "summary_generated_at": "2026-11-30 04:22:46.088926+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Descriptive assessment of cardiac changes in cats with feline infectious peritonitis.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-05-04",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-May-04",
+      "doi": "10.1093/jvimsj/aalag083",
+      "pmid": "42139320",
+      "pmcid": "PMC13178460",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag083",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42139320/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "본 연구는 feline infectious peritonitis (FIP)를 가진 고양이에서 발생하는 심장변화를 평가하였으나, FIP 자체가 심장질환은 아니며 관찰된 심근 손상이나 심근염 징후가 이차적 변화로 보입니다. 따라서 직접적인 심장질환 연구라기보다는 FIP 관련 심장 영향을 간접적으로 다룹니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "feline infectious peritonitis 관련 심장 변화",
+      "study_design": "prospective",
+      "sample_size": 20,
+      "sample_size_quote": "Twenty cats with naturally occurring FIP without previous history of heart disease.",
+      "objective": "고양이의 FIP에서 심장초음파 및 cardiac troponin I (cTnI) 농도를 이용하여 심장 변화 빈도를 전향적으로 평가하고자 하였다.",
+      "study_methods": "FIP로 진단된 20마리의 자연 발병 고양이를 대상으로 하였으며, 심장 질환 병력은 없었다. FIV, FeLV, Dirofilaria immitis, Bartonella spp., Toxoplasma gondii 등에 대한 동반감염 검사를 혈청 및 혈액에서 수행했고, SARS-CoV-2도 평가하였다. 모든 개체에 대해 심장초음파 검사가 진행되었고, 초기와 항바이러스제 치료 12주 후에 혈청 cTnI 농도를 측정하였다.",
+      "one_sentence_summary": "심장 질환 병력이 없는 자연발병 FIP 고양이 20마리를 대상으로 심장초음파와 혈청 cTnI 농도를 전향적으로 평가하였다. 55%에서 left ventricular posterior wall의 두꺼워짐이 관찰되었으며, 40%에서 흉막삼출, 25%에서 심낭삼출이 있었다. 초기 cTnI 중앙값은 0.37 ng/mL로 상한치 0.20 ng/mL를 초과하였고, 6마리에서 12주 항바이러스 치료 후 cTnI가 정상범위 이하로 감소했다.",
+      "key_results": [
+        {
+          "result": "left ventricular posterior wall가 right parasternal long axis에서 55%(11/20), short axis에서 25%(5/20)에서 두꺼워졌다.",
+          "evidence_quote": "The left ventricular posterior wall from right parasternal long axis and short axis was thickened in 55% (11/20) and 25% (5/20) of cats, respectively."
+        },
+        {
+          "result": "40%(8/20)에서 pleural effusion, 25%(5/20)에서 pericardial effusion이 있었으나 심장 원인으로 밝혀지지 않았다.",
+          "evidence_quote": "Pleural effusion was present in 40% (8/20) of cats and pericardial effusion in 25% (5/20) of cats, but a cardiac cause was not identified for these effusions."
+        },
+        {
+          "result": "초기 cTnI 중앙값은 0.37 ng/ml (IQR, 0.20-0.83)로 정상 상한 0.20 ng/ml를 초과하였다.",
+          "evidence_quote": "Median cTnI at initial evaluation was 0.37 ng/ml (interquartile range [IQR], 0.20-0.83; upper reference interval, 0.20 ng/ml)."
+        },
+        {
+          "result": "12주 항바이러스 치료 후 6마리 중 모두 cTnI가 정상범위인 <0.20 ng/mL로 감소하였다.",
+          "evidence_quote": "Repeat cTnI was performed after 12 weeks of antiviral treatment in 6 cats that initially had increased cTnI (median initial cTnI, 0.75 ng/mL) and, in all 6 cats, cTnI normalized to < 0.20 ng/mL."
+        }
+      ],
+      "authors_conclusion": "FIP를 가진 고양이는 cTnI 증가와 심실벽 두꺼워짐을 보일 수 있으며, 이는 myocarditis 또는 myocardial injury를 시사한다.",
+      "clinical_takeaway": "FIP를 가진 고양이에서 심장초음파와 cTnI 검사를 통해 심근 손상이나 myocarditis 가능성을 감지할 수 있습니다. 특히 left ventricular posterior wall의 두꺼워짐과 혈청 cTnI 증가가 흔히 관찰되며, 항바이러스제 치료 후 cTnI 정상화도 보고되어 일시적인 심근 손상 가능성을 시사합니다. 다만, pleural 및 pericardial effusion은 심장 기원이라기보다는 FIP의 전신성 영향으로 보이며, 본 결과는 FIP 환자에서 심장 평가를 고려할 근거를 제공하지만, 직접적인 심장 질환 연구는 아니므로 심장 질환 개별 평가 시 과도한 일반화는 주의해야 합니다.",
+      "limitations": [
+        "표본 크기가 20마리로 제한적임.",
+        "대조군이 없어 FIP 외 요인에 의한 심장 변화 구분이 제한적임.",
+        "12주 후 재평가는 cTnI 상승 고양이 6마리에서만 이루어져 전체 적용에 한계가 있음.",
+        "심장 조직학적 검사나 생검 정보가 없어 심근염 확진은 불가함.",
+        "초음파 및 혈청 marker만으로 심장손상의 기전 및 예후 설명에 제한이 있음.",
+        "항바이러스제 종류 및 치료 반응에 대한 상세 정보 부족.",
+        "요약문(abstract)만 제공되어 전체 연구 세부사항 파악 불가."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1093/jvimsj/aalag083",
+      "discovered_at": "2026-09-17 05:57:10.488699+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42139320/",
+      "summary_generated_at": "2026-11-30 04:20:35.728900+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Identification of an F13A1 frameshift variant associated with factor XIII deficiency in a Coonhound dog with severe coagulopathy.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -11208,19 +11555,20 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 796
+        "received": 789
       },
       "europe_pmc": {
-        "status": "ok",
-        "received": 607
+        "status": "failed",
+        "received": 0,
+        "error": "RuntimeError"
       }
     },
-    "started_at": "2026-11-29T03:44:04.172672+00:00",
-    "since": "2026-10-15",
-    "processed": 3,
+    "started_at": "2026-11-30T04:13:20.302444+00:00",
+    "since": "2026-10-16",
+    "processed": 5,
     "refreshed": 0,
-    "failed": 14,
-    "deferred": 1366,
-    "finished_at": "2026-11-29T03:50:12.391865+00:00"
+    "failed": 7,
+    "deferred": 1368,
+    "finished_at": "2026-11-30T04:25:09.995546+00:00"
   }
 }
