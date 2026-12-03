@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T18:24:34.917534+00:00",
-  "last_successful_collection": "2026-12-02T18:13:10.192739Z",
+  "generated_at": "2026-12-03T22:14:14.722423+00:00",
+  "last_successful_collection": "2026-12-03T22:06:06.573448Z",
   "mode": "live",
   "papers": [
     {
@@ -1149,6 +1149,72 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Dapagliflozin monotherapy for diabetes mellitus in a dog with mitotane-treated hypercortisolism.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-11-02",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Nov-02",
+      "doi": "10.1093/jvimsj/aalag272",
+      "pmid": "43118145",
+      "pmcid": "PMC13822812",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag272",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118145/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 논문은 mitotane-treated hypercortisolism을 갖는 개에서 dapagliflozin 단독 요법으로 당뇨병을 관리한 증례 보고로, 개 임상에 직접 적용 가능한 사례임을 보여준다. 당뇨와 부신피질기능항진증이 공존하는 환자에서 인슐린 없이도 혈당 조절이 가능함을 시사하기 때문이다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "endocrinology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "diabetes mellitus with hypercortisolism",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "Mitotane으로 치료받고 있는 hypercortisolism 환자 개에서 dapagliflozin 단독 요법이 당뇨병 조절에 효과적인지 평가하고 인슐린 투여 중단 가능성을 탐색하였다.",
+      "study_methods": "당뇨병과 부신피질기능항진증이 모두 진단된 7세 암컷 스패니얼 견을 대상으로 하였고, 초기에 trilostane과 인슐린 치료를 시도하였으나 혈당 조절 실패로 dapagliflozin(sodium-glucose cotransporter-2 inhibitor)을 도입하였다. 이후 trilostane를 mitotane으로 변경하고 치료 경과를 지속적으로 혈당 모니터링 및 임상 증상 평가와 함께 추적하였다. 인슐린 용량 조절과 투여 중단에 따른 혈당 변화 및 임상 양상을 평가하였다.",
+      "one_sentence_summary": "7세 요크셔 테리어 한 마리가 hypercortisolism 진단 후 당뇨병이 발생하였으며, 초기 trilostane과 인슐린 치료로는 혈당 조절이 부적절하였다. 이후 dapagliflozin을 첨가하였고, 여전히 임상 증상은 지속되어 trilostane를 mitotane으로 대체하였다. mitotane 치료 이후 혈당이 안정되면서 인슐린 점차 감량되어 결국 투여를 중단하였으며, dapagliflozin 단독으로 1년 넘게 인슐린 없이 혈당이 잘 조절되었다. 해당 증례는 mitotane과 SGLT2 inhibitor 병용 치료가 인슐린 투여 없이도 당뇨병 조절에 성공할 수 있음을 시사한다.",
+      "key_results": [
+        {
+          "result": "dapagliflozin 투여 후 4시간 이내에 혈당이 500mg/dL에서 약 250mg/dL로 감소하고 이후 안정적으로 유지되었다.",
+          "evidence_quote": "On day 20, dapagliflozin was introduced at a dose of 1 mg/kg3, PO, q24h at 13:00 h with 8 U of IGla300 given at 09:00 h. Within 4 h, blood glucose (BG) decreased from 500 mg/dL to approximately 250 mg/dL and remained stable throughout the rest of the day."
+        },
+        {
+          "result": "mitotane 치료 개시 후 인슐린과 dapagliflozin 투여를 중단했으나 23일간 혈당이 120mg/dL 미만으로 안정적으로 유지되었다.",
+          "evidence_quote": "The dog remained off dapagliflozin and insulin for 23 days (from day 88 to day 110), as both IG and BG were consistently < 120 mg/dL."
+        },
+        {
+          "result": "dapagliflozin 단독 요법으로 거의 12개월 후에도 평균 간질 혈당이 116mg/dL로 안정 유지되었고, 인슐린 투여가 필요 없었다.",
+          "evidence_quote": "At almost 12 months of follow-up from the initial presentation, clinical signs and IG remained well controlled (mean IG = 116 mg/dL) without exogenous insulin"
+        },
+        {
+          "result": "dapagliflozin 치료 시 저혈당증이 발생할 수 있어 인슐린 용량 조절 시 ketone 수치를 모니터링 할 필요가 있다.",
+          "evidence_quote": "Although objective data regarding insulin dose adjustments after SGLT2i initiation are lacking, clinical experience suggests that exogenous insulin requirements might decrease in some dogs. However, clinicians should recognize that the insulin dose required to suppress ketogenesis might differ from the dose needed solely for glycemic control."
+        }
+      ],
+      "authors_conclusion": "이 증례는 mitotane-treated hypercortisolism을 가진 개에서 dapagliflozin 단독 요법이 인슐린 투여 없이 당뇨병 조절을 가능하게 했음을 보여준다. 단일 사례로 명확한 역할 분리는 어려우나, 기존 mitotane와 인슐린 치료만으로는 이득을 보지 못한 점에 비추어 SGLT2i가 유의미한 기여를 했을 것으로 판단된다.",
+      "clinical_takeaway": "본 증례는 mitotane으로 치료 중인 hypercortisolism 합병 당뇨병 환자 개에서 dapagliflozin(SGLT2 inhibitor)의 단독 사용이 인슐린 투여 없이도 안정적인 혈당 조절을 가능케 했음을 보여줍니다. 이는 steroid-induced insulin resistance가 개선되고, dapagliflozin의 glycosuria 유발 작용이 혈당을 효과적으로 낮췄기 때문으로 해석할 수 있습니다. 그러나 인슐린 용량 조절 시에는 저혈당과 케톤혈증 발생 위험을 고려하여 신중한 모니터링이 필수적입니다. 본 결과는 단일 증례에 불과하므로 모든 hypercortisolism과 당뇨 동반 환자에게 일반화하기 어렵고, 보다 많은 연구가 필요함을 염두에 두어야 합니다.",
+      "limitations": [
+        "단일 환자 증례 보고로서 일반화 가능성이 제한적임.",
+        "비교군이나 무작위 배정이 없어 인과관계 확립이 어렵다.",
+        "mitotane와 dapagliflozin 각각의 효과를 분리 평가하지 못함.",
+        "장기 추적 관찰은 진행 중이며 잠재적 부작용과 안전성 평가가 미흡하다.",
+        "Abstract가 아닌 full text 기반이지만, 다기관 연구나 대규모 임상시험 결과가 아님."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 증례는 임상에서 흔히 병발하는 hypercortisolism과 당뇨 환자를 대상으로 신약인 dapagliflozin 단독 사용으로 인슐린 투여를 중단하고 우수한 혈당 조절을 이끌어낸 최초 사례 중 하나로, 직접 임상에 참고할 가치가 높습니다. 자세한 용량 조절과 경과 모니터링 방법이 제시되어 실제 적용에 도움을 주므로 치료 전략 확장의 근거로 권장합니다.",
+      "id": "doi:10.1093/jvimsj/aalag272",
+      "discovered_at": "2026-12-02 18:13:11.853914+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13822812",
+      "summary_generated_at": "2026-12-03 22:11:30.785790+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Lapatinib-based treatment in dogs with metastatic mammary carcinoma: a retrospective multicenter case series.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -1157,7 +1223,7 @@
       "publication_date_raw": "2026-Nov-02",
       "doi": "10.1093/jvimsj/aalag301",
       "pmid": "43118148",
-      "pmcid": null,
+      "pmcid": "PMC13822824",
       "publisher_url": "https://doi.org/10.1093/jvimsj/aalag301",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118148/",
       "source": "pubmed",
@@ -1227,7 +1293,7 @@
       "publication_date_raw": "2026-Nov-02",
       "doi": "10.1093/jvimsj/aalag307",
       "pmid": "43118300",
-      "pmcid": null,
+      "pmcid": "PMC13822880",
       "publisher_url": "https://doi.org/10.1093/jvimsj/aalag307",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118300/",
       "source": "pubmed",
@@ -5482,6 +5548,79 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42648350/",
       "summary_generated_at": "2026-10-23 01:31:48.261288+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Risk factors associated with lipaemic plasma in a cohort of canine blood donors.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": "2026-08-25",
+      "online_publication_date": "2026-08-25",
+      "publication_date_raw": "2026-Aug-25",
+      "doi": "10.1111/jsap.70188",
+      "pmid": "42642056",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70188",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42642056/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 건강한 개 헌혈자를 대상으로 혈장 지질 이상(lipaemic plasma) 발생 빈도와 위험 요인을 평가하여 임상 환경에서 혈액제제 관리 개선을 위한 구체적인 식이 및 공복 시간 권고안을 도출하였으므로 직접적인 임상적 관련성이 있습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "lipaemic plasma in canine blood donors",
+      "study_design": "prospective",
+      "sample_size": 296,
+      "sample_size_quote": "A total of 296 healthy canine blood donors enrolled in a university blood bank were prospectively included.",
+      "objective": "건강한 개 헌혈자에서 lipaemic plasma 발생 빈도와 관련 위험 요인, 특히 식이와 관련된 요인을 평가하고 이를 토대로 lipaemic plasma 발생을 줄이기 위한 권고안을 제시하고자 하였다.",
+      "study_methods": "건강한 개 296두를 대상으로 대학 헌혈은행에서 전향적으로 모집하였다. 신체검사 및 total T4를 포함한 혈액검사를 통해 건강 상태를 확인하였다. 성공적인 혈액 채취와 처리 후, 동결 냉동혈장 생산을 위한 혈장은 두 명의 눈가림 평가자가 turbidity/lipaemic index(0~4 등급)로 평가하였다. lipaemic plasma(3~4등급)와 non-lipaemic plasma(0~2등급)를 비교하였고, 일반화선형모형을 통해 lipaemic plasma와 관련된 위험 요인을 분석하였다.",
+      "one_sentence_summary": "건강한 개 296두를 대상으로 대학 헌혈은행에서 전향적 관찰 연구를 수행하여 blood plasma의 lipaemic 현상 발생 빈도와 위험 요인을 조사하였다. lipaemic plasma는 전체의 11.8%에서 관찰되었으며, 공복 시간(특히 4시간 이내 식사 후)과 식이 지방 함량, 그리고 raw diet 급여 여부가 주요 위험 인자로 밝혀졌다. 이는 혈장 채취 전 최소 4시간 공복 및 고지방 식이 특히 raw diet 급여를 피하는 것이 lipaemic plasma 발생을 줄이는 데 중요함을 시사한다.",
+      "key_results": [
+        {
+          "result": "전체 개 헌혈자 중 11.8%에서 lipaemic plasma가 관찰되었다.",
+          "evidence_quote": "The prevalence of lipaemic plasma in the donor cohort was 11.8%."
+        },
+        {
+          "result": "lipemic plasma 그룹의 마지막 식사까지 경과 시간은 평균 3.64 ± 0.95시간으로, non-lipaemic 그룹의 5.94 ± 0.63시간보다 유의하게 짧았다 (P = .008).",
+          "evidence_quote": "timing of the last meal (3.64 ± 0.95 vs. 5.94 ± 0.63 hours, P = .008)"
+        },
+        {
+          "result": "4시간 이내 식사 후 혈액 채취한 개에서 lipaemic plasma 발생 비율이 80.56%로, 4시간 이상 공복한 개의 47.69%에 비해 유의하게 높았다 (P < .001, OR: 1.15).",
+          "evidence_quote": "especially meals within 4 hours of collection (80.56 vs. 47.69%, P < .001 OR: 1.15)"
+        },
+        {
+          "result": "식이 지방 함량이 높은 군(46.8 ± 7.93 g/1000 kcal)에서 lipaemic plasma 발생이 더 많았고, non-lipaemic 군은 40.8 ± 1.09 g/1000 kcal이었다.",
+          "evidence_quote": "dietary fat content (46.8 ± 7.93 vs. 40.8 g/1000 kcal ± 1.09)"
+        },
+        {
+          "result": "raw diet를 급여하는 개는 lipaemic plasma 발생 위험이 19.44%로, 비급여군의 3.88%보다 유의하게 높았다 (P = .001, OR: 1.37).",
+          "evidence_quote": "feeding a raw diet (19.44% vs. 3.88%, P = .001 OR: 1.37)"
+        },
+        {
+          "result": "lipemic plasma 그룹은 중성지방 수치가 2.26 ± 0.36 mmol/L로, non-lipaemic 그룹의 0.91 ± 0.05 mmol/L보다 유의하게 높았다 (P < .001).",
+          "evidence_quote": "triglyceridaemia (2.26 ± 0.36 vs. 0.91 ± 0.05 mmol/L, P < .001)"
+        }
+      ],
+      "authors_conclusion": "lipemic plasma 발생을 최소화하기 위해서는 채혈 전 4시간 공복 유지 및 지방 함량이 높은 식이, 특히 raw diet 급여를 피하는 것이 권장된다. 이는 헌혈 혈장 손실을 줄이기 위한 실용적인 지침을 제공한다.",
+      "clinical_takeaway": "건강한 개 헌혈자에서 lipaemic plasma는 약 11.8%에서 발생하며, 공복 시간이 짧고 특히 4시간 이내 식사 후 채혈 시 위험이 크게 증가합니다. 지방 함량이 높은 식이, 특히 raw diet 급여는 lipaemic plasma 발생에 유의한 위험 인자로 확인되어, 개 헌혈자 관리 시 최소 4시간의 공복과 함께 고지방 또는 raw diet 급여 제한이 실용적인 예방책이 될 수 있습니다. 다만, 본 연구는 단일 대학 혈액은행의 전향적 관찰 연구로, 타 환경이나 더 다양한 개체군에 일반화할 때는 주의가 필요합니다.",
+      "limitations": [
+        "단일 대학 혈액은행에서 모집된 개체군으로 일반 병원 상황이나 다른 지역 헌혈자에 대한 외삽이 제한적일 수 있다.",
+        "헌혈 전 식사 기록이 주로 사전 조사에 의존하였으며, 식이 지방 함량 산출에 오차가 존재할 수 있다.",
+        "혈장 lipaemic 여부 평가가 turbidity index 기반이므로 정량적 혈중 지질 수치와 완전한 상관관계는 아닐 수 있다.",
+        "후향적 분석에 대한 제한점은 없으나, 장기간 추적관찰 데이터는 보고되지 않았다.",
+        "임상적 결과(예: 혈장 제품의 치료 효능이나 안전성 등)와의 관계는 명확하지 않다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "개 헌혈자에서 혈장 lipaemia를 줄이기 위한 실용적이고 구체적인 공복 및 식이 지침을 제공하여 혈액 제품의 품질 관리와 손실 예방에 직결되는 임상적 가치가 높기 때문이다.",
+      "id": "doi:10.1111/jsap.70188",
+      "discovered_at": "2026-09-17 05:57:03.721520+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42642056/",
+      "summary_generated_at": "2026-12-03 22:09:58.929544+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -11949,19 +12088,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 809
+        "received": 811
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 554
+        "received": 566
       }
     },
-    "started_at": "2026-12-02T18:13:10.192796+00:00",
-    "since": "2026-10-18",
+    "started_at": "2026-12-03T22:06:06.573489+00:00",
+    "since": "2026-10-19",
     "processed": 2,
     "refreshed": 0,
-    "failed": 12,
-    "deferred": 1381,
-    "finished_at": "2026-12-02T18:24:34.752930+00:00"
+    "failed": 10,
+    "deferred": 1383,
+    "finished_at": "2026-12-03T22:14:14.595817+00:00"
   }
 }
