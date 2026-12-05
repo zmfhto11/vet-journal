@@ -1,9 +1,70 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T11:33:24.989833+00:00",
-  "last_successful_collection": "2026-12-04T11:31:35.040285Z",
+  "generated_at": "2026-12-05T04:28:12.374912+00:00",
+  "last_successful_collection": "2026-12-05T04:20:14.335952Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "What insights does clinical pastoral education offer for supporting clients and care teams in veterinary end-of-life care?",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-12-03",
+      "online_publication_date": "2026-12-03",
+      "publication_date_raw": "2026-Dec-03",
+      "doi": "10.2460/javma.26.09.0746",
+      "pmid": "43131665",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.09.0746",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43131665/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "본 연구는 veterinary end-of-life care에 적용 가능한 clinical pastoral education의 원리를 탐구하며, 임상 현장에 직접적 개입이나 치료 효과 데이터는 제공하지 않습니다. 따라서 수의 임상에서 직접적인 치료 방침 변경보다는 의료진과 보호자 지원 방안 개발에 간접적인 영향을 줄 수 있습니다.",
+      "primary_category": "other",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "disease_or_topic": "veterinary end-of-life care",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "이 연구는 clinical pastoral education 원리를 수의학 임종 케어에 적용할 때 임상가의 존재감, 자기성찰, 의미 중심 대화 능력이 어떻게 향상될 수 있는지를 탐구하는 것이 목적입니다.",
+      "study_methods": "이 문헌은 기존 veterinary end-of-life care 커뮤니케이션 틀에 clinical pastoral education에서 제시하는 자기성찰, 의미 탐색 대화, 의도적 존재감, 팀 내 반영의 원리를 제안하며 이들 원리의 수의 임상 적용 가능성을 개념적으로 분석하였습니다.",
+      "one_sentence_summary": "수의 임종 케어 현장에서 clinical pastoral education의 원리를 적용하면 임상가의 존재감과 자기성찰, 의미 중심 대화 능력이 향상될 수 있음을 문헌에서 개념적으로 제안하였습니다. 본 논의는 이러한 원리들이 보호자와 의료진이 euthanasia 과정에서 존재하는 실존적 고통을 인지하고, 진정한 공감 및 전문적 안녕 향상에 기여할 수 있음을 시사합니다. 이 연구는 직접적인 임상시험은 아니며 이론적 검토에 그치고 있습니다.",
+      "key_results": [
+        {
+          "result": "clinical pastoral education는 임상가의 존재감, 자기반성, 의미 중심 대화 능력을 향상시킴으로써 수의학 임종 케어에서 보호자와 의료진 지원에 기여할 수 있다.",
+          "evidence_quote": "incorporating clinical pastoral education contributes an additional perspective focused on cultivating the clinician's capacity for presence, reflective self-awareness, and meaning-centered care (conversations exploring what a loss means to the person)"
+        },
+        {
+          "result": "이 원리는 euthanasia 과정에서 보호자와 수의료진의 실존적 고통을 인정하고, compassion fatigue를 완화하며, 수의 전문직의 안녕을 증진할 수 있다.",
+          "evidence_quote": "These skills may benefit clients and veterinary teams navigating euthanasia by acknowledging existential distress (suffering when illness or loss threatens meaning or purpose), mitigating compassion fatigue, and enhancing veterinary professional well-being"
+        },
+        {
+          "result": "clinical pastoral education의 원리를 수의 임상에 적용할 때 의도적 존재감, 의미 중심 대화, 자기 인식, 팀 반영이 강조된다.",
+          "evidence_quote": "This viewpoint examines how clinical pastoral education principles can be adapted to veterinary practice, emphasizing intentional presence, meaning-centered conversations, self-awareness, and team reflection."
+        }
+      ],
+      "authors_conclusion": "clinical pastoral education 원리는 veterinary end-of-life care에서 보호자와 임상가가 경험하는 실존적 고통과 직무 스트레스를 완화하고 의미 중심 케어를 촉진할 수 있으나, 이는 개념적 고찰에 그치며 추가 연구가 필요하다.",
+      "clinical_takeaway": "수의학 임종 케어 시 보호자 및 의료진의 심리적 부담과 실존적 고통은 흔한 문제입니다. 본 연구에서 제시한 clinical pastoral education의 원리들은 임상가가 더 깊은 자기성찰과 의미 탐색 대화를 통해 이러한 고통을 이해하고 완화시키는 데 도움을 줄 수 있음을 시사합니다. 이는 euthanasia와 같은 어려운 상황에서도 의료진의 compassion fatigue를 감소시키고 전문직의 안녕을 향상시킬 잠재력이 있습니다. 다만, 이 논의는 임상적 관찰이나 실증적 연구가 아닌 이론적 관점임을 감안해야 하며, 실제 수의 임상 적용을 위한 후속 연구가 필요합니다.",
+      "limitations": [
+        "이 연구는 개념적 고찰로서 임상적 개입 또는 치료 성과에 대한 실증적 데이터가 부재합니다.",
+        "보호자 및 의료진의 실제 경험에 대한 정량적 또는 정성적 연구가 포함되어 있지 않습니다.",
+        "임상 적용 가능성을 논의하였으나 구체적 프로토콜이나 교육 방안에 대한 제안은 제한적입니다.",
+        "초록 정보만 제공되어 전체 연구 세부 내용과 제한점을 완전하게 파악하기 어렵습니다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.2460/javma.26.09.0746",
+      "discovered_at": "2026-12-04 11:31:36.328461+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43131665/",
+      "summary_generated_at": "2026-12-05 04:22:57.597033+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "Dorsal Interlaminar Biportal Endoscopic Spine Surgery for Lateralized Cervical Intervertebral Disc Extrusion in Two Dogs.",
       "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
@@ -7124,6 +7185,80 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Clinical practices in the management of cervical Hansen type I intervertebral disc herniation among veterinary neurologists in North America and Europe.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": null,
+      "online_publication_date": "2026-07-23",
+      "publication_date_raw": "2026-Dec",
+      "doi": "10.1111/jsap.70181",
+      "pmid": "42493469",
+      "pmcid": "PMC13826877",
+      "publisher_url": "https://doi.org/10.1111/jsap.70181",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42493469/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 ACVIM 및 ECVN 인증 수의 신경학자들을 대상으로 한 설문조사를 통해 개에서 발생하는 cervical Hansen type I intervertebral disc herniation의 임상적 관리 실태를 평가하였으며, 개 환자에 직접 적용 가능한 임상 근거를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "neurology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "cervical Hansen type I intervertebral disc herniation",
+      "study_design": "other",
+      "sample_size": 198,
+      "sample_size_quote": "Of 233 responses, 198 met inclusion criteria.",
+      "objective": "본 연구의 목적은 American College of Veterinary Internal Medicine Neurology specialty 및 European College of Veterinary Neurology에서 교육 받은 수의학 신경학자들을 대상으로 cervical Hansen type I IVDH의 진단, 수술 적응증, 치료법 및 예후 인자 관련 임상 진료 방침의 현황을 파악하는 것입니다.",
+      "study_methods": "2025년 10월에서 11월 사이에 ACVIM 및 ECVN 신경학자들을 대상으로 한 익명 웹 기반 설문조사를 실시하였으며, 설문 내용은 진단 영상법, 수술 적응증, 수술 기법, 신경천자, 진통 관리, 약물치료, 활동 제한 그리고 예후 인자에 관한 항목으로 구성되었습니다. 233명의 설문 응답 중 198명이 분석에 포함되었으며, 북미와 유럽 신경학자들의 답변을 비교 분석하였습니다.",
+      "one_sentence_summary": "198명의 ACVIM 및 ECVN 수의 신경학자를 대상으로 한 설문조사에서 MRI가 cervical Hansen type I IVDH 진단에 주로 사용되었고, 신경학적 결손이 없는 단발성 경부통에서는 수술 권유가 드물었으나, 재발성 혹은 치료에 반응 없는 통증, 보행 가능한 tetraparesis, 보행 불가능 tetraparesis 혹은 tetraplegia의 경우 수술 권고가 높았습니다. 98.4%가 ventral slot decompression을 선호하였으며, ACVIM 소속 신경학자가 ECVN에 비해 예방적 fenestration과 corticosteroid 사용, 엄격한 crate confinement 권고를 더 많이 하는 반면 ECVN은 NSAIDs와 opioid 기반 진통법, 그리고 foraminal injections 사용이 더 많았습니다.",
+      "key_results": [
+        {
+          "result": "MRI가 cervical Hansen type I IVDH 진단에 가장 많이 사용되었으며, 93.9%의 응답자가 MRI를 주요 영상 진단법으로 선택하였다.",
+          "evidence_quote": "When asked about their primary imaging modality for confirming a diagnosis of type I cervical IVDH in dogs, most respondents (172; 93.9%) reported using MRI."
+        },
+        {
+          "result": "처음 경부통으로 내원한 신경학적 결손 없는 경우에서 수술은 18.6%만 권고되었으나, 재발성 또는 치료에 반응 없는 경부통에서는 97.3%, ambulatory tetraparesis에서는 64.5%, non-ambulatory tetraparesis에서는 96.2%, tetraplegia에서는 97.8%가 수술을 권고하였다.",
+          "evidence_quote": "Cervical pain without neurological deficits (first presentation) | | 18.6 | | Cervical pain without neurological deficits (repeated presentation ± refractory to medical management) | | 97.3 | | Ambulatory tetraparesis | | 64.5 | | Non‐ambulatory tetraparesis | | 96.2 | | Tetraplegia with normal ventilation | | 97.8"
+        },
+        {
+          "result": "응답자의 98.4%(180명)가 ventral slot decompression을 수술법으로 사용하며, hemilaminectomy 및 dorsal laminectomy는 극소수에서만 시행되었다.",
+          "evidence_quote": "Nearly all respondents (180; 98.4%) selected ventral slot. One respondent selected hemilaminectomy, one dorsal laminectomy and one indicated not performing decompressive surgery."
+        },
+        {
+          "result": "ACVIM과 ECVN 간 치료 및 진통법 차이가 관찰되었는데, ACVIM은 corticosteroids 및 엄격한 crate confinement을 더 자주 사용한 반면, ECVN은 NSAIDs와 opioid 기반 국소 및 bolus 진통법, 그리고 foraminal injections 사용이 더 빈번하였다.",
+          "evidence_quote": "Compared with European College of Veterinary Neurology neurologists, American College of Veterinary Internal Medicine neurologists reported more frequent use of corticosteroids and strict crate confinement, whereas European College of Veterinary Neurology neurologists more commonly reported use of non-steroidal anti-inflammatory drugs and opioid-based local or bolus analgesic techniques. Additionally, European College of Veterinary Neurology neurologists reported more frequent use of foraminal injections."
+        },
+        {
+          "result": "신경학적 손상 정도가 수술 긴급성 결정에 영향을 미치며, non-ambulatory tetraparesis와 tetraplegia(특히 hypoventilation 동반 시)에서 즉시 수술 권고가 많았다.",
+          "evidence_quote": "For tetraplegic dogs, particularly those with hypoventilation, most viewed surgery as an emergency procedure, with the majority indicating immediate intervention regardless of time of day."
+        },
+        {
+          "result": "수술 후 가장 흔한 합병증은 지속적 통증(43.9%)이며, 출혈(14.3%)과 신경학적 상태 악화(10.4%)도 관찰되었다.",
+          "evidence_quote": "Table 5 Most commonly encountered postoperative complications in dogs following type I cervical IVDH surgery | Postoperative complication | | % of respondents | | Persistent pain | | 43.9 | | Haemorrhage or hematoma | | 14.3 | | Worsening of neurological status | | 10.4 | | Respiratory compromise | | 2.2 | | Surgical site infection | | 1.6 | | Other | | 15.4 | | No complications | | 12.1 | Postoperative care To characterise postoperative pain management practices, we asked respondents which medications they typically administer in the immediate postoperative period. Gabapentin and non‐steroidal anti‐inflammatory drugs (NSAIDs) were among the most frequently selected options, followed by opioids and corticosteroids."
+        }
+      ],
+      "authors_conclusion": "설문조사 결과, cervical Hansen type I IVDH의 관리에 있어 진단 영상 및 감압 수술 방법에 관한 의견은 대체로 일치하였으나, 진통 전략, 약물 치료 및 활동 제한에 있어 지역에 따른 상당한 차이가 관찰되었다. 이러한 차이는 훈련 방법 및 지역 진료 문화 차이를 반영하며, 예방적 fenestration, 최적의 항염증 요법, foraminal injections의 장기 효과, 엄격한 crate rest의 필요성에 관한 근거 마련이 요구된다.",
+      "clinical_takeaway": "이번 연구는 수의학 신경학자들 사이에서 cervical Hansen type I IVDH의 진단과 중증 신경학적 손상이 있는 경우 수술 치료가 표준임을 확인하였으며, 경증 통증 환자에서의 수술 권고는 제한적임을 보여줍니다. ACVIM과 ECVN 간에 corticosteroids와 NSAIDs, 엄격한 crate confinement 등 약물 및 재활 관리 방식에서 차이가 있어, 지역적 치료 정책과 규제 차이가 반영된 것으로 해석됩니다. fenestration의 예방적 시행은 ACVIM 소속 신경학자에게서 더 흔했으며, 이는 재발 예방 효과 및 합병증 위험을 저감할 수 있어 추가 연구가 필요합니다. 본 연구는 치료 결정에 영향을 주는 요인과 치료 시점에 대한 임상적 합의를 지원하며, 수술 시기 결정에 신경학적 상태가 핵심 역할을 함을 보여줍니다. 그러나 아직 항염증제 선택, foraminal injection의 효과, 활동 제한 기간 등에 대해 표준화된 지침이 없어, 향후 전향적 연구를 통한 가이드라인 개발이 중요합니다.",
+      "limitations": [
+        "ECVN 응답자 수가 ACVIM에 비해 적어 그룹 간 차이가 실제 임상 차이를 완전히 반영하지 않을 수 있음",
+        "설문조사 연구로서 직접적인 치료 효과 분석이나 전향적 임상 시험이 아님",
+        "전체 응답률이 32.0% (ACVIM) 및 9.7% (ECVN)로 제한적이며, 자발적 참여자 편향 가능성 존재",
+        "임상적 세부 사항, 예후 인자와 치료 결과 간 인과관계는 평가하지 않음",
+        "후방 교차 통계검증 및 다중 비교 보정이 적용되지 않음"
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 북미 및 유럽 수의 신경학 전문가 198명을 포함한 실환자 관련 대규모 설문을 기반으로 cervical Hansen type I IVDH의 진단과 치료 경향을 직접 평가하였으며, 임상 의사결정에 중요한 시술 적응증, 수술 기법 차이, 약물 및 재활 관리 방식에 대한 객관적 데이터를 제시합니다. 따라서 현 임상 현실을 반영하고 미래 연구 방향과 가이드라인 개발에 유의미한 근거로 활용 가능하여 추천합니다.",
+      "id": "doi:10.1111/jsap.70181",
+      "discovered_at": "2026-12-02 18:13:13.530989+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13826877",
+      "summary_generated_at": "2026-12-05 04:26:46.088641+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Automated acute pain assessment in brachycephalic cats with ocular pain using the Feline Grimace Scale.",
       "journal": "Journal of the American Veterinary Medical Association",
       "journal_id": "javma",
@@ -7266,6 +7401,75 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42478480/",
       "summary_generated_at": "2026-11-04 03:01:30.840501+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Anaesthetic management of dogs with myxomatous mitral valve disease: results of a questionnaire survey of veterinary anaesthesiologists.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": null,
+      "online_publication_date": "2026-07-19",
+      "publication_date_raw": "2026-Dec",
+      "doi": "10.1111/jsap.70180",
+      "pmid": "42473271",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70180",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42473271/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 myxomatous mitral valve disease (MMVD)를 가진 개들의 마취 관리를 주제로 하며, 수의 마취과 전문의를 대상으로 한 설문조사를 통해 실제 임상에서 선호되는 마취 전략과 약물 사용 경향을 평가하고 있어, MMVD 환자 개의 마취 관리에 직접적으로 적용 가능한 최신의 전문가 의견을 제시하고 있습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "anesthesia",
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "myxomatous mitral valve disease",
+      "study_design": "other",
+      "sample_size": 21,
+      "sample_size_quote": "21 respondents demonstrated a progressive shift towards higher ASA classifications and increased likelihood of cardiovascular support.",
+      "objective": "MMVD를 가진 개들의 마취 관리에 대해 미국의 보드 인증 수의 마취과 전문의들을 대상으로 현행 임상 선호도와 의견을 평가하고자 하였다.",
+      "study_methods": "American board-certified veterinary anaesthesiologists 총 21명이 참여한 횡단면 설문조사로, MMVD 질병 단계별(B1, B2, C)로 분류된 7가지 표준화된 임상 시나리오에 따른 ASA 신체 상태 분류, 진정 전 약물 선택, ketamine 및 dobutamine 사용 가능성, 수술 중 체액 요법 비율에 대한 5점 Likert 척도 설문을 실시하였다. 응답은 동의, 중립, 반대로 요약 분석되었다.",
+      "one_sentence_summary": "MMVD 질환 단계(B1에서 C까지)가 점진적으로 증가하는 21명의 보드 인증 수의 마취과 전문의를 대상으로 설문조사를 시행하였다. MMVD 진행에 따라 ASA 분류가 높아지고 심혈관 지원 약물인 dobutamine 사용 가능성도 증가하였다. opioid를 중심으로 한 premedication이 선호되었으나 acepromazine이나 ɑ-2 agonists 병용은 진행된 단계에서 회피하는 경향을 보였다. ketamine은 초기 단계에서 주로 사용되었으며, 후기 단계에서는 덜 선호되었다. 수술 중 체액 요법으로는 2~3 mL/kg/hour의 낮은 투여량이 특히 진행환자에서 선호되었다.",
+      "key_results": [
+        {
+          "result": "MMVD 중증도가 증가할수록 21명의 응답자들은 ASA 신체 상태 분류를 더 높게 평가하고 심혈관 지원 가능성을 높게 보았다.",
+          "evidence_quote": "As MMVD severity increased, 21 respondents demonstrated a progressive shift towards higher ASA classifications and increased likelihood of cardiovascular support."
+        },
+        {
+          "result": "opioid 기반의 premedication 전략이 전반적으로 선호되었으며, acepromazine 또는 ɑ-2 agonists를 포함하는 조합은 진행된 병기에서는 점점 기피되었다.",
+          "evidence_quote": "Opioid-based premedication strategies were generally favoured, while combinations including acepromazine or ɑ-2 agonists were increasingly avoided in advanced disease stages."
+        },
+        {
+          "result": "ketamine 사용은 초기 MMVD 단계에서 더 흔히 지지되었으나, stage C에서는 덜 권장되었다.",
+          "evidence_quote": "Ketamine use was more commonly supported in earlier disease stages and less frequently endorsed in stage C cases."
+        },
+        {
+          "result": "수술 중 체액 요법은 2~3 mL/kg/hour의 낮은 투여 속도가 모든 시나리오에서 선호되었으며, 특히 진행된 MMVD 환자에서 더욱 그러하였다.",
+          "evidence_quote": "Lower intraoperative fluid rates (2 to 3 mL/kg/hour) were preferred across scenarios, particularly in advanced MMVD."
+        },
+        {
+          "result": "dobutamine 사용 가능성은 MMVD 질병 중증도가 높아질수록 증가하였다.",
+          "evidence_quote": "The likelihood of dobutamine use increased with disease severity."
+        }
+      ],
+      "authors_conclusion": "본 설문조사는 MMVD가 진행된 개의 마취 관리에 대해 수의 마취과 전문의들 사이에서 신중한 접근에 대한 상당한 합의가 있음을 강조한다. 병기 진행 정도가 약물 선택, 체액 요법, 심혈관 지원 전략에 강력한 영향을 미쳤다. 따라서 명확한 임상 지침이 없는 상황에서 전문가 의견의 이해가 MMVD 환자 마취 관리에 도움을 줄 수 있다.",
+      "clinical_takeaway": "MMVD 중증도에 따른 수의 마취과 전문의들의 선호도 연구로서, MMVD 단계가 높을수록 ASA 등급 상향과 함께 opioid 위주 premedication, ketamine 회피, 저용량 체액 요법(2~3 mL/kg/h) 및 dobutamine 사용 증가가 관찰되었다. 이는 진행된 MMVD 환자의 마취 시 순환기계 부담을 최소화하고 안전성을 확보하기 위한 일반적인 임상적 노력을 반영한다. 따라서 MMVD 치료 계획 수립 시 병기별 마취 관리 전략 차이를 고려하는 것이 권장되나, 본 연구는 설문조사 기반으로 실제 임상 결과에 대한 직접적 비교나 무작위 시험 결과는 아닐 수 있다는 점에서 신중한 적용이 필요하다.",
+      "limitations": [
+        "설문조사 방식으로 전문가 의견을 수집하였으며, 실제 환자 치료 결과를 평가한 전향적 연구가 아님.",
+        "총 21명의 응답자라는 비교적 적은 표본 크기로 일반화에 제한이 있을 수 있음.",
+        "정확한 임상 상황이나 환자 세부 특성에 따른 처치 차이에 대한 상세 분석 부재.",
+        "초록만 제공되어 전체 논문의 세부 방법론과 결과, 통계 분석 검토가 불가능."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/jsap.70180",
+      "discovered_at": "2026-12-02 18:13:13.569037+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42473271/",
+      "summary_generated_at": "2026-12-05 04:28:09.541516+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -12084,23 +12288,23 @@
     }
   ],
   "health": {
-    "status": "ok",
+    "status": "partial",
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 812
+        "received": 811
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 495
+        "received": 499
       }
     },
-    "started_at": "2026-12-04T11:31:35.040343+00:00",
-    "since": "2026-10-20",
-    "processed": 0,
+    "started_at": "2026-12-05T04:20:14.336038+00:00",
+    "since": "2026-10-21",
+    "processed": 3,
     "refreshed": 0,
-    "failed": 0,
-    "deferred": 1394,
-    "finished_at": "2026-12-04T11:33:24.810858+00:00"
+    "failed": 11,
+    "deferred": 1381,
+    "finished_at": "2026-12-05T04:28:12.202773+00:00"
   }
 }
