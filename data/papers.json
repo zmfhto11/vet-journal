@@ -1,9 +1,76 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T04:28:12.374912+00:00",
+  "generated_at": "2026-12-06T04:00:42.427208+00:00",
   "last_successful_collection": "2026-12-05T04:20:14.335952Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "Short- and Long-Term Complications Between Unilateral and Single-Session Bilateral Surgery for Humeral Intracondylar Fissure in 90 Dogs.",
+      "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+      "journal_id": "vcot",
+      "publication_date": "2026-12-04",
+      "online_publication_date": "2026-12-04",
+      "publication_date_raw": "2026-Dec-04",
+      "doi": "10.1055/a-3015-1691",
+      "pmid": "43139350",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1055/a-3015-1691",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43139350/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "90마리 반려견에서 시행한 humeral intracondylar fissure 치료법 비교 연구로, 수술 방법별 합병증 발생 위험과 장기 재수술률을 평가하여 임상에서 치료 전략 선택에 직접적으로 적용 가능하기 때문입니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "orthopedics",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "humeral intracondylar fissure",
+      "study_design": "retrospective",
+      "sample_size": 90,
+      "sample_size_quote": "Ninety dogs were included (61 in UTS and 29 in BSSTS).",
+      "objective": "humeral intracondylar fissure가 있는 강아지에서 unilateral transcondylar screw(UTS)와 single-session bilateral transcondylar screw(BSSTS) 수술 후 단기 및 장기 합병증을 비교하고 위험요인을 평가하였다.",
+      "study_methods": "2018년부터 2024년 사이에 다기관 후향적 디자인으로 humeral intracondylar fissure 진단을 받은 강아지 90마리가 TS 수술을 받았다. UTS(61마리)와 BSSTS(29마리) 두 그룹으로 나누어 90일 이내 발생하는 단기 합병증과 그 이후 발생하는 장기 합병증을 조사했다. 장기 추적은 Liverpool Osteoarthritis in Dogs (LOAD) 설문지를 통해 이루어졌으며, 카이제곱 검정을 통해 두 그룹 간 합병증 차이를 분석했다.",
+      "one_sentence_summary": "이 연구는 2018년부터 2024년까지 humeral intracondylar fissure 진단을 받은 90마리 반려견(UTS 61마리, BSSTS 29마리)을 대상으로 unilateral과 single-session bilateral transcondylar screw 수술 후 합병증 발생률과 장기 재수술율을 후향적으로 평가하였다. 단기 합병증은 UTS 그룹에서 63개의 팔꿈치 중 27개에서 발생했으며(경증 11, 중증 16), BSSTS 그룹에서는 29마리 중 14마리에서 발생(경증 4, 중증 10)하였다. 장기적으로 BSSTS 그룹에서 6마리가 임플란트 실패로 재수술을 받았고, UTS 그룹에서는 3마리가 재수술을 받았다. 단회 양측 수술은 임플란트 실패에 의한 재수술 위험이 높았다.",
+      "key_results": [
+        {
+          "result": "UTS 그룹에서 단기 합병증은 63개의 팔꿈치 중 27건(경증 11건, 중증 16건)이었다.",
+          "evidence_quote": "Short-term, 27/63 elbows in UTS had complications, with 11/63 minor and 16/63 major."
+        },
+        {
+          "result": "BSSTS 그룹에서 단기 합병증은 29마리 중 14건(경증 4건, 중증 10건) 발생하였다.",
+          "evidence_quote": "In the BSSTS group, a total of 14/29 dogs had complications, with 4/29 minor and 10/29 major."
+        },
+        {
+          "result": "장기 합병증으로 BSSTS 그룹에서 6마리가 재수술을 받았고, UTS 그룹에서는 3마리가 재수술을 받았다.",
+          "evidence_quote": "For long-term complications, in the BSSTS group, six dogs required revision surgery compared with three dogs in the UTS group."
+        },
+        {
+          "result": "Single-session bilateral transcondylar screw 수술은 implant failure로 인한 재수술 위험 증가와 연관되었다.",
+          "evidence_quote": "Bilateral single-session TS surgeries were associated with a higher risk of revision surgery due to implant failure."
+        }
+      ],
+      "authors_conclusion": "단회 양측 TS 수술은 implant failure로 인한 재수술 위험이 더 높게 나타났다.",
+      "clinical_takeaway": "humeral intracondylar fissure 치료 시 unilateral TS와 single-session bilateral TS 수술 후 발생하는 단기 및 장기 합병증을 비교한 결과, BSSTS는 임플란트 실패로 인한 재수술 위험이 더 컸다. 따라서 양측 수술을 한 번에 하는 전략은 합병증과 재수술 가능성을 고려해 신중히 결정해야 한다. 이 연구는 다기관 후향적 설계로 강아지 임상 상황을 반영하지만, 무작위배정이 없고 장기 추적 데이터가 제한적이므로 결과 일반화에 주의가 필요하다.",
+      "limitations": [
+        "후향적 연구 디자인으로 인과관계 추론에 제한적임",
+        "무작위화 및 대조군 설정이 없어 선택 편향 가능성 존재",
+        "LOAD 설문지에 의존한 장기 추적로 일부 객관적 진단 정보 부재",
+        "다기관 데이터임에도 각 기관별 치료 및 평가 편차가 있을 수 있음",
+        "재수술 외 다른 장기 합병증 발생률에 대한 상세 정보 부족",
+        "임상 결과에 영향을 줄 수 있는 임플란트 종류나 수술 기술 차이에 대한 분석 미흡"
+      ],
+      "recommended": true,
+      "recommendation_reason": "90마리 반려견 임상 자료를 기반으로 unilateral과 single-session bilateral TS 수술 후 장단기 합병증 및 재수술 위험을 명확히 비교하여 임상적 의사결정에 직접적이고 실질적인 근거를 제공하기 때문이다.",
+      "id": "doi:10.1055/a-3015-1691",
+      "discovered_at": "2026-12-06 03:55:22.339267+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43139350/",
+      "summary_generated_at": "2026-12-06 03:56:33.022675+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "What insights does clinical pastoral education offer for supporting clients and care teams in veterinary end-of-life care?",
       "journal": "Journal of the American Veterinary Medical Association",
@@ -7404,6 +7471,59 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Intracavity catheter fragmentation during modified Seldinger pericardiocentesis and thoracocentesis in two dogs.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": null,
+      "online_publication_date": "2026-07-19",
+      "publication_date_raw": "2026-Dec",
+      "doi": "10.1111/jsap.70173",
+      "pmid": "42472666",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70173",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42472666/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "두 마리 개에서 modified Seldinger법을 이용한 pericardiocentesis와 thoracocentesis 중에 small-bore wire-guided thoracostomy drain가 파절되는 사례를 구체적으로 보고하였으며, 이는 해당 시술 중 발생할 수 있는 중요한 합병증을 다루고 있기 때문입니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "emergency_critical_care",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "Intracavity catheter fragmentation",
+      "study_design": "case_report",
+      "sample_size": 2,
+      "sample_size_quote": "two canine cases involving fracture of a small-bore wire-guided thoracostomy drain during pericardiocentesis and thoracocentesis",
+      "objective": "두 마리의 개에서 modified Seldinger법으로 수행된 pericardiocentesis 및 thoracocentesis 중에 intracavity catheter 파절 사건을 보고하고, 관련 임상 양상, 진단, 중재 및 결과를 기술하는 것이 목적입니다.",
+      "study_methods": "임상 기록을 검토하여 두 마리 사례에 대한 신호상태, 증상, 진단 소견, 시술 과정, 중재 및 임상 경과를 추출하였습니다. 각 개별 사례에서 modified Seldinger법으로 pericardiocentesis와 thoracocentesis가 시행되는 동안 catheter fragment가 발생한 상황을 상세히 기록하였습니다.",
+      "one_sentence_summary": "이 보고에서는 두 마리 개에서 modified Seldinger pericardiocentesis 및 thoracocentesis 중 small-bore wire-guided thoracostomy drain가 파절된 사례를 분석하였습니다. 임상 기록을 통해 해당 사건의 신호상태, 진단, 시술과정 및 중재 내용, 결과가 기술되었으며, 이는 시술 중 드물지만 중대한 합병증 가능성을 시사합니다.",
+      "key_results": [
+        {
+          "result": "두 마리 개에서 pericardiocentesis 및 thoracocentesis 중 small-bore wire-guided thoracostomy drain가 파절되었다.",
+          "evidence_quote": "two canine cases involving fracture of a small-bore wire-guided thoracostomy drain during pericardiocentesis and thoracocentesis"
+        }
+      ],
+      "authors_conclusion": "modified Seldinger법을 이용한 pericardiocentesis 및 thoracocentesis 중 catheter 파절은 드물지만 발생할 수 있는 합병증이며, 시술 시 주의가 필요하다고 결론지었습니다.",
+      "clinical_takeaway": "modified Seldinger법으로 pericardiocentesis 또는 thoracocentesis를 진행할 때 small-bore wire-guided thoracostomy drain의 파절 위험이 존재함을 인지해야 합니다. 이 연구는 두 건의 임상 사례를 통해 시술 중 발생할 수 있는 기계적인 합병증을 구체적으로 보여주어, 시술자의 주의와 장비 상태 점검이 필수적임을 강조합니다. 본 결과는 유사 시술을 계획하는 수의사에게 합병증 예방과 대처에 관한 중요한 정보를 제공하지만, 사례 수가 적어 일반화에는 신중을 기해야 합니다.",
+      "limitations": [
+        "증례 보고로서 대상 개수가 적어 연구 결과 일반화에 제한이 있음",
+        "단편적인 임상 기록 기반으로, 상세한 시술 환경이나 장비 상태가 불명확함",
+        "abstract 수준의 증거로, 전체 연구 방법론이나 장기 추적 관찰 정보가 부족함"
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/jsap.70173",
+      "discovered_at": "2026-12-02 18:13:15.492626+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42472666/",
+      "summary_generated_at": "2026-12-06 03:58:39.962713+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Anaesthetic management of dogs with myxomatous mitral valve disease: results of a questionnaire survey of veterinary anaesthesiologists.",
       "journal": "Journal of Small Animal Practice",
       "journal_id": "jsap",
@@ -12291,20 +12411,21 @@
     "status": "partial",
     "sources": {
       "pubmed": {
-        "status": "ok",
-        "received": 811
+        "status": "failed",
+        "received": 93,
+        "error": "RuntimeError"
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 499
+        "received": 495
       }
     },
-    "started_at": "2026-12-05T04:20:14.336038+00:00",
-    "since": "2026-10-21",
-    "processed": 3,
+    "started_at": "2026-12-06T03:55:20.652479+00:00",
+    "since": "2026-10-22",
+    "processed": 2,
     "refreshed": 0,
-    "failed": 11,
+    "failed": 12,
     "deferred": 1381,
-    "finished_at": "2026-12-05T04:28:12.202773+00:00"
+    "finished_at": "2026-12-06T04:00:42.263014+00:00"
   }
 }
