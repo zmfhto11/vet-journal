@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T04:00:42.427208+00:00",
-  "last_successful_collection": "2026-12-05T04:20:14.335952Z",
+  "generated_at": "2026-12-07T04:22:49.647795+00:00",
+  "last_successful_collection": "2026-12-07T04:15:27.443679Z",
   "mode": "live",
   "papers": [
     {
@@ -12192,6 +12192,85 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Sinonasal aspergillosis-associated pneumocephalus in a dog: recovery after endoscopic interventional debridement and antifungal treatment.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-09-01",
+      "online_publication_date": "2026-01-01",
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.1093/jvimsj/aalag264",
+      "pmid": "42932827",
+      "pmcid": "PMC13706614",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag264",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42932827/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 증례 연구는 병원에 내원한 반려견에서 발생한 sinonasal aspergillosis (SNA)로 인한 intrameningeal pneumocephalus에 대해, 내시경적 치료적 제거술과 항진균제 치료 후 완전 회복된 사례를 제시하였으며, 이로써 본 연구 결과가 직접적으로 반려견 임상 진료에 적용 가능함을 보여준다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "sinonasal aspergillosis with pneumocephalus in dog",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "sinonasal aspergillosis-associated pneumocephalus 환자에서 내시경적 치료적 제거술과 항진균 치료 후 임상 및 영상학적 경과를 평가하기 위함.",
+      "study_methods": "16세 Border Collie가 2주 전 촬영한 CT의 sinonasal aspergillosis 의심 소견(비갑개 파괴, 점막 비후, 전두동 골용해 소견)과 급성 무기력으로 내원하였다. MRI에서 intrameningeal pneumocephalus, meningitis, frontal sinusitis와 cranial cavity와 연결된 ventral focal frontal bone lysis가 확인되었고, rhinoscopy에서 Aspergillus spp. fungal plaque가 확인되어 qPCR로 확인 후 systemic voriconazole과 내시경적 fungal plaque 제거 및 topical antifungal 치료를 병행하였다. 치료 전후 MRI와 rhinoscopy를 통해 병변의 진행과 회복 정도를 3주, 6주, 11주 간격으로 추적 관찰하였다.",
+      "one_sentence_summary": "16세 Border Collie 한 마리가 acute apathy와 chronic unilateral nasal discharge로 내원하였으며, 2주 전 CT에서 sinonasal aspergillosis가 의심되었고 frontal sinus에 골용해와 cranial cavity와의 연결이 있었다. MRI에서는 intrameningeal pneumocephalus와 meningitis 소견이 있었고, rhinoscopy로 fungal plaque를 확인하여 systemic voriconazole 치료 및 내시경적 fungal plaque 제거, topical antifungal 치료를 진행하였다. 3주 후 follow-up MRI에서 pneumocephalus가 완전히 소실되었고 rhinoscopy에서도 염증 및 fungal plaque가 호전되어, 11주째에는 완전 관해 및 흉터 형성 소견을 보였다.",
+      "key_results": [
+        {
+          "result": "MRI에서 left frontal sinus과 cranial cavity 사이의 focal frontal bone lysis가 확인되었고 intrameningeal pneumocephalus가 관찰되었다.",
+          "evidence_quote": "Magnetic resonance imaging (MRI) at presentation identified intrameningeal pneumocephalus, meningitis, frontal sinusitis with ventral focal frontal bone lysis of the cranial cavity."
+        },
+        {
+          "result": "Rhinoscopy에서 Aspergillus spp.가 fungal plaque 형태로 확인되었다.",
+          "evidence_quote": "Rhinoscopy confirmed fungal plaque (qPCR: Aspergillus spp.)."
+        },
+        {
+          "result": "내시경적 debridement 및 systemic voriconazole 치료, topical 항진균 치료를 실시하였다.",
+          "evidence_quote": "Systemic antifungal treatment and endoscopic debridement were initiated. Despite frontal bone lysis, topical antifungal treatment also was administered."
+        },
+        {
+          "result": "3주 후 follow-up MRI에서 pneumocephalus가 완전히 소실되었다.",
+          "evidence_quote": "A 3-week follow-up MRI showed complete resolution of pneumocephalus."
+        },
+        {
+          "result": "최종 영상검사에서 활성 감염은 없고 국소 부위에 흉터형성이 확인되었다.",
+          "evidence_quote": "Final imaging identified scarring around the defect and no active infection."
+        },
+        {
+          "result": "치료가 늦어져서 negative fungal culture 및 histopathology 결과에도 불구하고 CT 및 endoscopic 탈락 부위 및 fungal plaque 소견에 근거하여 치료를 진행하였다.",
+          "evidence_quote": "In this dog, treatment initially was withheld at the referring clinic because of negative mycological culture and histopathology despite CT findings characteristic of SNA. We initiated treatment based on these CT findings and endoscopically-visible fungal plaque despite repeatedly negative test results."
+        },
+        {
+          "result": "Voriconazole 치료 중 간 효소 수치가 상승하여 hepatoprotective 치료가 병행되었고, 이후 감소하여 약물 중단이 가능했다.",
+          "evidence_quote": "Mild increase in hepatic enzyme activities were detected. Ursodeoxycholic acid (Ursochol®, Zambon B.V., Belgium, 7 mg/kg PO BID) was added for its hepatoprotective effects."
+        }
+      ],
+      "authors_conclusion": "Sinonasal aspergillosis에 의해 발생한 intrameningeal pneumocephalus는 적절한 내시경적 제거술과 전신 및 국소 항진균 치료를 통해 골 결손 부위 수술적 봉합 없이도 완전 회복될 수 있음을 보였다. 따라서 pneumocephalus가 존재한다 하더라도 적극적인 치료 중단 사유가 되지 않으며, 조기 진단과 치료가 매우 중요하다.",
+      "clinical_takeaway": "이 보고는 sinonasal aspergillosis가 frontal sinus의 focal bone lysis를 유발하여 cranial cavity와 연결되면서 intrameningeal pneumocephalus를 초래할 수 있음을 입증하였다. 특히, 이러한 기저 질환에서 pneumocephalus가 반드시 intracranial aspergillosis를 의미하지 않으며, 내시경적 fungal plaque 제거와 전신 및 국소 항진균 치료를 적절히 병행하면 완전 회복도 가능함을 시사한다. 반려견에서 만성 unilateral nasal discharge 및 행동 변화가 있을 경우 빠른 진단과 advanced imaging, rhinoscopy를 통한 평가가 필수적이며, fungal culture나 조직검사가 음성이라도 임상적, 영상학적 근거가 명확하면 치료를 지체하지 않는 것이 중요하다. 다만 본 증례는 단일 사례 보고로, 다수의 환자에 대한 연구가 필요함을 명심해야 한다.",
+      "limitations": [
+        "단일 증례 보고로 다른 반려견에서의 일반화 가능성 제한됨",
+        "culture 및 조직검사에서 음성 결과가 있었으나 치료 결정에 중점을 둔 점이 객관적 진단 한계로 작용할 수 있음",
+        "장기 추적관찰 데이터 부족",
+        "치료 약물 농도 모니터링이 이루어지지 않아 용량-반응 관계 분석 불가",
+        "본 연구는 단일센터 사례로, 다양한 임상 환경에서의 치료 반응 차이가 존재할 수 있음"
+      ],
+      "recommended": true,
+      "recommendation_reason": "sinonasal aspergillosis로 인한 pneumocephalus를 가진 반려견 환자에서 내시경적 제거술과 전신 및 국소 항진균 치료가 안전하고 효과적임을 실제 증례를 통해 보여 주므로, 임상 진료 적용에 실질적 가치가 있다.",
+      "id": "doi:10.1093/jvimsj/aalag264",
+      "discovered_at": "2026-10-27 02:04:25.662659+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13706614",
+      "summary_generated_at": "2026-12-07 04:19:07.754264+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Myoclonus as a neurologic manifestation of hypoglycemia in dogs.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -12411,21 +12490,20 @@
     "status": "partial",
     "sources": {
       "pubmed": {
-        "status": "failed",
-        "received": 93,
-        "error": "RuntimeError"
+        "status": "ok",
+        "received": 781
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 495
+        "received": 465
       }
     },
-    "started_at": "2026-12-06T03:55:20.652479+00:00",
-    "since": "2026-10-22",
-    "processed": 2,
+    "started_at": "2026-12-07T04:15:27.443724+00:00",
+    "since": "2026-10-23",
+    "processed": 1,
     "refreshed": 0,
-    "failed": 12,
+    "failed": 14,
     "deferred": 1381,
-    "finished_at": "2026-12-06T04:00:42.263014+00:00"
+    "finished_at": "2026-12-07T04:22:49.536579+00:00"
   }
 }
