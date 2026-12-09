@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T08:23:00.020718+00:00",
+  "generated_at": "2026-12-09T07:54:30.196109+00:00",
   "last_successful_collection": "2026-12-07T04:15:27.443679Z",
   "mode": "live",
   "papers": [
@@ -3134,6 +3134,76 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Radio-ulnar ischaemic necrosis in 14 dogs.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": "2026-09-27",
+      "online_publication_date": "2026-09-27",
+      "publication_date_raw": "2026-Sep-27",
+      "doi": "10.1111/jsap.70194",
+      "pmid": "42802545",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70194",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42802545/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "연구에서는 진단적으로 중요한 radio-ulnar ischaemic necrosis(RUIN) 환자 14마리를 대상으로 임상적 의의와 영상 특징을 분석하여, 질환이 Spaniel에서 더 흔하며 양측 또는 단측으로 나타날 수 있고, 무증상부터 심각한 lameness 및 pathological fracture까지 다양한 임상 양상을 보인다는 점을 밝혔습니다. 따라서 RUIN은 실제 임상에서 감별 진단 및 관리에 직접적인 관련성을 가집니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "orthopedics",
+        "soft_tissue_surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "radio-ulnar ischaemic necrosis",
+      "study_design": "retrospective",
+      "sample_size": 14,
+      "sample_size_quote": "Fourteen dogs had a radiographic radio-ulnar ischaemic necrosis on at least one limb.",
+      "objective": "14마리 개에서 radiographic 진단된 radio-ulnar ischaemic necrosis의 신호 및 영상 소견과 임상 증상 특징을 파악하고자 했습니다.",
+      "study_methods": "2010년부터 2024년까지 medical records를 후향적으로 검토하였고, CT 또는 digital radiography상 radio-ulnar ischaemic necrosis 병변이 확인된 14마리 개를 대상으로 분석하였습니다. 각 개의 품종, 증상, 양측성 여부, 병변 유형을 기록하고 임상 서술적 분석을 시행했습니다.",
+      "one_sentence_summary": "본 연구는 radio-ulnar ischaemic necrosis가 radiographically 진단된 14마리의 개를 대상으로 하였습니다. Spaniel 및 교배종이 8마리로 가장 많았고, 12마리는 절름발이 증상을 보였으며, 절반은 양측에 병변이 존재했습니다. 고전적 형태와 단일병변(monostotic) 형태 두 가지 변이가 관찰되었으며, 대부분 proximal antebrachium 부위에서 병변이 진단되었습니다. 이 질환은 무증상부터 병변 관련 pathological fracture까지 다양한 임상적 영향을 미쳤습니다.",
+      "key_results": [
+        {
+          "result": "진단된 14마리 개 모두 성견이며, Spaniel 및 교배종이 8마리로 가장 많았다.",
+          "evidence_quote": "All dogs identified were adult dogs (1 to 12 years), with Spaniels and their crosses most common (8/14)"
+        },
+        {
+          "result": "12마리가 절름발이 증상을 보였고, 2마리는 무증상으로 병변이 우연히 발견되었다.",
+          "evidence_quote": "Two dogs had radio-ulnar ischaemic necrosis identified incidentally and were not lame. Twelve dogs were lame"
+        },
+        {
+          "result": "2마리는 절름발이의 원인이 RUIN으로 추정되었으며, 1마리는 병변과 관련된 pathological fracture가 있었다.",
+          "evidence_quote": "Two dogs, however, presented for lameness without another likely cause other than the presence of radio-ulnar ischaemic necrosis, and one dog suffered a radio-ulnar ischaemic necrosis associated pathological fracture."
+        },
+        {
+          "result": "RUIN 병변은 proximal third of the antebrachium에서 모두 발견되었으며, 고전적 형태와 \"atypical\" 단일 병변 형태 두 가지가 있었다.",
+          "evidence_quote": "Radio-ulnar ischaemic necrosis lesions were all identified in the proximal third of the antebrachium."
+        },
+        {
+          "result": "전체의 절반가량에서 양측성 RUIN이 관찰되어 비외상성 nutrient vascular ischaemia 가능성을 시사한다.",
+          "evidence_quote": "As half the population had bilateral RUIN, a non-trauma-related inciting cause of the nutrient vascular ischaemia is possible."
+        }
+      ],
+      "authors_conclusion": "Radio-ulnar ischaemic necrosis는 다양한 품종, 특히 Spaniel에서 흔하며, 고전적 양식과 단일병변 형태 모두 나타날 수 있고, 무증상부터 절름발이와 병리적 골절까지 다양한 임상양상으로 관찰됩니다. 양측성 빈도가 높아 영양혈관 허혈에 외상 이외의 원인도 관여할 가능성이 있습니다.",
+      "clinical_takeaway": "radio-ulnar ischaemic necrosis는 Spaniel 등 특정 품종에 더 흔하며, 절름발이를 보이는 개에서 다른 원인과 함께 또는 단독 원인으로 진단될 수 있습니다. 해부학적으로 proximal antebrachium에서 주로 나타나며, 양측성이 자주 관찰되어 외상 이외의 병인에 주목할 필요가 있습니다. 수의 임상가는 영상검사에서 RUIN 병변을 감별하며, 특히 절름발이 원인 감별 시 무증상 사례도 존재하는 점을 염두에 두어 임상적 해석에 주의해야 합니다. 병리절골절 발생 가능성도 있어 진단 후 추적관찰과 적절한 처치 계획이 중요합니다.",
+      "limitations": [
+        "후향적 연구 설계로 인해 표본 크기 및 추적 관찰 기간 제한이 있을 수 있음",
+        "임상증상 평가 시 절름발이의 다른 원인들과의 관련성을 완전히 배제하기 어려움",
+        "단일 기관 기록 검토로서 다른 지역 또는 다기관 연구와 비교 시 일반화에 한계가 있음",
+        "abstract 형식으로 세부 치료 및 장기 예후 데이터 부재"
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 임상적으로 흔하지 않은 radio-ulnar ischaemic necrosis의 특성을 비교적 충분한 증례 수(14마리)로 분석하여, 품종별 경향과 임상 양상 및 영상 소견에 대한 근거를 제공했습니다. 진단과 임상 관리에 직접 적용 가능한 정보가 포함되어 있어 임상수의사에게 실질적인 도움이 됩니다.",
+      "id": "doi:10.1111/jsap.70194",
+      "discovered_at": "2026-09-28 23:25:35.047617+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42802545/",
+      "summary_generated_at": "2026-12-09 07:54:28.276029+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Tolerability and Outcome of Medical Treatment in Feline Nasal Carcinomas: A Multi-Institutional Retrospective Study.",
       "journal": "Veterinary and Comparative Oncology",
       "journal_id": "vco",
@@ -4730,6 +4800,71 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42960979/",
       "summary_generated_at": "2026-10-31 02:21:19.885114+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Letter regarding \"Pancreatic lymphangioma and concurrent intestinal lymphangiectasia in a dog:\" long-term follow-up and necropsy findings.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-09-01",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.1093/jvimsj/aalag239",
+      "pmid": "42949437",
+      "pmcid": "PMC13714785",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag239",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42949437/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 Border Collie에서 pancreatic lymphangioma와 concurrent intestinal lymphangiectasia, protein-losing enteropathy를 가진 개를 대상으로 한 장기 추적과 부검 소견을 보고하여, 임상적으로 매우 직접적인 관련이 있습니다. 치료 반응, 임상 경과, 부검 결과가 상세히 기술되어 있어 등록된 환자 군의 실제 임상 결정과 관리에 절대적 가치를 갖습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "pancreatic lymphangioma, intestinal lymphangiectasia, hepatic lymphangiectasia, protein-losing enteropathy",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "pancreatic lymphangioma, intestinal lymphangiectasia를 가진 개의 장기 경과와 부검 소견을 기술",
+      "study_methods": "Border Collie 한 마리를 대상으로 pancreatic lymphangioma와 intestinal lymphangiectasia, protein-losing enteropathy 병변이 있는 상태에서 부분 절제술 후 약 2년간의 임상 경과를 추적 관찰하였다. 치료는 corticosteroid 의존적 경과로 prednisolone 증량 및 budesonide, cyclosporine, sirolimus 등 여러 면역억제 치료 시도가 있었다. 임상 악화와 부검 시 hepatic lymphangiectasia 등의 병변을 포함한 다장기 림프관 이상 소견을 보고하였다.",
+      "one_sentence_summary": "Border Collie에서 pancreatic lymphangioma와 함께 intestinal lymphangiectasia 및 protein-losing enteropathy가 진단되어 부분 수술 후 약 2년간 장기 경과를 추적 관찰하였다. 임상증상은 corticosteroid에 의존적이었고 여러 면역억제제 시도에도 호전이 제한적이었다. 부검 결과 기존의 pancreatic lesion 외에 hepatic lymphangiectasia와 jejunal mucosa의 mild lymphangiectasia 등 새로운 다장기 림프관 이상 병변이 확인되었다. 이 증례는 국소적 다장기 림프관 이상 가능성을 제시하며 치료 내성과 예후 불량을 설명한다.",
+      "key_results": [
+        {
+          "result": "수술 후 임상적 호전이 일부 있었으나 gastrointestinal signs는 완전 해소되지 않았고, protein-losing enteropathy는 corticosteroid 의존적이었다.",
+          "evidence_quote": "Despite initial improvement after cyst resection, gastrointestinal signs never fully resolved. Protein-losing enteropathy remained corticosteroid-dependent, with serum albumin and total protein concentrations decreasing whenever prednisolone was tapered"
+        },
+        {
+          "result": "2년 후 급성 빈혈과 저단백혈증으로 수혈이 필요했고, 급성 심부전이 의심되어 사망하였다.",
+          "evidence_quote": "Intermittent diarrhea and one episode of severe anemia and hypoproteinemia requiring blood transfusion were both managed conservatively. Approximately 2 years after the original surgery, the dog developed acute pallor and tachypnea; echocardiography indicated decreased left ventricular contractility, and the dog died the next day despite pimobendan treatment."
+        },
+        {
+          "result": "기존 pancreatic lymphangioma 부위는 출혈과 염증 세포 침윤만 관찰되었으며, residual lymphangiomatous tissue는 없었다.",
+          "evidence_quote": "The previous PL consisted predominantly of hemorrhage and infiltration by neutrophils and macrophages, with no residual lymphangiomatous tissue identified"
+        },
+        {
+          "result": "jejunal 점막에서도 경도의 lymphangiectasia가 추가로 발견되었다.",
+          "evidence_quote": "mild lymphangiectasia additionally was noted in the jejunal mucosa."
+        }
+      ],
+      "authors_conclusion": "pancreatic lymphangioma와 intestinal lymphangiectasia를 가진 개에서 부분 절제 후 corticosteroid 의존적 임상 경과가 약 2년간 이어졌으며, 부검에서 hepatic lymphangiectasia가 추가로 발견되어 다장기 림프관 이상 가능성을 제시한다. 이는 치료 불응과 예후 불량을 설명할 수 있는 소견이다.",
+      "clinical_takeaway": "이 증례는 pancreatic lymphangioma 및 concurrent intestinal lymphangiectasia가 있는 개에서 부분 절제 후에도 corticosteroid 의존적 protein-losing enteropathy가 지속될 수 있음을 시사합니다. 더불어 치료에 난항을 겪는 경우, 부검 시 hepatic lymphangiectasia 같은 다장기 림프관 이상 동반 가능성을 고려해야 합니다. 이는 국소적이면서도 복수 장기에 걸친 림프관 기형이 임상 경과에 영향을 줄 수 있음을 의미하므로, 장기적이고 다각적인 관리와 주의 깊은 추적관찰이 필요합니다. 다만 단일 증례이므로 모든 환자에 일반화하기에는 한계가 있습니다.",
+      "limitations": [
+        "단일 증례 보고로 일반화에 제한이 있음.",
+        "임상적 치료 효과 평가가 미비하며 sirolimus는 말기 1주간만 투여되어 효과 평가 불가.",
+        "폐 및 흉부 부검은 시행되지 않아 흉부 림프관 침범 여부 및 사망 원인 명확하지 않음.",
+        "후향적 관찰에 따른 사료 및 기타 관리 변수 통제 불가.",
+        "치료법 변화에 따른 객관적 평가 지표 및 대조군 부재."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1093/jvimsj/aalag239",
+      "discovered_at": "2026-10-29 02:25:48.439774+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13714785",
+      "summary_generated_at": "2026-12-09 07:53:41.760552+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -12574,6 +12709,75 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Cytology and histopathology have poor to fair agreement for determination of neoplastic or nonneoplastic lesions in dogs with splenic masses or nodules.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-09-01",
+      "online_publication_date": "2026-04-29",
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.2460/javma.26.01.0006",
+      "pmid": "42055026",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.01.0006",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42055026/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "해당 연구는 개의 비장 종양 또는 결절 병변에서 세포진 검사의 결과가 조직병리학적 검사와 얼마나 일치하는지 직접적으로 평가하여 임상 진단 과정에 바로 적용 가능한 정보를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "splenic masses or nodular lesions",
+      "study_design": "retrospective",
+      "sample_size": 33,
+      "sample_size_quote": "33 dogs were included",
+      "objective": "개의 비장 종양 또는 결절 병변에 대해 세포진 검사와 조직병리학 검사 간의 상관관계를 평가하였다.",
+      "study_methods": "2014년 1월부터 2022년 7월까지 비장 종양 또는 결절 병변이 있고 세포진 검사와 조직병리학 검사를 90일 이내에 시행한 개의 의무기록을 후향적으로 검토하였다. 각각의 검사 슬라이드는 해당 분야 전문 병리학자 1인이 검토하였고, 진단을 신생물, 가능성 있는 신생물, 비신생물로 분류하였다. 세포진과 조직병리학의 결과 일치 비율 및 이견 사항을 평가하였다.",
+      "one_sentence_summary": "33마리 개를 대상으로 비장 종양 또는 결절 병변에 대해 세포진 검사와 조직병리학적 검사를 90일 이내에 시행한 후, 두 검사 결과의 일치도를 후향적으로 분석하였다. 세포진과 조직병리 결과는 55%에서 67%까지 일치하였으며, 신생물 진단의 경우 71%가 조직병리학과 일치하였고, 비신생물 진단에서는 63%가 일치하였다. 세포진 검사의 신생물 진단이 비신생물 진단보다 조직병리학적 진단과 더 높은 일치율을 보였다.",
+      "key_results": [
+        {
+          "result": "세포진과 조직병리 결과는 33마리 중 18마리(55%; 12 비신생물 및 6 신생물)에서 일치했으며, 이 중 1건은 신생물 종류(육종 대 림프종)가 차이가 있었다.",
+          "evidence_quote": "Cytologic and histopathologic results agreed in 18 of 33 dogs (55%; 12 nonneoplastic and 6 neoplastic), although the type of neoplasm differed in one of these (sarcoma vs lymphoma)."
+        },
+        {
+          "result": "세포진과 조직병리 결과는 33마리 중 8마리(24%)에서 불일치했으며, 그 중 7마리는 조직병리상 신생물인데 세포진에서는 비신생물로 진단되었고, 1마리는 그 반대였다.",
+          "evidence_quote": "There was disagreement in 8 of 33 dogs (24%; 7 neoplastic on histopathology and nonneoplastic on cytology, 1 nonneoplastic on histopathology and neoplastic on cytology)."
+        },
+        {
+          "result": "세포진 진단에서 '가능성 있는 신생물'을 신생물로 간주할 경우, 전체 33마리 중 22마리(67%)는 조직병리학과 일치하였고, 11마리(33%)는 불일치하였다.",
+          "evidence_quote": "When including a possibly neoplastic cytologic diagnosis as neoplastic, there was agreement in 22 of 33 dogs (67%) and disagreement in 11 of 33 dogs (33%)."
+        },
+        {
+          "result": "세포진에서 신생물 또는 가능성 있는 신생물로 진단된 14마리 중 10마리(71%)가 조직병리학에서 신생물로 확인되었다.",
+          "evidence_quote": "In dogs with a neoplastic or possibly neoplastic cytologic diagnosis, 10 of 14 (71%) were neoplastic on histopathology."
+        },
+        {
+          "result": "세포진이 비신생물로 진단한 19마리 중 12마리(63%)가 조직병리학에서도 비신생물로 확인되었다.",
+          "evidence_quote": "In dogs with a nonneoplastic cytologic diagnosis, 12 of 19 (63%) were nonneoplastic on histopathology."
+        }
+      ],
+      "authors_conclusion": "개의 비장 종양 또는 결절 병변에서 세포진 진단은 조직병리 진단과 55%에서 67%까지 상관관계를 보였으며, 신생물로 진단된 경우 조직병리학과 더 자주 일치하는 경향이 있었다. 그러나 전반적으로 세포진과 조직병리 간의 일치도는 낮거나 보통 수준이다.",
+      "clinical_takeaway": "비장 종양이나 결절 병변이 있는 개에서 세포진 검사는 조직병리학적 검사와 비교할 때 55~67% 정도의 일치도를 보입니다. 특히 세포진이 신생물로 진단되면 71%가 조직병리 결과와 일치하지만, 비신생물로 진단된 경우는 63% 일치하여 오진 가능성이 존재합니다. 따라서 비장 병변 진단에 세포진 검사 단독으로 의존하는 것은 한계가 있으며, 최종 확진 및 치료 계획 수립을 위해서는 조직병리학 검사가 필수적입니다. 이 연구는 소수의 개를 대상으로 한 후향적 분석이라는 점에서 해석에 신중해야 하며, 검사간 간격이나 진단 기준 차이도 영향을 미칠 수 있음을 유념해야 합니다.",
+      "limitations": [
+        "후향적 의무기록 검토 연구로 설계상의 한계가 있다.",
+        "연구 대상 개수가 33마리로 상대적으로 적어 통계적 힘이 제한적이다.",
+        "세포진과 조직병리 검사 간 최대 90일 간격이 있어 병변의 변화 가능성이 있다.",
+        "결과는 한 명의 병리학자가 평가한 것으로, 결과 일반화에 주의가 필요하다.",
+        "추가적인 전향적 연구와 표준화된 진단 기준 확립이 필요하다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.2460/javma.26.01.0006",
+      "discovered_at": "2026-09-17 05:57:14.701230+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42055026/",
+      "summary_generated_at": "2026-12-09 07:50:47.630066+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Clinical and serologic variables associated with dissemination and seasonal presentation in dogs with newly diagnosed coccidioidomycosis.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -13026,20 +13230,20 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 756
+        "received": 755
       },
       "europe_pmc": {
         "status": "failed",
-        "received": 0,
+        "received": 361,
         "error": "RuntimeError"
       }
     },
-    "started_at": "2026-12-08T08:11:04.347640+00:00",
-    "since": "2026-10-24",
-    "processed": 8,
+    "started_at": "2026-12-09T07:39:59.768609+00:00",
+    "since": "2026-10-25",
+    "processed": 5,
     "refreshed": 0,
-    "failed": 15,
-    "deferred": 1374,
-    "finished_at": "2026-12-08T08:22:59.839639+00:00"
+    "failed": 12,
+    "deferred": 1372,
+    "finished_at": "2026-12-09T07:54:30.058021+00:00"
   }
 }
