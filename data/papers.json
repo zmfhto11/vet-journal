@@ -1,9 +1,157 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T11:28:43.401664+00:00",
-  "last_successful_collection": "2026-12-07T04:15:27.443679Z",
+  "generated_at": "2026-12-11T12:12:32.787953+00:00",
+  "last_successful_collection": "2026-12-11T12:01:24.726882Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "Outcomes for ventral atlantoaxial stabilization with self-drilling screws and PMMA managed postoperatively with cervical coaptation: A retrospective study in 30 dogs (2015-2024).",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": "2026-12-11",
+      "online_publication_date": "2026-12-11",
+      "publication_date_raw": "2026-Dec-11",
+      "doi": "10.1111/vsu.70202",
+      "pmid": "43168493",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/vsu.70202",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43168493/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 논문은 atlantoaxial subluxation이 진단된 client-owned dog 30마리를 대상으로 ventral stabilization with self-drilling screws and PMMA 수술적 치료 후 경부 coaptation으로 관리한 임상 결과를 후향적으로 평가하였으며, 수술 성공률과 주요 합병증 발생률 등 구체적인 임상 결과를 보고하여 직접적인 임상적 의의를 가진다.",
+      "primary_category": "surgery",
+      "tags": [
+        "surgery",
+        "orthopedics",
+        "neurology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "atlantoaxial subluxation",
+      "study_design": "retrospective",
+      "sample_size": 30,
+      "sample_size_quote": "A total of 30 client-owned dogs diagnosed with atlantoaxial subluxation.",
+      "objective": "atlantoaxial subluxation 진단을 받은 개들을 대상으로 self-drilling screws와 PMMA를 이용한 ventral stabilization 후 경부 coaptation으로 관리한 임상적 결과를 평가하였다.",
+      "study_methods": "2015년부터 2024년까지 atlantoaxial subluxation으로 진단된 30마리의 client-owned 개의 의무기록을 후향적으로 조사하였다. 대상 개들은 self-drilling screws와 PMMA를 이용한 ventral stabilization 수술을 받았고, 수술 시간, pre- 및 postoperative modified Frankel score (MFS), MRI 소견, coaptation 관련 정보, 합병증 및 수술 결과에 대한 데이터를 수집하였다. 추적 관찰은 6-12주 검사와 가능 시 6개월 전화 업데이트로 이루어졌다.",
+      "one_sentence_summary": "atlantoaxial subluxation으로 진단된 30마리의 client-owned dog에서 self-drilling screws와 PMMA를 이용한 ventral stabilization 수술을 시행하고, 수술 후 경부 coaptation으로 관리한 결과를 후향적으로 평가하였다. 수술 성공률은 90% (27/30)였고, 6개월 추적 시 28/29마리가 보행 가능 상태였으며, 보행 회복의 중앙값은 2.5주였다. 주요 합병증 발생률은 10%였고, 대표적인 합병증은 호흡기 문제(5마리)와 임플란트 이탈 또는 실패(3마리)였다.",
+      "key_results": [
+        {
+          "result": "수술 성공률은 90% (27/30)였다.",
+          "evidence_quote": "Treatment success occurred in 27/30 dogs (90%)."
+        },
+        {
+          "result": "1마리가 호흡기 합병증으로 사망하였다.",
+          "evidence_quote": "Unsuccessful outcomes included mortality from respiratory complications (1/30)"
+        },
+        {
+          "result": "1마리는 임플란트 실패로 재수술을 받았다.",
+          "evidence_quote": "implant failure requiring revision surgery (1/30)"
+        },
+        {
+          "result": "1마리는 임플란트 실패로 추가적인 post-op coaptation이 필요했다.",
+          "evidence_quote": "implant failure requiring additional postoperative coaptation (1/30)"
+        },
+        {
+          "result": "생존한 29마리 중 28마리가 6개월 내 보행 가능해졌으며, 보행 회복 중앙값은 2.5주였다.",
+          "evidence_quote": "28/29 surviving dogs were ambulatory within 6-month follow-up, with a median time to recovery of ambulation of 2.5 weeks."
+        },
+        {
+          "result": "전체 합병증 발생률은 23%였고, 이 중 주요 합병증(SAVES G3-G6)은 10%였다.",
+          "evidence_quote": "The total rate of postoperative adverse events was 23%, with 10% of patients experiencing a major event (spine adverse events severity system [SAVES] G3-G6)."
+        },
+        {
+          "result": "가장 흔한 합병증 유형은 호흡기 문제와 임플란트 이동 또는 실패였다.",
+          "evidence_quote": "The most common types of complications were respiratory (5 dogs) and implant migration or failure (3 dogs)."
+        }
+      ],
+      "authors_conclusion": "본 수술 기법은 높은 성공률과 낮은 주요 합병증 발생률이 확인되어 atlantoaxial instability 치료에 적절하고 비교적 안전한 방법으로 판단된다.",
+      "clinical_takeaway": "atlantoaxial subluxation 진단을 받은 개에서 self-drilling screws와 PMMA를 이용한 ventral stabilization 수술 후 경부 coaptation으로 관리할 경우 약 90%의 높은 성공률과 비교적 낮은 주요 합병증 발생률을 기대할 수 있다. 특히, 보행 회복은 대부분 6개월 이내에 이루어지며 중앙 회복 시간은 2.5주로 빠른 편이다. 호흡기 관련 합병증과 임플란트 실패는 주의가 필요한 주요 문제로, 수술 후 신중한 모니터링과 관리가 필요하다. 그러나 후향적 연구이고, 30마리 소수 표본에 한정되므로 결과 해석 시 조심해야 하며, 보다 장기 추적과 전향적 연구가 요구된다.",
+      "limitations": [
+        "후향적 연구 디자인으로 인과관계 해석에 한계가 존재한다.",
+        "총 30마리의 비교적 소수 표본이며, 단일 기관 데이터일 가능성이 높다.",
+        "최대 6개월 추적 관찰로 장기 결과 및 합병증에 대한 정보는 제한적이다.",
+        "abstract만 제공되어 상세한 수술 방법이나 합병증 관리에 대한 구체적 정보가 부족하다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 clinical population인 client-owned dog 30마리를 대상으로 직접적 치료 결과를 다루었으며, 수술 기법의 성공률과 주요 합병증 발생률에 관한 구체적이고 임상 적용 가능한 정보를 제공하여 실무에 중요한 근거를 제시한다.",
+      "id": "doi:10.1111/vsu.70202",
+      "discovered_at": "2026-12-11 12:01:26.403704+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43168493/",
+      "summary_generated_at": "2026-12-11 12:06:49.270916+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "The Use of Interlocking Nail for Revision of Failed Tibial and Femoral Diaphyseal Fracture Repair.",
+      "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+      "journal_id": "vcot",
+      "publication_date": "2026-12-10",
+      "online_publication_date": "2026-12-10",
+      "publication_date_raw": "2026-Dec-10",
+      "doi": "10.1055/a-3004-1483",
+      "pmid": "43166664",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1055/a-3004-1483",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166664/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 개에서 골수간 관통정 고정술(interlocking nails, ILN)을 이용하여 실패한 대퇴골과 경골의 골간부 골절 수정을 다루고 있어, 임상적으로 직접적인 뼈 골절 치료 및 수술 후 합병증 관리에 매우 중요한 결과를 제공합니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "orthopedics",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "failed diaphyseal fracture repair",
+      "study_design": "retrospective",
+      "sample_size": 13,
+      "sample_size_quote": "Fourteen diaphyseal fracture repair failures in 13 dogs were identified.",
+      "objective": "ILN을 이용하여 실패한 대퇴골 및 경골 골절의 재수정 시 주변 합병증과 회복 경과를 평가하였다.",
+      "study_methods": "과거 증례를 후향적으로 조사하여, 골판과 스크류, 또는 골수 내 핀과 써클라지 와이어를 적용하였으나 실패한 14건의 골간부 골절에 대해 ILN으로 재수정한 13마리 개의 임상 경과와 합병증을 분석하였다. 골절 회복과 주요 합병증 발생 여부, 최종 사지 기능을 평가하였다.",
+      "one_sentence_summary": "13마리 개에서 14건의 경골 및 대퇴골 골간부 골절이 기존 골판과 스크류 혹은 골수 내 핀과 와이어로 수리 실패한 후, ILN으로 재수정하였다. 8건은 별 문제 없이 경과하였으나 6건에서 주요 합병증이 발생하여 추가 치료가 필요했다. 주요 합병증으로는 peri-bolt bone resorption, 수술 부위 감염, 그리고 피부 열개가 보고되었으며, 최종 평가 시 7건은 완전한 사지 기능, 7건은 수용 가능한 기능을 보였다.",
+      "key_results": [
+        {
+          "result": "14건의 골간부 골절 실패가 13마리 개에서 발견되었고, 실패 원인으로는 골판과 스크류 13건, 골수 내 핀과 써클라지 와이어 1건이었다.",
+          "evidence_quote": "Fourteen diaphyseal fracture repair failures in 13 dogs were identified. The failed implants included bone plates and screws (n = 13) and an intramedullary pin with cerclage wires (n = 1)."
+        },
+        {
+          "result": "6건의 주요 합병증 중 2건에서 peri-bolt bone resorption이 있었고, 1건은 peri-bolt bone resorption과 수술 부위 감염이 동시에 진단되어 ILN 제거술을 시행했다.",
+          "evidence_quote": "Peri-bolt bone resorption was documented in 2/6 fractures, and concurrent peri-bolt bone resorption and surgical site infection were diagnosed in 1/6 revisions. ILN explantation was performed on all these three affected femurs"
+        },
+        {
+          "result": "그중 한 건은 12주 추적 기간 중 ILN 제거 후 이차 골절이 발생했다.",
+          "evidence_quote": "with a secondary femoral fracture occurring in one of these three cases in the 12-week follow-up period."
+        },
+        {
+          "result": "기타 합병증으로는 distal bolt 노출에 따른 피부 열개 1건과 표재성 수술 부위 감염 2건이 보고되었으며, 각각 bolt 제거와 항생제 치료로 성공적으로 관리되었다.",
+          "evidence_quote": "Other complications included dehiscence of the overlying skin with exposure of the distal bolt in 1/6 revised fractures, and superficial SSI in additional 2/6 fracture repairs. These complications were effectively treated with bolt removal and antibiotic therapy, respectively."
+        },
+        {
+          "result": "평균 8.6주(8-12주) 추적관찰 시 최종 사지 기능은 7건에서 완전, 7건에서 수용 가능으로 평가되었다.",
+          "evidence_quote": "Final limb function at a mean of 8.6 weeks (range: 8-12) was assessed as full (n = 7) and acceptable (n = 7)."
+        }
+      ],
+      "authors_conclusion": "ILN 고정술을 이용한 재수정은 실패한 대퇴골 및 경골 골간부 골절 환자에서 효과적인 치료 전략임을 시사하지만, 일부에서 주요 합병증과 추가 치료의 가능성도 있었다.",
+      "clinical_takeaway": "개에서 골판 및 스크류로 실패한 대퇴골과 경골 골간부 골절의 재수정 시 ILN을 사용하는 것이 현실적인 치료 옵션임이 밝혀졌습니다. 14건 중 8건은 별 문제 없이 회복되었으며, 일부에서는 peri-bolt bone resorption이나 수술 부위 감염과 같은 주요 합병증이 발생하여 추가적인 치료나 ILN 제거가 필요했습니다. 따라서 ILN 재수정은 성공적인 사지 기능 회복을 기대할 수 있지만, 감염 및 이차 골절과 같은 합병증 발생 위험을 고려한 신중한 환자 관리가 요구됩니다. 이 결과는 상대적으로 적은 표본과 후향적 연구로 인해 광범위한 일반화에는 한계가 있습니다.",
+      "limitations": [
+        "후향적 케이스 시리즈로 무작위 대조군 및 전향적 설계가 아님.",
+        "총 개체 수가 13마리로 다소 적음.",
+        "장기 추적 관찰 기간이 평균 8.6주로 비교적 짧음.",
+        "단일 기관 사례로 타 기관 결과와 차이가 있을 수 있음.",
+        "추가적인 세부 연구 및 대규모 전향적 연구 필요."
+      ],
+      "recommended": true,
+      "recommendation_reason": "직접적인 개 임상 환자 대상 골절 재수정을 다룬 후향적 연구로, ILN 재수정의 효과와 주요 합병증 빈도를 구체적으로 보고하여 임상 현장에서 관련 수술 후 환자 관리에 활용 가능성이 높습니다.",
+      "id": "doi:10.1055/a-3004-1483",
+      "discovered_at": "2026-12-11 12:01:26.416238+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43166664/",
+      "summary_generated_at": "2026-12-11 12:08:55.451357+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
       "journal": "Veterinary and Comparative Oncology",
@@ -1940,6 +2088,86 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42969556/",
       "summary_generated_at": "2026-11-03 03:56:18.214384+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "In vivo minimally invasive reduction and fixation of sacroiliac luxation using a dedicated novel instrument system.",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": "2026-10-30",
+      "online_publication_date": "2026-10-30",
+      "publication_date_raw": "2026-Oct-30",
+      "doi": "10.1111/vsu.70172",
+      "pmid": "42963785",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/vsu.70172",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42963785/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 client owned dog에서 traumatic sacroiliac luxation/fracture에 대해 새로운 minimally invasive sacroiliac luxation instrument system (SILIS)와 lucent aiming device (MILAD)를 사용하여 실제 임상에서 안전성과 효능을 평가한 전향적 관찰 case series입니다. 즉, 대상 동물과 임상 상황이 명확히 일치하여 직접적인 임상적 관련성이 높습니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "minimally_invasive_surgery",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "sacroiliac luxation/fracture",
+      "study_design": "prospective",
+      "sample_size": 10,
+      "sample_size_quote": "A total of 10 client owned dogs with traumatic SIL/F.",
+      "objective": "이 연구는 SILIS-MILAD 시스템을 이용한 sacroiliac luxation/fracture (SIL/F) osteosynthesis 수술의 안전성과 정확도를 기존의 minimally invasive osteosynthesis (MIO) 및 open reduction and internal fixation (ORIF) 기법과 비교 평가하는 데 목적이 있습니다.",
+      "study_methods": "트라우마성 sacroiliac luxation/fracture (SIL/F) 진단을 받은 10마리의 client owned dog를 대상으로 SILIS-MILAD를 이용한 수술이 시행되었습니다. 대상은 총 13개 SIL/F 병변이 포함되었으며, 수술 중 방사선 피폭량(Shallow Dose Equivalent, SDE), reduction 정도(Percent of Reduction, PoR), hemipelvic canal width ratio (HCWR), 그리고 sacral screw의 평면별 삽입각도(Transverse plane Dorsoventral Angle, DVA; Dorsal plane Craniocaudal Angle, CCA)를 측정하여 평가하였습니다. 분석은 평균과 표준편차를 통한 기술 통계로 보고되었습니다.",
+      "one_sentence_summary": "트라우마성 sacroiliac luxation/fracture가 진단된 client owned dog 10마리(총 13개 SIL/F 부위)를 대상으로 전향적 관찰 연구로 SILIS-MILAD 보조 수술법을 적용하였습니다. 수술 시 평균 환자 방사선 피폭량은 약 122 mrem±55 mrem인 반면, 수술실 직원 피폭량은 약 0.8 mrem±0.4 mrem으로 매우 낮았습니다. 해부학적 복원이 95.6%±5.0%로 우수하였고, sacral screw 삽입각도도 DVA 1.1°±0.8°, CCA 2.3°±1.8°로 기존 기법 대비 정확도가 높았습니다. 모든 환자가 수술 후 보행 가능 상태로 퇴원하였습니다.",
+      "key_results": [
+        {
+          "result": "10마리 개, 13개 SIL/F 포함하여 SILIS-MILAD 수술을 시행하였다.",
+          "evidence_quote": "A total of 10 dogs with 13 SIL/Fs were included."
+        },
+        {
+          "result": "환자의 평균 방사선 피폭량은 약 122 mrem±55 mrem이었다.",
+          "evidence_quote": "Mean patient SDE was ~122 mrem ± 55 mrem."
+        },
+        {
+          "result": "수술실 직원의 방사선 피폭량은 약 0.8 mrem±0.4 mrem으로 매우 낮았다.",
+          "evidence_quote": "operating room (OR) personnel SDEs were negligible (~0.8 mrem ± 0.4 mrem)."
+        },
+        {
+          "result": "평균 reduction 정도는 95.6%±5.0%였다.",
+          "evidence_quote": "Mean PoR and HCWR were 95.6% ± 5.0% and 0.9 ± 0.2, respectively."
+        },
+        {
+          "result": "hemipelvic canal width ratio의 평균은 0.9±0.2였다.",
+          "evidence_quote": "Mean PoR and HCWR were 95.6% ± 5.0% and 0.9 ± 0.2, respectively."
+        },
+        {
+          "result": "sacral screw의 transverse 평면 각도(DVA) 평균은 1.1°±0.8°였다.",
+          "evidence_quote": "Mean DVA and CCA were 1.1° ± 0.8° and 2.3° ± 1.8°, respectively."
+        },
+        {
+          "result": "sacral screw의 dorsal 평면 각도(CCA) 평균은 2.3°±1.8°였다.",
+          "evidence_quote": "Mean DVA and CCA were 1.1° ± 0.8° and 2.3° ± 1.8°, respectively."
+        },
+        {
+          "result": "모든 환자는 수술 후 보행 가능 상태로 퇴원하였다.",
+          "evidence_quote": "All patients were ambulatory when discharged."
+        }
+      ],
+      "authors_conclusion": "SILIS-MILAD 보조를 통한 sacroiliac luxation/fracture 고정술은 외과의사 및 수술실 직원의 방사선 노출을 사실상 없애면서 기존 ORIF 및 MIO 기법보다 정확한 해부학적 복원과 sacral screw 위치를 제공할 수 있음을 시사합니다.",
+      "clinical_takeaway": "이 연구는 traumatically 발생한 sacroiliac luxation/fracture 환자 개에서 SILIS-MILAD 시스템을 이용한 minimally invasive 수술법이 임상적으로 안전하고 정확하다는 근거를 제시합니다. 특히 환자와 의료진의 방사선 노출을 최소화하면서 높은 복원률과 정확한 screw 삽입을 달성한 점에서, 기존의 open 또는 다른 minimally invasive 기법에 비해 우수한 대안으로 고려할 수 있습니다. 다만 대상 샘플이 10마리에 불과하고 무작위 대조군이 없는 전향적 관찰연구로서, 넓은 환자 군에 대한 일반화에는 신중함이 요구됩니다.",
+      "limitations": [
+        "소규모 샘플크기(10마리)로 결과의 일반화가 제한적임",
+        "무작위 대조군이 없는 전향적 관찰연구 설계의 한계",
+        "전체 연구 내용 대신 초록만 제공되어 세부 방법론과 장기 추적 결과 부재"
+      ],
+      "recommended": true,
+      "recommendation_reason": "직접적인 client owned dog 대상 연구에서 SILIS-MILAD 기법의 안전성과 정확성, 그리고 방사선 피폭 감소라는 유의미한 임상 이득을 제시하여 임상 적용 가능성이 높기 때문입니다.",
+      "id": "doi:10.1111/vsu.70172",
+      "discovered_at": "2026-11-01 02:12:51.605776+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42963785/",
+      "summary_generated_at": "2026-12-11 12:12:31.246683+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -5307,6 +5535,88 @@
       "evidence_source": "full_text",
       "evidence_url": "https://europepmc.org/articles/PMC13626598",
       "summary_generated_at": "2026-11-04 03:01:18.771292+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "The relationship between urinalysis abnormalities, soiling behavior, and cognitive decline in aging dogs.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-09-01",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.1093/jvimsj/aalag208",
+      "pmid": "42806282",
+      "pmcid": "PMC13619339",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag208",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42806282/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 노령 반려견 84마리를 대상으로 하여 인지 저하, 소변 검사 이상, 배변 실수 행동 간의 연관성을 전향적 종단관찰 연구로 평가하였으며, 임상에서 나이 든 반려견의 인지 기능 감퇴 및 배변 문제 평가 시 직접적인 정보를 제공한다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "neurology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine cognitive dysfunction and urinary abnormalities",
+      "study_design": "prospective",
+      "sample_size": 84,
+      "sample_size_quote": "data from 84 dogs were included in the present analysis",
+      "objective": "노령 반려견에서 인지 저하와 소변 검사 이상 및 배변 실수 행동의 상호 연관성을 평가하여, 소변 검사 이상이 인지 기능 및 배변 실수와 관련이 있는지 조사하였다.",
+      "study_methods": "노령 반려견 84마리를 대상으로 6개월 간격으로 자유 낙하 방식의 소변 검사를 시행하고, 주인이 작성한 Canine Dementia Scale(CADES) 및 다면적인 인지 테스트 배터리를 수행하였다. 소변 내 pyuria, hematuria, bacteriuria, proteinuria 및 urine specific gravity(USG)를 평가하고, 이에 따른 배변 실수 점수 및 인지 기능 평가 결과를 장기 추적 관찰과 다변량 혼합모형으로 분석하였다. 소변 검사가 요로감염 소견을 보이는 경우 인지 테스트는 제외하였다.",
+      "one_sentence_summary": "본 연구는 84마리의 노령 반려견을 대상으로 6개월 간격의 전향적 종단 연구를 수행하였다. 총 231회의 소변 검사 중 19회 pyuria, 14회 hematuria, 11회 bacteriuria가 관찰되었으며, 나이가 증가함에 따라 urine specific gravity(USG)가 유의하게 감소하였다(P < .001). CADES를 통한 배변 실수 점수는 나이 증가 및 USG 감소와 연관되었으며(P < .001), 높은 배변 실수 점수는 inhibitory control 및 detour 과제 수행 저하와 유의한 관련성을 보였다(P < .001, P = .02). 소변 내 염증 또는 감염 마커는 배변 실수나 인지 기능과 크게 연관되지 않았다.",
+      "key_results": [
+        {
+          "result": "나이 증가와 함께 urine specific gravity가 유의하게 감소하였다 (P < .001)",
+          "evidence_quote": "Urine specific gravity (USG) ranged from 1.005 to 1.056 and decreased significantly with age (P < .001)."
+        },
+        {
+          "result": "CADES soiling score는 나이와 양의 상관관계, USG와는 음의 상관관계를 보였다 (각각 P < .001)",
+          "evidence_quote": "Soiling scores ranged from 0 to 25, and were associated with increasing age (P < .001) and decreasing USG (P < .001)."
+        },
+        {
+          "result": "231회의 소변 검사 중 19회 pyuria, 14회 hematuria, 11회 bacteriuria, 194회 proteinuria가 관찰되었다",
+          "evidence_quote": "Of 231 urinalyses, 19 showed pyuria, 14 hematuria, 11 bacteriuria, and 194 proteinuria."
+        },
+        {
+          "result": "높은 CADES 소변 실수 점수는 inhibitory control 수행 저하와 유의하게 연관되었다 (P < .001)",
+          "evidence_quote": "After adjusting for age, each one-point increase in the CADES soiling score was associated with a 1.13 percentage-point decrease in inhibitory control performance (β = −1.13; 95% CI, −1.70 to −0.57; P < .001)."
+        },
+        {
+          "result": "높은 CADES 소변 실수 점수는 detour task 수행 저하와 유의하게 연관되었다 (P = .02)",
+          "evidence_quote": "Each one-point increase in the CADES soiling score was also associated with a 0.84 percentage-point decrease in detour task performance (β = −0.84; 95% CI, −1.56 to −0.13; P = .02; Table 5)."
+        },
+        {
+          "result": "pyuria와 bacteriuria는 CADES 배변 실수 점수와 통계적으로 유의한 연관성이 없었다",
+          "evidence_quote": "Pyuria (P = .28) and bacteriuria (P = .63) were not significantly associated with soiling score"
+        },
+        {
+          "result": "hematuria는 inhibitory control 수행에서 통계적으로 유의한 긍정적 연관성이 있었다 (P = .05)",
+          "evidence_quote": "Hematuria was associated with a higher percentage of correct inhibitory control trials in univariable analysis (P = .04), and this association persisted after adjusting for age, CADES soiling score, pyuria, and bacteriuria (P = .05)."
+        },
+        {
+          "result": "인지 저하와 관련하여 working memory 수행은 주로 나이 증감에 의해 감소하였고 CADES 배변 실수 점수 및 소변 이상과는 유의한 관련성이 없었다",
+          "evidence_quote": "Working memory performance decreased by approximately 6.5 s for each additional year of age (β = −6.53; 95% CI, −10.37 to −2.69; P < .001), while CADES soiling score was not significantly associated with performance (P = .15)."
+        }
+      ],
+      "authors_conclusion": "본 연구 코호트에서 나이가 많아질수록 USG가 감소하고 배변 실수 점수가 증가했으나, pyuria, hematuria, bacteriuria는 드물었으며 배변 실수 점수나 인지 기능과는 의미 있는 연관성을 가지지 않았다. 배변 실수와 인지는 주로 집행 기능과 연관되었으며, 이는 노령 반려견의 배변 실수 행동이 단순히 요로 질환 외에도 인지 기능 저하의 임상 지표가 될 수 있음을 시사한다.",
+      "clinical_takeaway": "노령 반려견의 배변 실수 행동은 반드시 요로감염이나 소변 검사 이상과 직접적으로 연관되는 것은 아니며, 오히려 executive function의 저하와 유의한 연관성을 보였다. 따라서 노령견이 배변 실수를 보일 경우 단순한 요로 질환 검사뿐 아니라 인지기능 평가도 함께 고려하는 것이 유용하다. 또한 나이가 들면서 소변 내 농축능력이 감소하는 경향이 있으나 이것은 배변 실수의 원인 중 하나일 수 있으나 인지 저하와는 직접 연관성이 낮았다. 다만, 본 연구는 일부 요로 감염이 많이 관찰되지 않았고 소변 배양 검사를 시행하지 않는 점 등 한계가 있으므로, 임상에서는 개별 증례에 맞게 다각도로 평가해야 한다.",
+      "limitations": [
+        "본 연구는 소변 배양 검사 없이 자유 낙하 소변 검사를 바탕으로 분석되어 잠재적 요로 감염을 충분히 평가하지 못했다.",
+        "인지 기능 저하와 소변 이상 간의 미약한 연관성을 탐색할 충분한 표본 크기(power)가 부족할 수 있다.",
+        "연구 대상은 비교적 건강한 노령견 위주로 구성되어, 중증 질환 보유 개체는 배제되어 있어 결과 일반화에 제한이 있다.",
+        "소변 이상 소견과 임상적 요로 감염 증상 동반 시 인지테스트를 시행하지 않아 중증 요로감염과 인지 저하 간 연관성 평가가 제한적이었다.",
+        "CADES 배변 영역은 소변 실수와 대변 실수를 구분하지 않아 원인별 행동 평가에 한계가 있었다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "직접적 노령 반려견 임상 데이터에 근거하여, 소변 검사 이상뿐 아니라 인지 저하 평가가 배변 실수 행동 평가에 중요함을 명확히 제시하여, 임상 인지진단과 행동 평가에 실질적 도움을 주는 근거가 충분하다.",
+      "id": "doi:10.1093/jvimsj/aalag208",
+      "discovered_at": "2026-09-29 23:24:44.682455+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13619339",
+      "summary_generated_at": "2026-12-11 12:09:32.568576+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -12929,6 +13239,81 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-09-01",
+      "online_publication_date": "2026-01-01",
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.1093/jvimsj/aalag269",
+      "pmid": "42955823",
+      "pmcid": "PMC13718425",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag269",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42955823/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 pituitary-dependent hypercortisolism(PDH)을 가진 반려견을 대상으로 ACTH/cortisol ratio가 pituitary microadenoma과 macroadenoma을 구분하는 데 유용한 혈중 바이오마커로 평가되었으며, 이는 PDH 임상 환자군에 직접적으로 적용 가능한 연구이기 때문이다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "endocrinology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "pituitary-dependent hypercortisolism",
+      "study_design": "retrospective",
+      "sample_size": 70,
+      "sample_size_quote": "Seventy privately-owned dogs with PDH (microadenomas, n = 30; macroadenomas, n = 40).",
+      "objective": "PDH를 가진 개에서 ACTH/cortisol ratio가 pituitary microadenoma과 macroadenoma을 감별하는 데 유용한지 확인하고, ratio가 pituitary 크기와 상관관계가 있는지 평가하기 위해 시행되었다.",
+      "study_methods": "다기관 후향적 관찰 연구로, PDH 진단을 받은 70마리 개를 포함하였다. 개들은 CT로 pituitary tumor size를 pituitary-to-brain (P/B) ratio로 분류했다. 치료 전 동일 시점에서 혈중 endogenous ACTH와 cortisol 농도를 측정하여 ACTH/cortisol ratio를 계산하였다. ROC 분석과 다변량 로지스틱 회귀분석을 통해 ratio의 진단 성능과 macroadenoma 분류와의 독립적 연관성을 평가하였다.",
+      "one_sentence_summary": "PDH가 있는 70마리의 반려견(30마리 microadenoma, 40마리 macroadenoma)을 대상으로 후향적 관찰 연구를 진행하였다. ACTH/cortisol ratio는 macroadenoma 군에서 median 9.12 (IQR 6.46-14.28)로 microadenoma의 4.90 (IQR 3.08-8.10)보다 유의하게 높았고(P < .001), 이 ratio는 P/B ratio와 중간 정도의 양의 상관관계(ρ = 0.48, P < .001)를 보였다. ROC 분석에서 ACTH/cortisol ratio는 macroadenoma 감별에서 AUC 0.77(95% CI, 0.66-0.89)으로 중간 정도의 진단력을 나타냈다. 다변량 분석에서도 ratio는 macroadenoma 분류와 독립적으로 연관되었다(OR 1.19, 95% CI 1.05-1.40). 따라서 ACTH/cortisol ratio는 PDH 개에서 뇌하수체 종양 크기를 추정하는 데 보조적인 혈중 바이오마커로 활용 가능하다.",
+      "key_results": [
+        {
+          "result": "Macroadenomas를 가진 개들은 microadenomas보다 ACTH/cortisol ratio가 유의하게 높았다 (median 9.12 vs 4.90, P < .001).",
+          "evidence_quote": "Dogs with macroadenomas had significantly higher ACTH/cortisol ratios than dogs with microadenomas (median, 9.12; IQR, 6.46-14.28 vs median, 4.90; IQR, 3.08-8.10; P < .001)."
+        },
+        {
+          "result": "ACTH/cortisol ratio는 macroadenoma와 microadenoma를 구분하는 데 중간 수준의 진단력을 보여 AUC 0.77이었다.",
+          "evidence_quote": "The ratio showed moderate discrimination for differentiating macroadenomas from microadenomas with an area under the curve of 0.77 (95% CI, 0.66-0.89; P < .001)."
+        },
+        {
+          "result": "ACTH/cortisol ratio는 pituitary tumor 크기와 중간 정도의 양의 상관관계가 있었다 (Spearman's ρ = 0.48, P < .001).",
+          "evidence_quote": "The ACTH/cortisol ratio showed moderate positive correlation with pituitary size (Spearman's ρ = 0.48; 95% CI, 0.26-0.64; P < .001"
+        },
+        {
+          "result": "다변량 로지스틱 회귀분석에서 ACTH/cortisol ratio는 macroadenoma 분류와 독립적으로 연관되어 증가 단위당 OR 1.19를 가졌다.",
+          "evidence_quote": "The ACTH/cortisol ratio showed moderate positive correlation with pituitary size (Spearman's ρ = 0.48; 95% CI, 0.26-0.64; P < .001) and remained independently associated with macroadenoma classification in multivariable analysis (OR, 1.19; 95% CI, 1.05-1.40)."
+        },
+        {
+          "result": "ACTH/cortisol ratio의 cutoff >5.69는 민감도 85%, 특이도 60%를 보였고, >11.74에서는 특이도 90%, 민감도 35%였다.",
+          "evidence_quote": "A cutoff >5.69 yielded 85% sensitivity and 60% specificity (positive likelihood ratio 2.13), whereas a higher ratio >11.74 achieved 90% specificity and 35% sensitivity (positive likelihood ratio 3.50)."
+        },
+        {
+          "result": "Endogenous ACTH 농도는 macroadenoma에서 microadenoma보다 유의하게 높았으나, cortisol 농도는 두 그룹 간 차이가 없었다.",
+          "evidence_quote": "Endogenous ACTH concentrations were significantly higher in macroadenomas compared with microadenomas (median, 46.00; IQR, 30-61.5 pg/mL; n = 40 vs median, 20.5; IQR, 13-29.5 pg/mL; n = 30; P < .001), with a Hodges–Lehmann median difference of 19.25 pg/mL (rank-biserial correlation r = 0.51). Serum cortisol concentrations did not differ significantly between dogs with microadenomas and macroadenomas (median, 4.07; IQR, 3.05-6.91 μg/dL vs median, 4.18; IQR, 3.05-6.55 μg/dL; P = .86)."
+        }
+      ],
+      "authors_conclusion": "ACTH/cortisol ratio는 PDH를 가진 개에서 pituitary tumor 크기와 연관되며, microadenoma과 macroadenoma을 구별하는 데 중간 정도의 진단적 가치를 가진다. 이 ratio는 advanced imaging이 어려운 경우 임상적 위험도 평가에 도움을 줄 수 있다.",
+      "clinical_takeaway": "PDH가 의심되는 개에서 뇌하수체 종양 크기 평가가 중요하지만 모든 환자에게 CT, MRI 같은 advanced imaging 검사가 쉽지 않은 상황이다. 본 연구에서는 ACTH/cortisol ratio가 macroadenoma과 microadenoma을 구분하는 보조 혈중 바이오마커로 유용함을 보였고, ratio가 증가할수록 큰 종양일 가능성이 높았다. 따라서 advanced imaging 전 간단한 혈액 검사를 통해 tumor size를 추정하는 데 도움을 줄 수 있다. 그러나 민감도와 특이도의 한계로 단독 진단 도구로 사용하기보다는 다른 임상 정보 및 진단법과 함께 해석하는 것이 바람직하며, 추가적인 전향적 연구가 필요하다.",
+      "limitations": [
+        "후향적 연구 디자인으로 인한 선택 편향 가능성 있음.",
+        "CT 검사와 혈액 샘플 채취 시점 차이가 최대 3개월 이상일 수 있어 시기 관련 변수가 존재할 수 있음.",
+        "두 기관 간 검사법의 차이 및 inter-laboratory variability 완전히 배제할 수 없음.",
+        "P/B ratio 측정법 자체가 observer간 변동성을 내포하고 있어 진단 경계에 있는 경우 분류 오류 가능성 있음.",
+        "스트레스 또는 동반 질환에 의해 코티솔 수치가 영향을 받아 ACTH/cortisol ratio의 분별력이 감소할 수 있음.",
+        "본 연구는 부분적으로 exploratory한 residual ACTH 모델을 포함하고 있어 독립적인 검증이 필요함."
+      ],
+      "recommended": true,
+      "recommendation_reason": "PDH가 진단된 클라이언트 소유 반려견에서 ACTH/cortisol ratio는 임상적으로 pituitary tumor size 추정에 직접적이며 간단하고 저렴한 보조 바이오마커로 활용 가능함이 명확하여, advanced imaging이 어려운 상황에서 임상 위험도 평가에 도움이 되기 때문에 추천한다.",
+      "id": "doi:10.1093/jvimsj/aalag269",
+      "discovered_at": "2026-10-30 02:35:14.488089+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13718425",
+      "summary_generated_at": "2026-12-11 12:04:29.777856+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Clinical and serologic variables associated with dissemination and seasonal presentation in dogs with newly diagnosed coccidioidomycosis.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -13381,20 +13766,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 780
+        "received": 790
       },
       "europe_pmc": {
-        "status": "failed",
-        "received": 200,
-        "error": "RuntimeError"
+        "status": "ok",
+        "received": 451
       }
     },
-    "started_at": "2026-12-10T11:16:10.935892+00:00",
-    "since": "2026-10-26",
-    "processed": 2,
+    "started_at": "2026-12-11T12:01:24.726931+00:00",
+    "since": "2026-10-27",
+    "processed": 5,
     "refreshed": 0,
-    "failed": 11,
-    "deferred": 1374,
-    "finished_at": "2026-12-10T11:28:43.217190+00:00"
+    "failed": 20,
+    "deferred": 1372,
+    "finished_at": "2026-12-11T12:12:32.662303+00:00"
   }
 }
