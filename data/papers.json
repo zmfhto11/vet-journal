@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T10:17:23.378667+00:00",
-  "last_successful_collection": "2026-12-13T09:59:03.107020Z",
+  "generated_at": "2026-12-14T10:56:39.545124+00:00",
+  "last_successful_collection": "2026-12-14T10:43:18.739627Z",
   "mode": "live",
   "papers": [
     {
@@ -13602,6 +13602,201 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Critical Questions in Genomic Diagnostics for Veterinary Oncology: What We Need to Know.",
+      "journal": "Veterinary and Comparative Oncology",
+      "journal_id": "vco",
+      "publication_date": null,
+      "online_publication_date": "2026-04-17",
+      "publication_date_raw": "2026-Sep",
+      "doi": "10.1111/vco.70068",
+      "pmid": "41995460",
+      "pmcid": "PMC13456587",
+      "publisher_url": "https://doi.org/10.1111/vco.70068",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41995460/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "이 리뷰 논문은 veterinary oncology에서의 genomic diagnostics 현황과 이에 관한 이론적, 방법론적 요구조건들을 서술하고 있어, 직접적인 임상 연구 결과 없이 기술적, 해석적 지침을 제공하는 간접적 근거로 분류됩니다.",
+      "primary_category": "oncology",
+      "tags": [
+        "oncology"
+      ],
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "disease_or_topic": "genomic diagnostics in veterinary oncology",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "수의 종양학에서의 게놈 진단법을 현황을 분석하고, 검사 설계, 검증, 임상 해석의 방법론적 고려사항과 도전과제를 제시하며, 정확하고 유효한 임상 활용을 위한 기준과 접근법을 모색한다.",
+      "study_methods": "이 리뷰는 수의 종양학에서 사용하는 유전체 검사법의 설계와 검증, 해석상의 문제점을 문헌 고찰을 통해 정리하고, 인간 의학과의 비교 및 수의 임상에서 진단 유효성과 적용 가능성을 평가하기 위한 질문 중심의 접근을 제안한다. 분석적 엄격성, 시험 감도와 특이성, 재현성 등을 포함한 성능 기준 설정 필요성을 강조한다.",
+      "one_sentence_summary": "수의 종양학에서 genomic diagnostics의 활용 현황과 과제를 검토한 이 논문은 인간 의학에서의 기준과 수의 임상 적용 간차이를 비교하며, 수의사들이 검사 검증 상태, 임상적 활용 목적, 발견된 변이의 기능적 의미를 평가하는 질문 중심 접근법을 제시한다. 현장 적용을 위한 표준화 부족과 종 특이적 검증 미흡, 불확실 변이 해석 문제를 지적하며 종양 분류, 위험도 평가 및 치료 가이드에 있어서 정밀 의료 발전을 위한 협력 필요성을 강조했다.",
+      "key_results": [
+        {
+          "result": "수의 종양학에서 genomic diagnostics는 인간 의학과 달리 표준화가 미흡하고 종 특이적 검증이 제한적이다.",
+          "evidence_quote": "In contrast, genomic testing in veterinary oncology remains underdeveloped, with limited standardisation, sparse species-specific validation and frequent reliance on extrapolation from human data."
+        },
+        {
+          "result": "검사의 분석적 엄격성을 위해 in silico 및 orthogonal validation 전략과 감도, 특이성, 재현성을 고려한 성능 기준 수립이 필요하다.",
+          "evidence_quote": "We highlight the need for analytical rigour, including the use of in silico and orthogonal validation strategies, and advocate for the establishment of performance benchmarks that account for assay sensitivity, specificity and reproducibility in relevant canine populations."
+        },
+        {
+          "result": "Variations of uncertain significance의 해석 어려움과 인간 종양학 데이터로부터 임상 적용성을 추론하는 데 한계가 존재한다.",
+          "evidence_quote": "In addition, we address the interpretive challenges posed by variants of uncertain significance and the limitations of inferring clinical actionability from human oncology frameworks."
+        },
+        {
+          "result": "검사의 유효성과 임상 적용 가능성을 평가하기 위한 질문 중심 접근법을 수의사에게 제안한다.",
+          "evidence_quote": "A critical, question-driven approach is proposed to guide clinicians in evaluating the validity and applicability of genomic tests, focusing on test validation, intended clinical use and the functional relevance of identified alterations."
+        },
+        {
+          "result": "수의 종양학에서 정밀 의료 발전을 위해서는 투명성 향상, 검증 집단 확장, 임상 기대치와 증거 기반의 정렬이 요구된다.",
+          "evidence_quote": "Advancing genomic diagnostics in veterinary oncology will require coordinated efforts to improve transparency, expand validation cohorts and align clinical expectations with the current evidentiary base."
+        }
+      ],
+      "authors_conclusion": "수의 종양학에서 genomic diagnostics의 잠재력을 충분히 발휘하기 위해서는 엄격한 분석적 검증, 임상적 유용성 평가, 그리고 체계적인 표준화와 투명성 향상이 필요하다고 결론내렸다.",
+      "clinical_takeaway": "본 리뷰는 수의 종양학에서 genomic diagnostics가 아직 개발 초기 단계이며, 임상 적용을 위한 검증과 표준화가 부족함을 보여줍니다. 따라서 현장에서 수의사들이 이들 검사를 사용할 때는 검사 설계 및 성능, 변이 해석의 불확실성 등 기술적 한계를 명확히 이해하고, 인간 의학 자료를 맹목적으로 적용하지 않는 신중한 접근이 필요합니다. 앞으로 더 큰 규모의 검증 집단 확보와 엄격한 임상적 평가가 이루어져야 정밀 의료의 실질적 임상 활용이 가능할 것입니다. 또한 각 검사 결과를 평가하는 질문 중심의 체계적 방법론 도입이 권장됩니다. 이러한 점들을 인지하면, 현재 단계에서 genomic diagnostics의 임상 가치와 한계를 균형 있게 고려하는 데 도움이 됩니다.",
+      "limitations": [
+        "본 논문은 리뷰 형태로, 직접적인 임상 연구나 대규모 표본 근거를 제공하지 않는다.",
+        "수의 종양학의 특정 종 또는 환자 집단에 대한 구체적 데이터가 부족하다.",
+        "임상 적용 관련 실제 효과나 예후에 대한 정량적 분석이 포함되어 있지 않다.",
+        "초록만 제공되어 본문 내 모든 세부 방법과 결과를 확인할 수 없다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/vco.70068",
+      "discovered_at": "2026-09-17 05:57:14.790271+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41995460/",
+      "summary_generated_at": "2026-12-14 10:50:53.175405+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Transcriptomic Profiling of Canine Mammary Tumours Reveals Significant Heterogeneity Between and Within Histological Classes.",
+      "journal": "Veterinary and Comparative Oncology",
+      "journal_id": "vco",
+      "publication_date": null,
+      "online_publication_date": "2026-04-16",
+      "publication_date_raw": "2026-Sep",
+      "doi": "10.1111/vco.70067",
+      "pmid": "41992075",
+      "pmcid": "PMC13456593",
+      "publisher_url": "https://doi.org/10.1111/vco.70067",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41992075/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 128마리 개에서 발생한 개 유선종양(CMT)의 전사체 특성을 분석하여, 악성과 양성 종양 간뿐만 아니라 악성 종양 내에서도 중요한 분자적 다양성을 확인했으며, 이는 개 임상에서 진단 및 치료 전략 수립에 직접적인 근거를 제공합니다.",
+      "primary_category": "oncology",
+      "tags": [
+        "internal_medicine",
+        "oncology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine mammary tumours",
+      "study_design": "retrospective",
+      "sample_size": 128,
+      "sample_size_quote": "This study presents a comprehensive transcriptomic analysis of 128 canine mammary tumours (CMTs)",
+      "objective": "개 유선종양의 조직학적 분류를 바탕으로 RNA 시퀀싱을 이용하여 전사체 프로파일을 분석하고, 서로 다른 조직학적 유형 간 분자적 차이와 유전자 발현 양상을 규명하며, 인간 유방암의 PAM50 분류체계가 개 유선종양에 적용 가능한지 평가한다.",
+      "study_methods": "노르웨이 생명과학대학교 수의학부에서 2008~2014년 동안 수집된 128 예의 개 유선 종양 조직 샘플을 대상으로 하였으며, 각 샘플은 조직학적 진단과 RNA 추출을 위해 이중 분할 처리되었다. RNA-seq 라이브러리는 TruSeq mRNA stranded kit로 제작 후 Illumina NovaSeq 6000 또는 NovaSeqX에서 시퀀싱하였다. 전사체 데이터는 STAR aligner로 CanFam4 게놈에 매핑하였고, edgeR을 이용해 11가지 그룹 대비군 간의 차등 유전자 발현 분석을 시행하였다. 또한 GSEA를 통해 유전자 세트의 기능적 풍부도 분석을 수행하였다. 인간 유방암의 PAM50 유전자 패널을 적용하여 클러스터링 및 하위 유형 유사성을 평가하였다.",
+      "one_sentence_summary": "본 연구는 128마리 개의 유선종양을 대상으로, 악성 및 양성 종양 그리고 조직학적 아형 간 전사체 수준에서의 차등 유전자 발현과 기능 경로의 분포를 분석했다. 악성 종양에서는 세포주기, 증식, 신호전달 경로 관련 유전자 발현이 유의하게 증가하였으며, 조직학적으로 순수 상피형(MPE1, MPE2)과 복합형(MEMM) 악성 종양 간에도 이질성이 관찰되었다. PAM50 유전자 클러스터링 결과, 일부 개체는 인간의 basal-like 및 luminal A 유방암 분류와 유사한 프로파일을 보였으나 많은 종양은 인간 분류체계에 적합하지 않아, 개 유선종양 전용 분자마커 개발의 필요성이 제기되었다.",
+      "key_results": [
+        {
+          "result": "악성과 양성 종양 간 비교에서 총 87개의 차등 유전자(DEGs)를 확인했으며, 악성 종양에서는 세포주기 및 증식과 관련된 유전자 세트가 풍부하게 발현되었다.",
+          "evidence_quote": "Global Transcriptomic Profiling: Malignant Versus Benign Tumours We compared gene expression profiles in malignant and benign tumours using DGE analysis and identified 87 differentially expressed genes (DEGs) between malignant and benign tumours (logFC of ±2, FDR < 0.05, Figure 2A, Table S2), where 42 genes were upregulated in malignant tumours and 45 genes downregulated. To better understand the biological relevance of the gene expression differences, we performed GSEA, which revealed that malignant tumours were enriched for processes related to the cell cycle and proliferation."
+        },
+        {
+          "result": "조직학적 진단 범주 내에서도 전사체 수준의 이질성이 뚜렷하여, 같은 조직학적 분류에 속하는 모든 종양이 동일한 분자적 클러스터에 포함되지 않았다.",
+          "evidence_quote": "CMTs displayed intragroup heterogeneity, where not all tumours within a histopathological category clustered together, indicating that the molecular aspect of CMTs is not necessarily reflected in the pathology."
+        }
+      ],
+      "authors_conclusion": "개 유선종양의 조직학적 분류는 전사체적 분자 이질성을 완전히 반영하지 못하며, 일부 악성 종양은 인간 유방암의 basal-like 및 luminal 유형과 유사하지만 다수는 인간 분류체계에 적합하지 않음을 확인하였다. 따라서 개에 특화된 분자마커 개발이 시급하며, 이를 통해 수술 전 진단 및 맞춤 치료법을 개발하는 데 기여할 수 있을 것이다.",
+      "clinical_takeaway": "128마리 개의 유선종양을 전사체 수준에서 분석한 결과, 악성과 양성 종양 간 그리고 악성 종양 내에서도 유의미한 분자적 차이가 존재함이 밝혀졌습니다. 특히, 조직학적 분류만으로는 개별 종양의 분자적 특성을 정확히 예측하기 어려워, 임상에서 진단과 치료 결정 시 분자유전학적 검사의 도입이 필요합니다. 또한 인간 유방암의 PAM50 유전자 패널이 일부 개 유선종양에서 유사한 프로파일을 보이지만 전체를 설명하지 못해, 개에 맞는 독자적 마커 개발이 필수적입니다. 이는 개인 맞춤 치료 및 예후 예측 향상에 중요한 기반이 될 수 있으나, 현재 연구가 후향적이며 단편적 전사체 분석 중심임을 감안해 임상 적용 시 신중한 해석이 필요합니다.",
+      "limitations": [
+        "후향적 연구 설계로 인과관계 해석에 제한이 있음",
+        "다양한 품종과 RNA 추출법, 시퀀싱 배치 차이에 따른 기술적 변수가 존재함",
+        "조직병리학적 평가와 RNA 추출 조직이 인접 조직이지만 동일 조직군을 완전하게 대표하지 않을 수 있음",
+        "개별 유전자에 대한 RT-qPCR 검증이 이루어지지 않아 단일 유전자 발현 수준은 미확인",
+        "단편적 전사체 프로파일링으로 단백질 수준에서의 일치성은 확인되지 않음",
+        "인간 유방암의 PAM50 패널을 개 유전체에 적용 시 일부 정보 손실 가능성 존재",
+        "전사체 분석만으로 치료 반응이나 임상적 결과에 대한 직접적 연관성 분석 부족"
+      ],
+      "recommended": true,
+      "recommendation_reason": "임상에서 빈번하게 접하는 개 유선종양의 분자적 다양성을 대규모 표본에서 분석하였고, 인간 유방암 분류체계의 한계를 제시하며 개 특이적 분자마커 개발 필요성을 제기하여 진단 및 치료 개선 가능성에 기여하기 때문이다.",
+      "id": "doi:10.1111/vco.70067",
+      "discovered_at": "2026-09-17 05:57:14.798901+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13456593",
+      "summary_generated_at": "2026-12-14 10:53:55.968277+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Beyond the stomach: early bone metastases revealing canine gastric adenocarcinoma.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": null,
+      "online_publication_date": "2026-04-16",
+      "publication_date_raw": "2026-Sep",
+      "doi": "10.1111/jsap.70134",
+      "pmid": "41988675",
+      "pmcid": "PMC13539666",
+      "publisher_url": "https://doi.org/10.1111/jsap.70134",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41988675/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 증례는 9세 수컷 Shih Tzu 견에서 gastric adenocarcinoma가 초기 골 전이로 드러난 임상 경과를 상세히 기술하여, 위암의 조기 골 전이 진단 및 예후 평가에 직접적으로 임상적 통찰을 제공합니다.",
+      "primary_category": "oncology",
+      "tags": [
+        "internal_medicine",
+        "oncology",
+        "soft_tissue_surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine gastric adenocarcinoma with early bone metastases",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "골 통증 및 다리 절룩임 증상을 보인 개에서 초음파 및 영상 진단, 세포학적 검사, 조직병리 및 면역조직화학을 통해 위 선암(adenocarcinoma)과 다중 뼈 전이를 조기 진단하고 임상 경과를 보고하였다.",
+      "study_methods": "본 사례 보고는 9세 수컷 Shih Tzu 견에서 4일간 좌골절룩임 증상으로 내원하였으며, 방사선학적 검사에서 이상 소견은 없었으나 복부 초음파에서 위 체벽 비후와 비장 비대가 관찰되었다. 소염제 투여 후 일시적 호전을 보였으나 2주 후 좌측 전지 부위 골병변과 심한 통증 발생으로 반복 방사선 검사, 세침흡인 세포학, 임상 증상 평가가 이루어졌다. 말기 임상 악화로 안락사가 시행되었으며 부검을 통해 위, 비장, 림프절, 간, 골수 조직 샘플을 채취해 조직병리 및 pan-cytokeratin 면역조직화학염색을 실시하였다.",
+      "one_sentence_summary": "9세 수컷 Shih Tzu에서 좌골절룩임과 좌측 전지 통증을 주소로 내원한 후, 복부 초음파에서 위 체벽 비후와 비장 비대가 확인되었다. 초기 방사선 검사에서는 골 이상이 무증상이다가 2주 뒤 다발성 골 용해 병변이 방사선에서 관찰되고, 세침흡인 검사에서 악성 round cell neoplasm으로 진단되었다. 부검 결과 mixed-type gastric adenocarcinoma가 골, 비장, 림프절 및 간에 전이된 것을 확인하였다.",
+      "key_results": [
+        {
+          "result": "입원 당시 좌골절룩임을 보였지만 방사선 검사에서는 이상이 없었다.",
+          "evidence_quote": "A 9‐year‐old male shih‐tzu dog was admitted with a 4‐day history of lameness in the left pelvic limb, with no radiographic abnormalities."
+        },
+        {
+          "result": "복부 초음파에서 위 체벽 비후와 비장 비대가 관찰되었다.",
+          "evidence_quote": "Abdominal ultrasonography revealed thickening of the gastric body wall and splenomegaly."
+        },
+        {
+          "result": "상완골 세침흡인 세포학에서 악성 round cell neoplasm 소견이 관찰되었다.",
+          "evidence_quote": "Fine‐needle aspiration cytology of the humerus suggested a malignant round cell neoplasm"
+        },
+        {
+          "result": "부검에서 위 체벽 전층을 침범하는 mixed-type gastric adenocarcinoma가 확인되었으며, 비장, 림프절, 간, 골수로 전이되어 있었다.",
+          "evidence_quote": "Pan‐cytokeratin immunostaining confirmed the epithelial origin of the primary mixed‐type gastric adenocarcinoma and its metastases in the spleen, lymph nodes, liver and bones"
+        }
+      ],
+      "authors_conclusion": "증례를 통해 견에서 gastric adenocarcinoma가 조기에 골 전이를 일으켜 비수술적 통증과 다발성 골 병변을 유발할 수 있음을 확인하였으며, 임상 초기 골 전이를 간과하지 않도록 주의가 필요함을 시사하였다.",
+      "clinical_takeaway": "본 사례는 임상 초기에 좌골절룩임과 제한적 영상학적 소견만 보이다가 급속한 다발성 골 전이가 발견된 canine gastric adenocarcinoma를 보여준다. 골 전이가 통증과 신경학적 증상을 일으킬 수 있으므로, 위암 진단 시 임상 증상에 따른 조기 골 전이 검사가 필요하다. 특히, 조기 영상검사 및 세포학적 확인은 진단과 예후 판단에 중요하며, 이 증례는 뼈 전이가 흔하지 않은 위 선암의 진행 양상을 이해하는 데 임상적 참고가 된다. 다만 단일 증례이므로 일반화에는 제한이 있으며, 전향적 연구가 요구된다.",
+      "limitations": [
+        "단일 증례 보고로 연구 설계의 한계가 있다.",
+        "후향적으로 관찰된 내용으로 인과관계 해석에 제한이 있다.",
+        "영상 및 진단 절차가 표준화되어 있지 않다.",
+        "치료 개입이 없고 임상 경과가 짧아 장기 예후 정보가 부족하다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/jsap.70134",
+      "discovered_at": "2026-09-16 01:13:31.990661+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13539666",
+      "summary_generated_at": "2026-12-14 10:52:41.606588+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -14129,19 +14324,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 788
+        "received": 786
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 475
+        "received": 471
       }
     },
-    "started_at": "2026-12-13T09:59:03.107074+00:00",
-    "since": "2026-10-29",
-    "processed": 2,
+    "started_at": "2026-12-14T10:43:18.739677+00:00",
+    "since": "2026-10-30",
+    "processed": 3,
     "refreshed": 0,
-    "failed": 19,
-    "deferred": 1371,
-    "finished_at": "2026-12-13T10:17:23.226114+00:00"
+    "failed": 15,
+    "deferred": 1373,
+    "finished_at": "2026-12-14T10:56:39.372857+00:00"
   }
 }
