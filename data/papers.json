@@ -1,9 +1,69 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T10:56:39.545124+00:00",
-  "last_successful_collection": "2026-12-14T10:43:18.739627Z",
+  "generated_at": "2026-12-15T17:08:40.142518+00:00",
+  "last_successful_collection": "2026-12-15T16:47:12.711680Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "The role of fenestration in acute canine thoracolumbar intervertebral disc extrusion: Part 1-Surgical approaches, clinical evidence and controversies.",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": "2026-12-15",
+      "online_publication_date": "2026-12-15",
+      "publication_date_raw": "2026-Dec-15",
+      "doi": "10.1111/vsu.70204",
+      "pmid": "43189048",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/vsu.70204",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43189048/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "본 논문은 canine acute thoracolumbar intervertebral disc extrusion (IVDE) 환자를 대상으로 한 fenestration 수술법에 대한 종설입니다. 직접 환자 개수를 제시한 임상 연구가 포함되어 있지 않고, 대부분 문헌 고찰과 후향적 연구에 기반하므로 직접 임상 권고로 연결하기에는 한계가 있습니다. 그러나 fenestration의 수술법과 임상 근거를 광범위하게 정리하여 임상적 의사결정에 참고가 될 수 있습니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "acute canine thoracolumbar intervertebral disc extrusion",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "급성 canine thoracolumbar IVDE에서 fenestration의 수술법, 임상증거 및 논쟁점을 종합하여 최신 관점을 제공하고, fenestration의 위치(affected disc space vs adjacent/distant disc spaces), 기술적 변이, 그리고 임상 적용의 표준화 부족 문제를 평가하고자 하였습니다.",
+      "study_methods": "문헌 고찰 형태로 진행되었으며, fenestration이 시행되는 부위별 임상 연구, 수술 기술 다양성, 임상적 적용 상황을 종합적으로 분석했습니다. 직접 fenestration과 예방적 fenestration 간 근거 수준 차이 및 관련 논의를 중심으로 구성되었습니다.",
+      "one_sentence_summary": "급성 canine thoracolumbar IVDE에서 fenestration의 역할에 대해 다룬 종설로, 직접 fenestration이 same-site 재발을 줄이는 데 일관된 임상적 지지를 받는 반면, 예방적 fenestration(인접 또는 멀리 떨어진 디스크)에 대해서는 후향적 연구와 단일 무작위 대조시험에도 불구하고 근거 수준이 저조하거나 중간 정도임을 알렸습니다. 수술법과 시술 대상 디스크 선정에 관한 표준화가 부족하며, 임상적 결정은 여전히 수술가별 판단에 의존하고 있음을 강조했습니다.",
+      "key_results": [
+        {
+          "result": "fenestration of the affected disc space는 same-site 재발 위험 감소에 일관된 임상지지를 받는다.",
+          "evidence_quote": "Evidence supporting fenestration of the affected disc space, although derived from few direct studies, consistently supports its role in mitigating same-site re-extrusion."
+        },
+        {
+          "result": "체계적이고 표준화된 fenestration 정의와 기법 간 이질성으로 인해 예방적 fenestration의 임상적 효과에 대한 결론 도출이 어렵다.",
+          "evidence_quote": "Heterogeneity in definitions and techniques across the veterinary literature limits definitive conclusions regarding prophylactic efficacy."
+        },
+        {
+          "result": "same-site fenestration은 임상적 합의를 받는 반면, 다중 디스크에 대한 예방적 fenestration 결정은 수술가 개인의 선호에 크게 달려있다.",
+          "evidence_quote": "While same-site fenestration is supported by clinical consensus, multi-site prophylactic decisions remain largely guided by surgeon preference."
+        }
+      ],
+      "authors_conclusion": "급성 thoracolumbar IVDE에서 affected disc space fenestration은 재발 감소에 역할이 있으나, adjacent 또는 distant disc에 대한 예방적 fenestration의 근거는 제한적이며, 수술법과 대상 선정의 표준화가 부족하다. 따라서 미래 연구에서는 표준화된 정의와 전향적 연구 설계가 필요하다.",
+      "clinical_takeaway": "급성 canine thoracolumbar IVDE 환자에서 수술 시 affected disc space에 대한 fenestration은 동일 부위에서의 재발 위험을 줄이는 데 임상적으로 지지받고 있어, 해당 부위 수술 시 이를 고려하는 것이 임상적으로 합리적입니다. 그러나 인접하거나 먼 부위에 대한 예방적 fenestration에 대해서는 임상 근거가 미약하거나 일관되지 않아, 수술가의 경험과 선호에 따른 의사결정이 필요한 상황입니다. 또한 fenestration 기법과 대상 선정에 대한 표준화가 부족하므로, 현재는 광범위한 예방적 fenestration을 일률적으로 권장하기 어렵습니다. 향후 전향적 연구와 표준화된 수술법 확립이 필요한 분야입니다.",
+      "limitations": [
+        "본 연구는 문헌 고찰로 직접 임상 연구가 아니며, 분석 대상 대부분이 후향적 연구 및 제한된 근거임.",
+        "수술법, 시술 범위, 및 적응증에 관한 표준 정의가 부재하여 결과의 해석과 적용에 이질적 편차가 존재함.",
+        "고품질 무작위 대조시험이 매우 제한적이며, 이로 인해 예방적 fenestration의 효과에 대한 확실한 결론 도출이 어려움.",
+        "초록만 제공된 점으로 세부 연구 방법과 통계적 결과 분석에 제약이 있음."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/vsu.70204",
+      "discovered_at": "2026-12-15 16:47:14.200188+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43189048/",
+      "summary_generated_at": "2026-12-15 16:53:39.522300+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "Femoral Torsion Differs Between Bull-Type and Non-Bull-Type Dog Breeds Undergoing Femoral Corrective Osteotomy for Medial Patellar Luxation.",
       "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
@@ -11144,6 +11204,84 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Use of the IlluminOss Photodynamic Bone Stabilisation System Following Stereotactic Body Radiation Therapy for Limb-Sparing in Six Dogs With Presumptive Appendicular Osteosarcoma.",
+      "journal": "Veterinary and Comparative Oncology",
+      "journal_id": "vco",
+      "publication_date": null,
+      "online_publication_date": "2026-06-12",
+      "publication_date_raw": "2026-Sep",
+      "doi": "10.1111/vco.70082",
+      "pmid": "42283139",
+      "pmcid": "PMC13456591",
+      "publisher_url": "https://doi.org/10.1111/vco.70082",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42283139/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 appendicular osteosarcoma가 의심되는 client-owned 개를 대상으로 하여 SBRT 치료 후 IlluminOss System(IS)라는 광역동 intramedullary bone stabilisation 장치의 안전성 및 가능성을 평가하였으며, 실제 임상 적용을 위한 중요한 골반절골술 대체 또는 보조 수단으로 관련성이 높다.",
+      "primary_category": "oncology",
+      "tags": [
+        "internal_medicine",
+        "oncology",
+        "surgery",
+        "soft_tissue_surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "appendicular osteosarcoma",
+      "study_design": "case_series",
+      "sample_size": 6,
+      "sample_size_quote": "A total of six dogs with suspected appendicular osteosarcoma were enrolled.",
+      "objective": "SBRT 치료를 받은 appendicular osteosarcoma가 의심되는 개에서 IlluminOss System(IS)의 안전성과 적용 가능성을 평가하는 것이다.",
+      "study_methods": "2020년 1월부터 6월까지 6마리의 appendicular osteosarcoma가 의심되는 개들을 대상으로 하였다. 진단은 cytology 및 방사선 검사로 이루어졌다. SBRT 치료(3회 분할, 8-10 Gy/fraction)를 시행한 다음 날 IS를 삽입하였다. 5마리는 이후 carboplatin 화학요법을 받았다. 수술 후 즉시 및 장기 합병증, 골절 발생, 생존기간 등을 추적 관찰하였다.",
+      "one_sentence_summary": "6마리의 appendicular osteosarcoma가 의심되는 개에 대해 SBRT 후 IS를 삽입하여 안전성과 초기 기능성을 평가하였다. 임플란트 관련 감염이나 즉각적 합병증은 없었으나 4마리(중 1마리는 외부 외상으로 제외됨)에서 pathologic fracture가 발생해 3마리의 경우에는 절단술이 필요했다. 화학요법을 병행한 환자들의 median 생존기간은 156일이었다. IS는 감염 위험이 낮지만 단독으로는 골절 예방에는 한계가 있어 추가 보조 고정 또는 골절 위험 평가가 필요하다.",
+      "key_results": [
+        {
+          "result": "IS 삽입은 모두 성공적이었으며 즉각적 수술 후 감염이나 합병증은 발생하지 않았다.",
+          "evidence_quote": "The IS was well tolerated with no implant-associated infections or immediate post-operative complications occurring."
+        },
+        {
+          "result": "4마리에서 pathologic fracture가 발생하였고, fracture-free interval의 중앙값은 107일이었다.",
+          "evidence_quote": "Pathologic fractures occurred in four dogs with a median fracture-free interval of 107 days."
+        },
+        {
+          "result": "3마리는 pathologic fracture로 인해 최종적으로 절단술을 받았다.",
+          "evidence_quote": "Three dogs ultimately underwent amputation due to pathologic fractures."
+        },
+        {
+          "result": "median survival time은 156일이었다.",
+          "evidence_quote": "The median survival time was 156 days."
+        },
+        {
+          "result": "IS 단독 사용은 SBRT 후 pathologic fracture를 완전히 예방하지 못했으며, 보조 고정의 필요성이 제기되었다.",
+          "evidence_quote": "Our data indicate that the IS as a sole, prophylactic stabilisation technique for SBRT‐treated osteosarcoma does not prevent pathologic fractures; however, use of the IS with ancillary fixation methods, as recommended in humans, has not been assessed in the dog."
+        },
+        {
+          "result": "이전 연구 대비 수술 후 감염률은 높은 수준이 아니었다.",
+          "evidence_quote": "No dogs developed surgical‐site infections or implant‐associated infections, unlike high rates of post‐operative infections that have been previously reported with other stabilisation methods following SBRT"
+        }
+      ],
+      "authors_conclusion": "IS는 SBRT 후 appendicular osteosarcoma가 의심되는 개에서 안전하게 삽입 가능하며 감염 위험이 낮은 것으로 나타났다. 그러나 높은 pathologic fracture 발생률로 보아 단독 사용으로는 한계가 있으며, 보조 고정 방법과 적합한 환자 선별을 포함한 추가 연구가 필요하다.",
+      "clinical_takeaway": "SBRT 후 appendicular osteosarcoma가 의심되는 개에서 IS를 사용하는 것은 안전성이 확인되었고 감염 합병증이 적다는 장점이 있다. 그러나 IS 단독 사용 시에도 4마리 중 3마리에서 pathologic fracture가 발생하여 실제 골절 예방에 충분하지 않았고, 3마리는 절단술을 받았다. 따라서 IS를 활용할 때는 추가적인 보조 고정 장치의 적용이나 CT 기반 골절 위험 평가를 통한 적절한 환자 선별이 중요하다. 본 증례 연구는 소수 사례이며후속 연구 결과를 주의 깊게 참고해야 한다.",
+      "limitations": [
+        "소수(6마리)의 사례에 근거한 연구로 일반화에 제한이 있다.",
+        "환자의 일부에서 외상에 의한 골절이 있어 분석에서 제외되었으나 전체 경과에 영향을 미침.",
+        "조직학적 진단이 필수적이지 않아 일부 비골육종종이 포함되었을 가능성 존재.",
+        "IS 단독 사용만 평가하였고, 보조 고정 방법의 효과는 평가하지 않음.",
+        "무작위 대조군이 없어 기존 치료법과 비교하는 데 한계가 있음.",
+        "후향적 편향 가능성과 추적 기간 제한적임.",
+        "완전한 골절 위험도 평가 도구(예: CT-FEA)를 사용하지 않아 적합한 후보군 선별이 어렵다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "직접적인 appendicular osteosarcoma 진단 및 치료와 연관성이 크고, limb-sparing과 fracture prevention에 관한 임상적 난제가 있으며, IS 사용의 안전성 및 초기 결과에 관한 구체적 증례가 제공되어 임상적 판단에 도움이 될 수 있기 때문이다.",
+      "id": "doi:10.1111/vco.70082",
+      "discovered_at": "2026-09-17 05:57:10.363287+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13456591",
+      "summary_generated_at": "2026-12-15 17:04:13.641852+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Favorable short- and long-term outcomes reported for cats following surgical management of biliary cystadenomas.",
       "journal": "Journal of the American Veterinary Medical Association",
       "journal_id": "javma",
@@ -14324,19 +14462,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 786
+        "received": 840
       },
       "europe_pmc": {
         "status": "ok",
         "received": 471
       }
     },
-    "started_at": "2026-12-14T10:43:18.739677+00:00",
-    "since": "2026-10-30",
-    "processed": 3,
+    "started_at": "2026-12-15T16:47:12.711735+00:00",
+    "since": "2026-10-31",
+    "processed": 2,
     "refreshed": 0,
-    "failed": 15,
-    "deferred": 1373,
-    "finished_at": "2026-12-14T10:56:39.372857+00:00"
+    "failed": 21,
+    "deferred": 1414,
+    "finished_at": "2026-12-15T17:08:39.966380+00:00"
   }
 }
