@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T17:08:40.142518+00:00",
+  "generated_at": "2026-12-16T10:16:24.462099+00:00",
   "last_successful_collection": "2026-12-15T16:47:12.711680Z",
   "mode": "live",
   "papers": [
@@ -14462,19 +14462,20 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 840
+        "received": 836
       },
       "europe_pmc": {
-        "status": "ok",
-        "received": 471
+        "status": "failed",
+        "received": 529,
+        "error": "RuntimeError"
       }
     },
-    "started_at": "2026-12-15T16:47:12.711735+00:00",
-    "since": "2026-10-31",
-    "processed": 2,
+    "started_at": "2026-12-16T10:12:15.541173+00:00",
+    "since": "2026-11-01",
+    "processed": 0,
     "refreshed": 0,
-    "failed": 21,
-    "deferred": 1414,
-    "finished_at": "2026-12-15T17:08:39.966380+00:00"
+    "failed": 0,
+    "deferred": 1446,
+    "finished_at": "2026-12-16T10:16:24.335946+00:00"
   }
 }
