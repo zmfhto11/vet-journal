@@ -1,9 +1,331 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T10:16:24.462099+00:00",
+  "generated_at": "2026-12-17T03:18:54.756451+00:00",
   "last_successful_collection": "2026-12-15T16:47:12.711680Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "Should the owner stay? Owner presence during canine and feline veterinary examinations: welfare evidence and clinical risk assessment.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": "2026-12-16",
+      "online_publication_date": "2026-12-16",
+      "publication_date_raw": "2026-Dec-16",
+      "doi": "10.1111/jsap.70229",
+      "pmid": "43194659",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70229",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43194659/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "본 연구는 애완견과 고양이의 routine veterinary examination 시 주인의 동반 여부가 동물복지와 임상적 위험에 미치는 영향을 평가했습니다. 그러나 직접적인 임상 처치 결과나 치료법에 대한 증거는 제한적이며 주인의 동반이 두 환자군의 스트레스 완화에 미치는 영향에 초점이 맞추어져 있어, 직접적인 치료 결정을 위한 근거로는 간주하기 어렵습니다.",
+      "primary_category": "other",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "disease_or_topic": "owner presence during veterinary examination",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "애완견과 고양이의 일반적인 수의학 검사 중 주인의 동반이 동물과 주인, 수의진료팀에 미치는 동물복지 및 임상적 위험을 평가하기 위함이다.",
+      "study_methods": "본 연구는 개 및 고양이의 routine veterinary examination에서 주인의 동반 여부가 동물의 스트레스 및 공포 반응, 그리고 임상 검사 환경과 주인의 행동이 동물의 반응에 미치는 영향을 문헌 및 임상 연구 결과를 토대로 평가하였다. One Health 접근법을 바탕으로 동물복지와 인간의 웰빙을 동시에 고려하여 주인의 동반 가능성 및 안전성을 결정하기 위한 실용적 프레임워크를 제안하였다.",
+      "one_sentence_summary": "본 연구는 개와 고양이의 일반적인 수의학 검사 시 주인의 동반 여부가 동물과 주인의 스트레스 및 공포 증상에 어떤 영향을 미치는지 분석하였다. 여러 임상 연구 결과, 주인이나 익숙한 사람의 존재가 일부 동물에서 공포 및 스트레스 징후를 감소시키지만, 모든 측정치가 개선된 것은 아니며 검사 환경 변화가 결과에 영향을 줄 수 있음을 확인하였다. 또한 동물과 주인의 반응, 주인의 행동, 시술 및 환경 모두가 중요하며, 불안한 주인이 반드시 동물의 스트레스 원인으로 간주되어서는 안됨을 제시하였다.",
+      "key_results": [
+        {
+          "result": "개와 고양이에서 주인 존재 또는 지지적 상호작용은 일부 공포 및 스트레스 징후를 감소시켰다.",
+          "evidence_quote": "Clinical studies suggest that owner presence or supportive interaction may reduce some signs of fear and stress in dogs and cats"
+        },
+        {
+          "result": "모든 스트레스 측정치가 개선된 것은 아니며, 일부 연구에서는 검사 위치도 변경되었다.",
+          "evidence_quote": "although not all measurements improve and some studies also change the examination location"
+        },
+        {
+          "result": "불안한 주인은 자동적으로 동물 스트레스의 원인으로 간주되어서는 안 된다.",
+          "evidence_quote": "An anxious owner should not automatically be regarded as a cause of animal distress"
+        },
+        {
+          "result": "적절한 상황에서 주인의 차분하고 지지적인 존재는 동물과 주인의 급성 스트레스를 감소시킬 수 있다고 가설을 세웠다.",
+          "evidence_quote": "We hypothesise that, in suitable circumstances, an owner's calm, supportive presence may reduce acute stress in both the animal and the caregiver"
+        },
+        {
+          "result": "주인의 동반은 가능한 경우 권장하나, 동물의 반응을 평가하고 복지 또는 안전 문제가 생기면 조정을 권장한다.",
+          "evidence_quote": "The evidence supports offering owner presence when feasible, assessing the patient's response and modifying the arrangement when specific welfare or safety concerns arise"
+        }
+      ],
+      "authors_conclusion": "주인의 동반은 동물과 보호자 모두의 스트레스 완화에 긍정적 영향을 줄 수 있으며, 검사 품질이나 안전성을 해치지 않는 한 가능할 때 허용하는 것이 바람직하다. 그러나 더욱 확실한 결론을 위해서는 양측의 결과 및 부작용을 측정하는 전향적 대조 연구가 필요하다.",
+      "clinical_takeaway": "보통 수의학 검사 시 개와 고양이는 주인의 동반이 스트레스 및 공포 반응을 부분적으로 감소시킬 수 있으므로 주인의 존재를 가능할 때 허용하는 것이 좋습니다. 다만 동물의 반응과 주인의 행동을 관찰하고, 동물복지나 안전에 문제가 생기면 동반 방식을 조절해야 합니다. 검사 환경과 시술 내용에 따라 동물의 반응이 달라질 수 있으므로 신중한 평가가 필요하며, 불안한 주인이 반드시 동물의 스트레스 원인으로 볼 수 없음을 명심해야 합니다. 현재까지는 주인 동반이 검사의 질 또는 안전성을 해치지 않는다는 근거가 있으나, 명확한 효과 입증을 위한 추가 연구가 요구됩니다.",
+      "limitations": [
+        "본 연구는 주로 문헌 및 기존 임상 연구를 종합한 관점 연구로, 명확한 전향적 대조 연구 데이터가 부족하다.",
+        "주인의 동반 효과는 환경, 절차, 주인의 태도 등 변수가 많아 일반화에 제한이 있다.",
+        "구체적인 수치 분석이나 장기 추적 연구가 미비하다.",
+        "본 자료는 초록만 제공되어 전체 본문의 세부 데이터 확인이 불가능하다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/jsap.70229",
+      "discovered_at": "2026-12-17 03:14:21.549102+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43194659/",
+      "summary_generated_at": "2026-12-17 03:18:52.948677+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Diagnostic accuracy, sensitivity, and specificity of preoperative fine-needle aspirate cytology for the characterization of mammary gland neoplasia in cats.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-12-16",
+      "online_publication_date": "2026-12-16",
+      "publication_date_raw": "2026-Dec-16",
+      "doi": "10.2460/javma.26.07.0604",
+      "pmid": "43192160",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.07.0604",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192160/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "해당 연구는 feline mammary gland neoplasia에 대해 preoperative fine-needle aspirate (FNA) cytology의 진단 정확도, 민감도, 특이도를 평가하여 실제 환자 진료에 직접 적용 가능한 결과를 제시하고 있습니다. 이는 임상에서 FNA cytology의 활용 가능성과 한계점을 명확히 하여 진단 시 의사결정에 구체적 정보를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "feline mammary gland neoplasia",
+      "study_design": "retrospective",
+      "sample_size": 75,
+      "sample_size_quote": "Seventy-five female cats were included, with a total of 78 FNA cytology reports reviewed.",
+      "objective": "FNA cytology가 feline mammary gland mass의 진단적 유용성을 평가하고, 세포학적 평가와 histopathology 사이의 상관관계에 영향을 미치는 요인을 조사하는 것",
+      "study_methods": "단일 기관에서 feline 환자 중 mammary mass 조직검사를 받은 대상자를 후향적으로 선별했습니다. 포함 기준은 조직검사 이전에 해당 mass에 대해 세포병리학자가 평가한 FNA cytology 결과가 존재하는 경우로 제한했습니다. 총 75마리 암컷 고양이에서 78개의 FNA cytology 기록을 분석하였으며, FNA cytology 결과와 조직병리학 결과 사이의 정확도, 민감도, 특이도 등을 평가하였습니다.",
+      "one_sentence_summary": "75마리 암컷 고양이의 78개 mammary gland mass에 대해 FNA cytology를 실시하고 biopsy 결과와 비교한 후향적 연구입니다. FNA cytology의 86.3%에서 neoplastic 여부를 정확히 분류하였고, malignancy에 대해 해석된 43개 샘플에서는 93.0% 정확도, 97.4% 민감도, 50% 특이도를 보였습니다. 긍정적 예측값은 95.0%, 부정적 예측값은 66.7%로 나타났으며, 6.4% 샘플은 진단에 부적절한 질이었습니다.",
+      "key_results": [
+        {
+          "result": "78개 FNA 샘플 중 5개(6.4%)는 진단에 충분한 질을 갖추지 못함.",
+          "evidence_quote": "5 of 78 FNA samples (6.4%) were not of sufficient diagnostic quality to provide an interpretation."
+        },
+        {
+          "result": "남은 73개 샘플 중 86.3%는 neoplastic versus nonneoplastic로 올바르게 분류됨.",
+          "evidence_quote": "Of the remaining 73 samples, 86.3% were correctly categorized (ie, neoplastic vs nonneoplastic) by FNA."
+        },
+        {
+          "result": "malignancy가 cytologic interpretation에 제공된 43개 샘플에서 정확도 93.0%, 민감도 97.4%, 특이도 50%.",
+          "evidence_quote": "For samples where designation of malignancy was provided in the cytologic interpretation (43 of 73, 58.9%), accuracy, sensitivity, and specificity were 93.0% (95% CI, 85.4% to 100%), 97.4% (95% CI, 92.5% to 100%), and 50% (95% CI, 1% to 99%), respectively."
+        },
+        {
+          "result": "malignancy 진단에 대한 긍정적 예측값 95.0%, 부정적 예측값 66.7%.",
+          "evidence_quote": "The positive and negative predictive values of cytologic examination for malignancy were 95.0% (95% CI, 88.3% to 100%) and 66.7% (95% CI, 13.3% to 100%), respectively."
+        }
+      ],
+      "authors_conclusion": "본 연구는 feline mammary mass 환자에서 FNA cytology가 높은 진단 정확도 및 malignancy 확진에 유용한 양성 예측값을 제공함을 보여줍니다. 다만, 일부 소수 결과는 진단을 내리기 어렵거나 부적절할 수 있음을 명심해야 합니다.",
+      "clinical_takeaway": "고양이에서 mammary gland mass의 진단 시 FNA cytology는 침습적 부작용이 적고 malignancy 확진에 높은 정확도를 보이는 유용한 진단 도구입니다. 특히 malignancy 확진에 대해 95.0%의 높은 양성 예측값이 있어 임상에서의 신뢰도가 높습니다. 그러나 6.4% 샘플은 진단 품질이 부족할 수 있음으로, 검사 결과가 부정확하거나 불충분할 가능성에 대해 수의사는 보호자에게 반드시 설명하고 경계해야 합니다. 결과 해석 시 50%에 머무른 특이도와 66.7%의 부정적 예측값도 감안하여, 음성 결과에 대해서는 추가적 평가가 필요할 수 있습니다.",
+      "limitations": [
+        "후향적 연구 디자인으로 인과관계 해석에 한계가 있음",
+        "단일 기관 데이터로 일반화에 제한이 있을 수 있음",
+        "FNA cytology 중 진단 불가능한 샘플 존재",
+        "특이도가 50%로 낮아 위음성 가능성 간과 불가"
+      ],
+      "recommended": true,
+      "recommendation_reason": "feline mammary gland mass 진단 시 FNA cytology는 비침습적이면서도 malignancy 확진에 높은 정확도와 양성 예측값을 보여 임상 활용도가 높기 때문에 추천됩니다.",
+      "id": "doi:10.2460/javma.26.07.0604",
+      "discovered_at": "2026-12-16 10:12:17.253966+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43192160/",
+      "summary_generated_at": "2026-12-17 03:18:34.382389+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Veterinarians' perceptions of antimicrobial stewardship resources for canine acute diarrhea are influenced by educational format, practice norms, and training.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-12-16",
+      "online_publication_date": "2026-12-16",
+      "publication_date_raw": "2026-Dec-16",
+      "doi": "10.2460/javma.26.07.0538",
+      "pmid": "43192164",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.07.0538",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192164/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "이 연구는 canine acute diarrhea (CAD) 환자에 대한 항생제 처방을 줄이기 위한 교육 자료가 수의사들의 인식과 행동에 미치는 영향을 조사했습니다. 직접적인 임상 개입 효과보다는 교육 자료의 수용성과 수의사들의 의견 변화를 중심으로 다루어져, 임상 진료에 적용하기에는 간접적인 관련성을 가집니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine acute diarrhea and antimicrobial stewardship",
+      "study_design": "other",
+      "sample_size": 37,
+      "sample_size_quote": "8 semistructured focus groups were conducted with 37 US-based veterinarians",
+      "objective": "개를 대상으로 한 급성 설사(CAD)에 대해 항생제 처방을 줄이기 위한 의도 증진을 목적으로 한 교육 자료에 대한 수의사들의 인식을 조사하는 것이 목적이었다.",
+      "study_methods": "미국 내 37명의 수의사를 대상으로 8개의 반구조화 포커스 그룹 인터뷰를 진행하였다. 참가자들은 CAD 항생제 관리(AMS) 가이드라인에 기초한 교육용 핸드아웃과 비디오를 시청하고 이 자료들의 형식, 내용, 실제 진료에서의 잠재적 활용에 대해 논의하였다. 녹취록은 계획 행동 이론에 근거하여 체계적으로 주제별 코딩 및 분류를 수행하였다.",
+      "one_sentence_summary": "미국 내 37명의 수의사를 대상으로 실시된 8개의 포커스 그룹에서 개 급성 설사(CAD)에 대한 항생제 처방 감소를 위한 교육 자료에 대한 인식을 조사하였다. 수의사 중 대다수(26/32)는 교육 핸드아웃이 비디오보다 학술적이고 간결하다고 평가했으며, metronidazole 사용 경험, 고객 압력, 기존 신념과의 일치 여부가 가이드라인 수용에 영향을 미쳤다. 동료 수의사의 지지가 항생제 사용 회피를 용이하게 한다고 생각했으며, 교육 자료는 이전의 AMS 교육과도 일관성이 있었다.",
+      "key_results": [
+        {
+          "result": "대부분의 수의사(26 of 32)는 핸드아웃이 비디오보다 더 학술적이고 간결하다고 인식하였다.",
+          "evidence_quote": "The majority of veterinarians (26 of 32) perceived the handout as more scholarly and concise than the video."
+        },
+        {
+          "result": "Metronidazole 사용 경험, 고객의 항생제 처방 요구 압력, 그리고 기존 신념과 교육 자료의 일치 여부가 가이드라인 수용에 영향을 미쳤다.",
+          "evidence_quote": "Factors affecting acceptance of the guidance included experience with the use of metronidazole, perceived client pressure to prescribe antibiotics, and whether the resources aligned with previously held beliefs."
+        },
+        {
+          "result": "동료 수의사의 지지가 metronidazole 사용을 회피하는 데 도움을 주었다.",
+          "evidence_quote": "Veterinarians felt that colleagues' support made it easier to avoid metronidazole use"
+        },
+        {
+          "result": "교육용 핸드아웃은 이전에 받은 CAD 항생제 관리 교육과 일관성을 보였다.",
+          "evidence_quote": "educational handouts were consistent with previous training on AMS guidelines for CAD"
+        },
+        {
+          "result": "수의사들은 본인 교육용으로는 핸드아웃을 선호하였으나, 동일한 자료를 동료 교육 및 임상 내 합의 형성에도 활용할 수 있다고 보았다.",
+          "evidence_quote": "Veterinarians preferred written handouts over a video for themselves; however, both could be used to educate and seek consensus among colleagues in clinical practice."
+        }
+      ],
+      "authors_conclusion": "수의사들은 개인 교육용으로는 핸드아웃을 더 선호하였으며, 하지만 핸드아웃과 비디오 모두 임상 동료들 간의 합의를 위해 교육 목적으로 사용될 수 있다고 결론지었다.",
+      "clinical_takeaway": "본 연구는 개 급성 설사의 항생제 처방을 줄이기 위한 교육 자료가 수의사들의 인식 및 처방 의도에 영향을 미칠 수 있음을 시사한다. 특히 대다수 수의사가 학술적이고 간결한 핸드아웃을 선호하며, 동료의 지지와 교육 자료가 처방 습관에 중요한 역할을 한다는 점에서, 임상 내 교육 자료 활용과 팀 내 합의 형성 전략이 중요함을 알 수 있다. 다만 이 연구는 수의사 인식에 국한되어 실제 처방 행동 변화와 임상 결과까지는 직접적으로 평가하지 않았으므로, 교육 자료 활용 효과의 실제 적용 범위는 제한적일 수 있다.",
+      "limitations": [
+        "연구는 US 기반 37명의 수의사를 대상으로 한 질적 연구로 표본 크기가 상대적으로 작으며, 대표성 제한이 있다.",
+        "교육 자료의 실제 임상 처방 행동 변화 여부나 환자 결과는 평가하지 않았다.",
+        "초록 형태의 증거만 제공되어 상세한 연구 방법 및 분석이 제한적이다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.2460/javma.26.07.0538",
+      "discovered_at": "2026-12-16 10:12:17.238500+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43192164/",
+      "summary_generated_at": "2026-12-17 03:17:43.977773+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Increased centrifugation duration alters cellular composition in feline autologous conditioned plasma.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-12-16",
+      "online_publication_date": "2026-12-16",
+      "publication_date_raw": "2026-Dec-16",
+      "doi": "10.2460/javma.26.08.0671",
+      "pmid": "43192185",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.08.0671",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192185/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 고양이에서 자가조혈혈장(feline autologous conditioned plasma, ACP) 준비 시 원심분리 조건이 혈구 구성에 미치는 영향을 직접 평가하여 임상에서 ACP 적용 시 조혈혈장 특성 조절에 실질적인 근거를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "autologous conditioned plasma preparation in cats",
+      "study_design": "prospective",
+      "sample_size": 42,
+      "sample_size_quote": "42 cats were enrolled in this ex vivo study from November 2025 to March 2026.",
+      "objective": "고양이의 ACP 준비 시 원심분리 속도와 지속 시간이 혈구 농축과 혈장 성분에 미치는 영향을 평가하여 최적의 원심분리 조건을 찾는 것.",
+      "study_methods": "42마리 고양이 혈액을 31mL씩 채혈하여 1회 전체 혈액 샘플과 2개의 ACP 이중 주사기에 분주하였다. 6개의 그룹(A-F)으로 나누어 각각 다른 원심분리 속도와 시간을 무작위 배정하였다. 총 표본 수는 그룹별로 12, 10, 12, 12, 11, 11개였다. 모든 샘플에 대해 전혈구계산기(CBC)를 수행하여 혈구 구성 변화를 분석하였다. 1, 3, 5분 간의 원심분리 지속 시간 변화를 중심으로 평가하였다.",
+      "one_sentence_summary": "42마리 고양이를 대상으로 ACP 제조 시 원심분리 조건을 6개 그룹으로 나누어 속도와 시간별로 비교하였다. 1분에서 3분으로 원심분리 시간을 늘리면 ACP 부피가 증가하고(Hct는 감소), 1분과 5분 비교에서 ACP 내 중성구 농도가 감소하는 경향이 확인되었다. 원심분리 속도보다는 시간이 ACP 내 혈구 조성에 더 큰 영향을 미치는 것으로 나타났다.",
+      "key_results": [
+        {
+          "result": "1분과 3분 비교에서 ACP 부피가 유의하게 증가하였다.",
+          "evidence_quote": "Post hoc pairwise comparisons revealed an increase in ACP volume between 1 and 3 minutes (95% CI, -3.99 to -0.62)"
+        },
+        {
+          "result": "1분과 3분, 1분과 5분 비교에서 ACP의 헤마토크릿(Hct)이 유의하게 감소하였다.",
+          "evidence_quote": "a decrease in ACP Hct between 1 and 3 minutes (95% CI, 1.75 to 3.93) and 1 and 5 minutes (95% CI, 1.56 to 3.82)"
+        },
+        {
+          "result": "1분과 5분 비교에서 ACP 내 중성구 농도가 유의하게 감소하였다.",
+          "evidence_quote": "a decrease in ACP neutrophil concentration between 1 and 5 minutes (95% CI, 0.73 to 2.71)"
+        },
+        {
+          "result": "원심분리 속도 자체는 ACP 혈구 구성에 유의미한 영향을 미치지 않았다.",
+          "evidence_quote": "Two-factor ANOVA demonstrated no effects between speed and duration, and no effects were seen regarding speed alone"
+        }
+      ],
+      "authors_conclusion": "원심분리 지속 시간 증가가 ACP 내 중성구 농도와 Hct를 감소시키며, 혈소판 농도는 기준 혈액 대비 적당히 증가시킨다. 이는 ACP의 세포 구성에 원심분리 시간이 중요한 영향을 미친다는 것을 시사한다.",
+      "clinical_takeaway": "고양이에서 ACP 준비 시 원심분리 시간을 1분에서 3~5분으로 늘리는 것이 ACP 내 혈구 구성 변화를 유도하여 중성구 농도를 감소시키고 헤마토크릿도 줄이는 효과가 있음을 시사합니다. 특히 중성구 감소는 염증성 근골격계 질환 치료에 유리할 수 있으므로, 임상적으로 염증 조절이 필요한 경우 원심분리 시간을 조절하는 전략이 도움이 될 수 있습니다. 그러나 원심분리 속도는 큰 영향을 미치지 않으므로 시간 조절이 주요 변수임을 고려해야 합니다. 본 연구는 ex vivo 실험으로, 실제 임상 효과 및 최적 시간 설정은 추가 임상 연구가 필요합니다.",
+      "limitations": [
+        "ex vivo 연구로 실제 임상 치료 효과나 장기 결과는 확인되지 않았다.",
+        "원심분리 속도와 시간만 평가하였으며, 다른 변수(예: 원심분리 기기 종류 등)는 고려하지 않았다.",
+        "표본 크기는 제한적이며, 고양이만 대상으로 하여 다른 종에는 직접 적용이 어려울 수 있다.",
+        "전체 연구 결과가 초록에 한정되어 있어 상세한 분석이나 통계 방법에 대한 추가 정보가 부족하다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "고양이 ACP 제조 시 원심분리 시간 조절이 중성구 농도를 감소시키는 유의미한 영향을 보여 임상적 활용 가능성이 인정되며, 염증성 질환 치료에 적용할 수 있는 근거로서 충분히 추천할 만하다.",
+      "id": "doi:10.2460/javma.26.08.0671",
+      "discovered_at": "2026-12-16 10:12:17.191166+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43192185/",
+      "summary_generated_at": "2026-12-17 03:15:53.343096+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Landmark palpation-based lumbosacral epidural injection in the dog.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-12-16",
+      "online_publication_date": "2026-12-16",
+      "publication_date_raw": "2026-Dec-16",
+      "doi": "10.2460/javma.26.07.0530",
+      "pmid": "43192200",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.07.0530",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192200/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 개를 대상으로 한 landmark palpation-based lumbosacral epidural injection 방법을 상세히 기술하며, 실제 임상에서 골격 표지점을 이용한 요천추 경막외 주사 시행법과 유용성에 대해 다루고 있어 임상 적용에 직접적으로 관련성이 높습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "anesthesia",
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "lumbosacral epidural injection",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "개에서 landmark palpation 기반 lumbosacral epidural injection 기법을 시연 및 교육하는 비디오 튜토리얼을 제공하는 것.",
+      "study_methods": "L7-S1 부위의 신체 표지점을 촉진하여 epidural 공간을 찾고, 1-2% lidocaine으로 국소 마취를 시행한 후 Tuohy 바늘을 interspinous ligament에 bevel 방향을 위로 하여 삽입하고, hanging drop 혹은 loss-of-resistance 기법으로 epidural 공간 도착을 확인하였다. CSF나 혈액의 부정적 흡인이 확인되면 주사기를 연결하여 원하는 약물을 주입하고 깊이를 기록한 후 바늘을 제거하는 절차를 시연하였다.",
+      "one_sentence_summary": "이 연구는 개에서 landmark palpation을 이용하여 L7-S1 위치의 lumbosacral epidural injection을 시행하는 방법을 영상 튜토리얼로 제공하였다. 바늘 삽입부위는 체표 골 표지점을 촉진하여 확인하며, 1-2% lidocaine으로 국소마취를 실시한 뒤 Tuohy 바늘로 epidural 공간을 찾아 정확한 위치 확인법(hanging drop, loss-of-resistance)을 사용하였다. 이를 통해 골반 부위와 허리 부위의 통증 완화 또는 마취 보조 목적으로 경막외 주사가 안전하게 시행될 수 있음을 제시하였다.",
+      "key_results": [
+        {
+          "result": "Lumbosacral epidural injections은 골반 사지와 요추 부위의 진통 또는 마취 보조를 제공할 수 있다.",
+          "evidence_quote": "Lumbosacral epidural injections can be performed to provide analgesia or anesthesia of the pelvic limbs and lumbar spine, and for caudal abdominal procedures."
+        },
+        {
+          "result": "주사 시 표지점 촉진을 통한 L7-S1 정의, lidocaine 국소 마취, Tuohy 바늘 삽입 후 hanging drop 또는 loss-of-resistance 기법을 이용해 epidural 공간 진입을 확인한다.",
+          "evidence_quote": "A Tuohy needle is inserted, bevel up, into the interspinous ligament and advanced into the epidural space. Confirmation of entrance to the epidural space is performed by the hanging drop or loss-of-resistance technique followed by negative aspiration of CSF or blood prior to attaching the syringe containing the desired injectate."
+        }
+      ],
+      "authors_conclusion": "Landmark palpation-based lumbosacral epidural injection은 개에서 골반 및 요추 부위 관련 진통이나 마취 보조에 효과적으로 활용 가능하며, 바늘 위치 확인 방법의 중요성을 강조하였다.",
+      "clinical_takeaway": "개에서 L7-S1 위치를 골격 표지점으로 촉진하여 lumbosacral epidural injection을 시행하는 방법은 골반 사지와 요추 부위의 진통 및 마취 보조에 유용하다. 이 시술은 반드시 lidocaine 국소마취 시행과 Tuohy 바늘 삽입 후 정확한 epidural 공간 확인기법(hanging drop, loss-of-resistance)을 병행하여야 하며, 이는 시술의 안전성과 효과를 확보하는 데 필수적이다. 따라서 임상에서 이 방법을 사용할 때는 이러한 표준화된 절차를 준수하는 것이 중요하며, 임상 상황과 환자의 상태에 따라 투여 약물과 용량을 적절히 선택해야 한다. 다만, 본 연구는 주로 절차 시연 중심이므로 시술 후 임상 효과에 대한 체계적 평가가 추가로 필요하다.",
+      "limitations": [
+        "본 연구는 영상 튜토리얼 제공에 중점을 둔 절차 시연으로, 대규모 전향적 임상 연구가 아니며, 시술 후 임상적 효과나 부작용에 대한 데이터가 부족하다.",
+        "시술 성공률이나 합병증 빈도를 평가하지 않아 실제 시술 적용 시 변수가 존재할 수 있다.",
+        "치료 약물 종류 및 용량 선택에 대한 표준화가 이루어져 있지 않다.",
+        "표본 크기 및 장기 추적 관찰 결과가 보고되지 않았다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 개를 대상으로 한 lumbosacral epidural injection에 대한 구체적이고 실용적인 시술법을 제공하며, 골반 및 요추 부위 진통·마취 보조에 임상적으로 직접 활용 가능하기 때문에 임상 실무에서 유용한 참고 자료로 권장된다.",
+      "id": "doi:10.2460/javma.26.07.0530",
+      "discovered_at": "2026-12-16 10:12:17.178303+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43192200/",
+      "summary_generated_at": "2026-12-17 03:15:11.638480+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "The role of fenestration in acute canine thoracolumbar intervertebral disc extrusion: Part 1-Surgical approaches, clinical evidence and controversies.",
       "journal": "Veterinary Surgery",
@@ -7637,6 +7959,70 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Faecal IgA but not salivary IgA is associated with canine atopic dermatitis.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": "2026-08-09",
+      "online_publication_date": "2026-08-09",
+      "publication_date_raw": "2026-Aug-09",
+      "doi": "10.1111/jsap.70184",
+      "pmid": "42571871",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70184",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42571871/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 canine atopic dermatitis(CAD)를 가진 개들을 대상으로 faecal IgA와 salivary IgA 수준을 비교 분석하여 CAD와 관련된 면역학적 변화를 직접 평가했습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine atopic dermatitis",
+      "study_design": "case_series",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "canine atopic dermatitis 환자의 faecal IgA와 salivary IgA 농도를 측정하고, 건강한 대조군과 비교하여 CAD와 IgA 농도 사이의 연관성을 평가하는 것을 목적으로 하였습니다.",
+      "study_methods": "CAD 진단을 받은 개들과 4세 이상, 피부질환 병력이 없는 건강한 대조군 개들을 모집하였습니다. saliva는 chewable synthetic swab으로 채취 후 원심분리했고, faecal sample은 ground에서 수거 후 phosphate buffered saline로 균질화하고 원심분리하여 faecal supernatant를 추출했습니다. commercial dog IgA ELISA kit를 사용하여 saliva와 faecal supernatant 내 total IgA를 측정하였고, Mann-Whitney 검정을 통해 그룹 간 IgA 농도 차이를 비교했습니다.",
+      "one_sentence_summary": "canine atopic dermatitis 환자 개와 건강한 대조군에서 faecal IgA 및 salivary IgA를 비교 분석한 결과, CAD 환자에서 faecal IgA가 유의하게 낮았으나 salivary IgA는 차이가 없었습니다. faecal IgA와 salivary IgA는 상관관계가 없었으며, 두 군 모두에서 selective IgA deficiency 의심되는 저감소군은 없었습니다. 본 연구는 CAD와 낮은 faecal IgA 농도 사이 연관성에 추가 근거를 제공합니다.",
+      "key_results": [
+        {
+          "result": "canine atopic dermatitis 환자군의 faecal immunoglobulin A 농도가 건강한 대조군보다 유의하게 낮았다 (difference between medians 0.803 g/L, 95% CI 0.064 to 1.721).",
+          "evidence_quote": "Mean ranked faecal immunoglobulin A was significantly lower in dogs with canine atopic dermatitis than controls (difference between medians 0.803 g/L, 95% CI 0.064 to 1.721)."
+        },
+        {
+          "result": "salivary immunoglobulin A 농도는 CAD 환자군과 대조군 사이에 통계적 차이가 없었다 (difference between medians 0.108 g/L).",
+          "evidence_quote": "There was no significant difference in mean ranked salivary immunoglobulin A between the groups (difference between medians 0.108 g/L)."
+        },
+        {
+          "result": "faecal IgA와 salivary IgA는 상관관계가 없었다.",
+          "evidence_quote": "Faecal immunoglobulin A and salivary immunoglobulin A were not correlated."
+        },
+        {
+          "result": "두 그룹 모두에서 faecal IgA와 salivary IgA가 모두 낮은 selective immunoglobulin A deficiency 의심 사례는 없었다.",
+          "evidence_quote": "There were no dogs in either group with both low faecal and low salivary immunoglobulin A suggestive of selective immunoglobulin A deficiency."
+        }
+      ],
+      "authors_conclusion": "이 연구는 canine atopic dermatitis와 관련하여 낮은 IgA 농도가 관찰된 기존 증거를 확장하며, 특히 faecal IgA가 유의하게 낮음을 확인합니다. 하지만 낮은 faecal IgA가 음식 및 환경 알레르기에 대한 면역 관용 또는 과민성 형성에 미치는 영향을 이해하기 위해서는 추가 연구가 필요합니다.",
+      "clinical_takeaway": "canine atopic dermatitis가 진단된 개에서 salivary IgA 농도는 변화가 없으나, faecal IgA 농도는 유의하게 낮다는 점을 확인했습니다. 이는 장내 점액면역과 CAD 간에 연관성이 있을 수 있음을 시사하며, 특히 음식 알레르기나 환경 알레르기와 관련된 면역 관용 또는 과민 반응 기전에 영향이 있을 가능성을 염두에 두어야 합니다. 그러나 이번 연구는 환자 수와 디자인 제한으로 인해 인과관계나 치료적 개입에 대한 결론을 내리기 어렵고, 더 많은 전향적 연구가 필요합니다. 따라서 현재는 임상에서 faecal IgA 검사 자체를 표준 진단이나 치료 방침으로 적용하기 전에 신중한 검토가 요구됩니다.",
+      "limitations": [
+        "연구 대상 개의 수와 구체적인 샘플 수가 명확히 보고되지 않았다.",
+        "연구 디자인이 case series 형태로, 무작위 대조군 연구가 아니어서 인과관계 판단에 한계가 있다.",
+        "측정된 IgA 농도 차이의 임상적 영향과 장기 예후에 대한 정보가 부족하다.",
+        "only abstract input으로 인해 상세 데이터와 추가 분석 결과를 확인할 수 없다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/jsap.70184",
+      "discovered_at": "2026-09-17 05:57:06.031404+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42571871/",
+      "summary_generated_at": "2026-12-17 03:16:33.866152+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Use of a cell saver device for perioperative autotransfusion in 102 dogs and one cat.",
       "journal": "Veterinary Surgery",
       "journal_id": "vetsurg",
@@ -14462,20 +14848,20 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 836
+        "received": 796
       },
       "europe_pmc": {
         "status": "failed",
-        "received": 529,
+        "received": 0,
         "error": "RuntimeError"
       }
     },
-    "started_at": "2026-12-16T10:12:15.541173+00:00",
-    "since": "2026-11-01",
-    "processed": 0,
+    "started_at": "2026-12-17T03:14:20.141388+00:00",
+    "since": "2026-11-02",
+    "processed": 6,
     "refreshed": 0,
-    "failed": 0,
-    "deferred": 1446,
-    "finished_at": "2026-12-16T10:16:24.335946+00:00"
+    "failed": 8,
+    "deferred": 1433,
+    "finished_at": "2026-12-17T03:18:54.609402+00:00"
   }
 }
