@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T02:23:17.904502+00:00",
-  "last_successful_collection": "2026-12-18T02:16:45.786881Z",
+  "generated_at": "2026-12-19T02:35:04.896569+00:00",
+  "last_successful_collection": "2026-12-19T02:07:15.893288Z",
   "mode": "live",
   "papers": [
     {
@@ -1944,6 +1944,80 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43013978/",
       "summary_generated_at": "2026-11-13 03:26:00.847144+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Laryngeal paralysis in 72 cats: a multicenter study on epidemiology and treatment.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-11-04",
+      "online_publication_date": "2026-11-04",
+      "publication_date_raw": "2026-Nov-04",
+      "doi": "10.2460/javma.26.07.0571",
+      "pmid": "42981718",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.07.0571",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42981718/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 72마리 고양이에서 laryngeal paralysis를 진단하고 치료한 다기관 후향적 연구로, 고양이 임상에 직접 관련 있는 증례와 치료 결과를 다루고 있습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "surgery",
+        "soft_tissue_surgery"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "laryngeal paralysis",
+      "study_design": "retrospective",
+      "sample_size": 72,
+      "sample_size_quote": "72 cats were included.",
+      "objective": "고양이에서 laryngeal paralysis의 병인, 치료 및 장기 생존율을 평가하고 생존과 관련된 인자를 확인하는 것이 목적입니다.",
+      "study_methods": "이탈리아, 영국, 미국의 7개 진료소에서 2003년부터 2024년까지 고양이 laryngeal paralysis 환자의 의무기록을 후향적으로 검토했습니다. 진단된 72마리 고양이를 대상으로 병인, 치료법(수술 유무 포함), 합병증 및 생존율(Kaplan-Meier 생존분석 및 Cox 회귀분석)을 평가했습니다.",
+      "one_sentence_summary": "72마리 고양이에서 후향적 다기관 연구를 통해 primary idiopathic LP가 68%로 가장 흔했고, secondary LP는 24%로 대부분 폐 종양, 외상, 수술과 연관되어 있었습니다. 61%는 bilateral LP였으며 74%는 arytenoid lateralization 수술을 받았고, 수술 후 1, 2, 3년 생존율은 각각 88%, 85%, 85%로 나타났습니다. 주요 합병증 발생은 생존율 감소의 독립적 인자로 확인되었습니다.",
+      "key_results": [
+        {
+          "result": "Primary idiopathic LP는 49마리(68%)에서 진단되었고 secondary LP는 17마리(24%)로 폐 종양, 외상, 수술과 가장 흔히 연관되어 있었다.",
+          "evidence_quote": "Primary idiopathic LP was diagnosed in 49 cats (68%) and secondary LP in 17 (24%), most commonly associated with pulmonary neoplasia, trauma, or surgery."
+        },
+        {
+          "result": "Bilateral LP는 44마리(61%)에서, unilateral LP는 26마리(36%)에서 진단되었다.",
+          "evidence_quote": "Bilateral LP was diagnosed in 44 cats (61%), and unilateral LP was diagnosed in 26 cats (36%)."
+        },
+        {
+          "result": "Arytenoid lateralization 수술은 전체 고양이의 74%인 53마리에서 시행되었으며, bilateral LP 고양이의 93%, unilateral LP 고양이의 38.5%가 수술받았다.",
+          "evidence_quote": "Arytenoid lateralization was performed in 53 cats (74%); 93% of cats with bilateral LP and 38.5% of cats with unilateral LP underwent surgery."
+        },
+        {
+          "result": "수술 후 합병증은 13마리(24%)에서 발생했으며, 이 중 8마리(15%)는 major complication이고 3마리는 aspiration pneumonia로 사망했다.",
+          "evidence_quote": "Complications occurred in 13 cats (24%), including 8 major complications (15%) and 3 deaths from aspiration pneumonia."
+        },
+        {
+          "result": "Arytenoid lateralization 수술 후 추정 1, 2, 3년 생존율은 각각 88%, 85%, 85%이었다.",
+          "evidence_quote": "Estimated 1-, 2-, and 3-year postoperative survival rates were 88%, 85%, and 85%, respectively."
+        },
+        {
+          "result": "주요 수술 후 합병증이 생존율 감소와 독립적으로 관련된 위험인자였다(hazard ratio, 99.42; 95% CI, 8.50 to 1,161.77).",
+          "evidence_quote": "Major postoperative complications were the only independent predictor of decreased survival (hazard ratio, 99.42; 95% CI, 8.50 to 1,161.77)."
+        }
+      ],
+      "authors_conclusion": "Primary idiopathic LP가 가장 흔한 진단이며 secondary 원인 특히 종양도 빈번했습니다. unilateral LP도 수술적 치료가 필요할 수 있으며 arytenoid lateralization은 장기적으로 우수한 결과를 보였으나 major 합병증은 생존을 크게 저하시켰습니다.",
+      "clinical_takeaway": "고양이에서 laryngeal paralysis가 진단되면 종양 등 secondary 원인을 반드시 철저히 감별해야 합니다. 임상 증상의 중증도에 기반해 치료 방침을 결정하며, unilateral LP라 하더라도 수술이 필요할 수 있음을 인지해야 합니다. arytenoid lateralization은 좋은 장기 예후를 기대할 수 있으나, 주요 합병증 발생 시 생존율이 급격히 떨어지므로 수술 후 합병증 관리가 중요합니다. 이 연구는 주로 referral center에서 치료받은 고양이 대상이며 후향적 연구임을 감안해 결과 해석에 신중을 기해야 합니다.",
+      "limitations": [
+        "후향적 연구 설계로 인과관계 확립이 어렵다.",
+        "7개 센터의 referral hospital 기록에 국한되어 일반 임상 적용 범위에 제한이 있다.",
+        "합병증 세부 내역과 치료 후 관리 방법에 대한 구체적 기술 부족.",
+        "전체 고양이 대상이지만 일부 subgroup 분석 결과 미제공."
+      ],
+      "recommended": true,
+      "recommendation_reason": "다기관에서 비교적 큰 고양이 임상집단을 분석하여 LP의 병인과 장기 수술 성적을 근거 있게 제시하였고, 수술 후 주요 합병증이 생존률에 미치는 영향을 규명하여 임상 의사결정에 실질적 도움을 주는 근거이기 때문입니다.",
+      "id": "doi:10.2460/javma.26.07.0571",
+      "discovered_at": "2026-11-06 03:25:42.291263+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42981718/",
+      "summary_generated_at": "2026-12-19 02:31:49.231036+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -14382,6 +14456,76 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Dot-blot ELISA assay demonstrates strong agreement with hemagglutination inhibition for the detection of canine parvovirus antibodies in sera of healthy, vaccinated blood-donor dogs.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-09-01",
+      "online_publication_date": "2026-04-08",
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.2460/javma.25.12.0808",
+      "pmid": "41950951",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.25.12.0808",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41950951/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 건강한 canine community 혈액 공여 개들을 대상으로 canine parvovirus 항체 역가를 평가하는 검사법들의 상호 비교를 하였으며, 임상적으로 혈장 공여자 개들에 대한 항체 수준 신속 평가의 실용적 도구를 제시하였으므로 임상직접연관성이 높습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine parvovirus antibody detection",
+      "study_design": "retrospective",
+      "sample_size": 100,
+      "sample_size_quote": "Stored sera (-80-°C freezer) from 100 healthy community-based blood-donor dogs were selected.",
+      "objective": "community blood-donor dog의 혈청에서 canine parvovirus(CPV) 항체 역가를 측정하는 hemagglutination inhibition(HI) 검사와 dot-blot ELISA 검사의 상호검증 및 일치도를 평가하였다.",
+      "study_methods": "100마리의 건강한 community blood-donor dog의 동결 보관 혈청을 활용하여, 두 개의 주(콜로라도와 뉴욕) 수의과 진단연구소(VDL)에서 HI 검사를 시행했으며, dot-blot ELISA 검사를 동일한 시료에 대해 수행하였다. 가용한 백신 접종 이력도 후향적으로 평가하였다. 검사는 혈청 해동 후 다음 날 시행되었고, HI 검사 결과와 dot-blot ELISA 결과 간의 일치도 및 민감도를 통계적으로 분석하였다.",
+      "one_sentence_summary": "100마리의 다양한 품종과 연령의 건강한 community blood-donor 개에서 동결 혈청을 사용해 두 개의 주 VDL에서 HI 검사를, dot-blot ELISA도 실시하여 비교 검증했다. dot-blot ELISA 결과는 콜로라도 VDL HI 검사와 96%가 2배 희석 범위 내 일치하였고(New York VDL과는 92%), 민감도는 각각 96%, 97%로 높았다. 43마리 백신 접종 기록 데이터 중 93%가 보호 역가를 보였으며, 가장 낮은 역가 3건도 1년 이내 백신 접종군에서 관찰되었다.",
+      "key_results": [
+        {
+          "result": "100개의 샘플 중 96개는 콜로라도 주 VDL의 HI 역가 결과와 2배 희석 범위 내에서 일치했다.",
+          "evidence_quote": "Of 100 samples, 96 dot-blot ELISA results were within a 2-fold dilution of the corresponding HI titer from the Colorado State University VDL"
+        },
+        {
+          "result": "92개의 샘플이 뉴욕 주 VDL HI 역가 결과와 2배 희석 범위 내에서 일치했다.",
+          "evidence_quote": "and 92 were within a 2-fold dilution of the HI titer from the New York State VDL"
+        },
+        {
+          "result": "dot-blot ELISA 검사는 콜로라도 주와 뉴욕 주 HI 검사 대비 각각 96%, 97%의 높은 민감도와 Spearman ρ 값 0.72 및 0.92의 강한 상관관계를 보였다.",
+          "evidence_quote": "The dot-blot ELISA assay demonstrated high sensitivity (96% and 97%) and strong agreement (Spearman ρ = 0.72 and 0.92)."
+        },
+        {
+          "result": "백신 접종 기록이 있는 43마리 개 중 93%가 보호 역가를 보였다.",
+          "evidence_quote": "Of 43 dogs with vaccination history, 93% had protective titers."
+        },
+        {
+          "result": "가장 낮은 3건의 항체 역가는 1년 이내에 백신을 접종한 개에서 발생했다.",
+          "evidence_quote": "The 3 lowest titers occurred in dogs vaccinated within 1 year."
+        }
+      ],
+      "authors_conclusion": "CPV 항체 역가 측정에서 dot-blot ELISA 검사는 두 주의 HI 검사 결과와 강한 일치성을 보여 신뢰도가 높다고 판단된다. 따라서 혈액공여 개에 대한 CPV 항체 역가 신속 평가에 dot-blot ELISA 검사가 대안으로 활용 가능하다.",
+      "clinical_takeaway": "CPV 감염 환자에 투여하는 수동 면역용 혈장 선별을 위해 건강한 혈액공여견의 항체 역가를 빠르고 정확하게 평가하는 것이 중요합니다. 이 연구는 dot-blot ELISA 검사가 기존 HI 검사에 비해 높은 민감도와 강한 상관관계를 가지며, 실험실 내 신속한 혈장 선별 검사로 적합함을 보여줍니다. 따라서 임상 현장에서 혈액공여견의 CPV 항체 수준 모니터링과 신속한 혈장 선정에 dot-blot ELISA를 적용하는 것이 유용할 것입니다. 다만, 본 연구가 후향적이고 일부에서만 백신 접종 기록을 이용해 치료 결정에 신중한 해석이 요구됩니다.",
+      "limitations": [
+        "연구가 후향적으로 수행되었으며 일부 개체에만 백신 접종 기록이 확보되어 해석의 제한이 있다.",
+        "검사가 보관된 혈청 샘플에서 수행되어 신선 혈액에서의 결과 일반화에 제한이 있을 수 있다.",
+        "두 개 주의 VDL에 한정된 HI 검사와 비교하였으므로 다른 검사와의 비교는 일부 제한적이다.",
+        "임상 상태가 다른 개나 다양한 임상 상황에 대한 적용 가능성은 추가 연구가 필요하다.",
+        "결과는 혈액공여견을 대상으로 하여 일반 환자군으로 확장에 제한적일 수 있다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "이 연구는 건강한 혈액공여견에서 CPV 항체 평가의 대체검사로 dot-blot ELISA 검사의 정확성과 신뢰성을 실험적으로 입증해 실용적이며 임상적 적용 가능성이 명확하여 추천할 만하다.",
+      "id": "doi:10.2460/javma.25.12.0808",
+      "discovered_at": "2026-09-17 05:57:14.859189+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41950951/",
+      "summary_generated_at": "2026-12-19 02:35:02.244147+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -14913,15 +15057,15 @@
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 521
+        "received": 525
       }
     },
-    "started_at": "2026-12-18T02:16:45.786930+00:00",
-    "since": "2026-11-03",
-    "processed": 1,
+    "started_at": "2026-12-19T02:07:15.893339+00:00",
+    "since": "2026-11-04",
+    "processed": 2,
     "refreshed": 0,
     "failed": 20,
-    "deferred": 1422,
-    "finished_at": "2026-12-18T02:23:17.723859+00:00"
+    "deferred": 1423,
+    "finished_at": "2026-12-19T02:35:04.707049+00:00"
   }
 }
