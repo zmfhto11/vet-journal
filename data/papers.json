@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T02:35:04.896569+00:00",
-  "last_successful_collection": "2026-12-19T02:07:15.893288Z",
+  "generated_at": "2026-12-20T02:02:54.161342+00:00",
+  "last_successful_collection": "2026-12-20T01:54:55.833678Z",
   "mode": "live",
   "papers": [
     {
@@ -4340,6 +4340,69 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42760893/",
       "summary_generated_at": "2026-12-08 08:19:16.674994+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Surgical site infections in canine tibial plateau leveling osteotomy: a systematic review and meta-analysis.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2027-01-01",
+      "online_publication_date": "2026-09-18",
+      "publication_date_raw": "2027-Jan-01",
+      "doi": "10.2460/javma.26.06.0491",
+      "pmid": "42762828",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.06.0491",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42762828/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 개에서 tibial plateau leveling osteotomy(TPLO) 수술 후 발생하는 surgical site infections(SSI)의 발생률을 체계적 문헌고찰과 메타분석으로 평가하여, 실제 임상에서 예방 전략 수립에 직접적으로 기여할 수 있는 근거를 제공합니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "surgery",
+        "orthopedics",
+        "infectious_disease"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "surgical site infections after TPLO",
+      "study_design": "systematic_review",
+      "sample_size": 119,
+      "sample_size_quote": "119 (93 retrospective and 26 prospective) were included",
+      "objective": "개에서 TPLO 수술 후 발생하는 surgical site infections (SSI)의 전체 발생률을 추정하고, SSI 발생에 영향을 미치는 인자를 확인하여 예방 전략 수립에 기초 자료를 제공하는 것입니다.",
+      "study_methods": "January 2000년부터 August 2024년까지 발표된 TPLO 수술 결과 보고 논문 중에서, 전문 수의외과의가 학술기관 또는 전문 사설 병원에서 시행한 연구만 포함하였고, 영어 논문만 선정하였습니다. 총 10,125편을 검색 후 119편(회고적 93편, 전향적 26편)이 포함되었습니다. 각 연구에서 SSI 발생 수와 SSI 발생 영향 인자를 추출하였고, 무작위 효과 메타분석으로 SSI 발생률을 계산하였습니다. 또한 전향적 중재나 대조군 비교 연구의 상대적 위험도(relative risks)도 분석하였으나, 개별 원자료 부족과 호기성 연구의 이질성으로 인한 제한점이 있습니다.",
+      "one_sentence_summary": "본 체계적 문헌고찰과 메타분석은 개에서 TPLO 수술 후 surgical site infections (SSI) 발생률을 평가하였으며, 119편(회고적 93편, 전향적 26편) 연구를 포함해 전체 SSI 발생률은 5.6%(95% CI 4.4%~7.2%)로 산출되었습니다. 그러나 대부분의 연구가 1년 이상의 추적 관찰 기간을 명확히 보고하지 않아 결과 해석에 제한이 있습니다. 본 연구는 TPLO 수술의 SSI 예방 및 관리 전략 수립에 기초 자료로 활용될 수 있습니다.",
+      "key_results": [
+        {
+          "result": "TPLO 수술 후 SSI 발생률의 메타분석을 통해 5.6%(95% CI 4.4% to 7.2%)로 산출하였다.",
+          "evidence_quote": "The pooled estimate for SSI incidence was 5.6% (95% CI, 4.4% to 7.2%)"
+        },
+        {
+          "result": "포함된 연구 119편 중 93편은 회고적 연구이며 26편은 전향적 연구이다.",
+          "evidence_quote": "119 (93 retrospective and 26 prospective) were included"
+        },
+        {
+          "result": "회고적 논문 69%, 전향적 논문 73%에서 보형물 사용 수술에 대해 1년 이상의 추적 기간을 보고하지 않았다.",
+          "evidence_quote": "69% and 73% of retrospective and prospective manuscripts, respectively, failed to report a follow-up time of 1 year for procedures with permanent implants."
+        }
+      ],
+      "authors_conclusion": "SSI 발생률을 5.6%로 산출했으며, 추적 기간 미보고 및 연구 이질성 등의 한계가 존재합니다. TPLO 수술에서 SSI를 감소시키기 위한 단독 혹은 통합 중재 방안을 탐색하는 기준선 자료로 활용할 수 있습니다. 특히 triclosan 코팅 봉합사 사용과 같은 중재의 효과를 별도로 검증할 필요가 있습니다.",
+      "clinical_takeaway": "개에서 TPLO 수술 후 SSI 발생률은 약 5.6%로, 이는 임상적으로 유의한 감염 위험을 나타냅니다. 다만, 여러 연구에서 장기 추적 관찰이 부족하여 실제 장기 감염률은 이보다 달라질 수 있음을 유의해야 합니다. 이 연구 결과는 TPLO 수술 시 SSI 예방을 위한 새로운 중재법 평가의 기초 자료로 활용 가능하며, 특히 triclosan 코팅 봉합사의 사용 여부가 향후 시험할 만한 대상임을 시사합니다. 하지만 연구간 이질성과 회고적 조사 비율이 높아 임상 적용 시 조심스러운 접근이 필요하며, 다기관 표준화된 SSI 보고 체계 구축이 권장됩니다.",
+      "limitations": [
+        "연구들 대부분에서 1년 이상의 추적 관찰 기간이 보고되지 않아 장기 결과 평가에 제한이 있음",
+        "전향적 비교 연구가 소수에 그쳐 중재 효과 평가가 제한적임",
+        "연구간 이질성과 원자료 미비로 인한 메타회귀 분석 불가능",
+        "AI가 \"human in the loop\" 방식으로 적용되어 잠재적 민감도 제한",
+        "초록단계 논문도 포함되어 일부 데이터 완성도 문제 가능성"
+      ],
+      "recommended": true,
+      "recommendation_reason": "TPLO 수술을 받는 개 환자에서 SSI 발생률에 관한 직접적이고 구체적인 발생률 데이터를 제공하며, 임상적 예방 전략 수립과 향후 중재 연구 설계에 실용적이고 중요한 기반 정보를 제공하기 때문입니다.",
+      "id": "doi:10.2460/javma.26.06.0491",
+      "discovered_at": "2026-09-20 23:23:27.209521+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42762828/",
+      "summary_generated_at": "2026-12-20 02:02:35.316201+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -14526,6 +14589,134 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Development of standard consensus definitions for infectious urinary tract disease in dogs and cats, a modified Delphi study.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": null,
+      "online_publication_date": "2026-04-07",
+      "publication_date_raw": "2026-Sep",
+      "doi": "10.1111/jsap.70127",
+      "pmid": "41944143",
+      "pmcid": "PMC13539680",
+      "publisher_url": "https://doi.org/10.1111/jsap.70127",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41944143/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "이 연구는 개와 고양이의 감염성 요로 질환에 관한 표준 용어와 정의를 합의하기 위해 개발된 것으로, 직접적인 임상 치료 결과보다는 진단 및 연구의 표준화에 초점이 맞춰져 있습니다. 따라서 임상 적용에 간접적으로 도움이 될 수 있으나 직접적 치료 가이드라인이나 치료법 제시는 포함하지 않습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "infectious_disease"
+      ],
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "disease_or_topic": "infectious urinary tract disease",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "개와 고양이의 감염성 요로 질환에 대한 표준화된 용어와 정의를, 전문가 및 이해관계자 합의를 통해 개발하는 것을 목적으로 하였습니다.",
+      "study_methods": "수정된 델파이 방법(modified Delphi approach)을 사용하여 두 그룹의 전문가 및 이해관계자를 대상으로 4차례에 걸친 검토를 수행하였습니다. 각 라운드별 참가자 수는 각각 19명, 16명, 90명, 52명이었으며, 이를 통해 용어와 정의의 표준화에 대한 광범위한 합의를 도출하였습니다.",
+      "one_sentence_summary": "개와 고양이의 감염성 요로 질환에 관한 표준 용어 및 정의를 만들기 위해, 전문가 및 이해관계자를 대상으로 수정된 델파이 방법을 활용하여 4차례의 라운드 검토를 진행하였습니다. 각 라운드에는 19명, 16명, 90명, 52명의 참여자가 있었고, 총 29개의 용어와 정의, 그리고 한 세트의 컷오프 값에 대해 합의에 도달하였습니다. 이는 임상 진단과 의사소통, 연구 및 감시를 위한 기초적인 용어 통일을 목적으로 합니다.",
+      "key_results": [
+        {
+          "result": "4차례의 검토 라운드 동안 각각 19명, 16명, 90명, 52명의 전문가 및 이해관계자가 참여하였다.",
+          "evidence_quote": "The four rounds of review involved 19, 16, 90 and 52 participants, respectively."
+        },
+        {
+          "result": "전문가와 이해관계자들의 광범위한 의견 수렴을 통해 총 29개의 용어와 정의, 한 세트의 컷오프 값에 대해 합의를 이끌어냈다.",
+          "evidence_quote": "Consensus was reached for a collection of 29 terms and associated definitions, and one set of cut-off values."
+        }
+      ],
+      "authors_conclusion": "명확하지 않거나 다양하게 사용되어 온 개와 고양이의 감염성 요로 질환 관련 용어들과 정의에 대해 폭넓은 이해관계자의 합의를 기반으로 한 표준화된 세트를 개발하였습니다. 이는 임상적 의사소통, 감시 및 진료 지침 개발에 중요한 기초 자료가 될 것입니다.",
+      "clinical_takeaway": "개의 감염성 요로 질환 진단과 관리 시, 이 연구에서 개발한 표준화된 용어와 정의를 참고하면 임상의 간의 의사소통이 명확해지고, 연구 및 감시 결과 해석의 일관성도 향상됩니다. 다만, 이 연구는 진단 기준 자체보다는 용어 통일에 초점이 있으므로, 실제 임상에서의 진단 및 치료 결정은 개별 환자의 임상 양상과 검사 결과를 종합해 판단해야 합니다. 또한, 합의 과정에서 다양한 전문가가 참여했으나, 실제 임상 현장 적용 시에는 지속적인 검증과 보완이 필요할 수 있습니다.",
+      "limitations": [
+        "연구가 델파이 기법을 활용한 합의 도출 방식으로, 주관적 의견이 반영될 수 있습니다.",
+        "임상적 치료 결과나 예후 등에 대한 직접적인 평가가 포함되어 있지 않습니다.",
+        "전문가 및 이해관계자의 구체적인 구성 및 각 라운드에서 탈락한 인원에 대한 정보가 부족합니다.",
+        "초록 형태로 제한된 정보만을 제공하여 상세한 연구 설계 및 방법론 설명이 제한적입니다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/jsap.70127",
+      "discovered_at": "2026-09-16 01:13:31.992699+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41944143/",
+      "summary_generated_at": "2026-12-20 02:00:55.479677+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Safety and feasibility of near-infrared fluorescence imaging with inhaled indocyanine green to assess the pulmonary parenchyma in six normal dogs.",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": null,
+      "online_publication_date": "2026-04-06",
+      "publication_date_raw": "2026-May",
+      "doi": "10.1111/vsu.70104",
+      "pmid": "41940650",
+      "pmcid": "PMC13150038",
+      "publisher_url": "https://doi.org/10.1111/vsu.70104",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41940650/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "본 연구는 건강한 개 6마리를 대상으로 흡입된 indocyanine green (ICG)를 이용한 near-infrared fluorescence (NIRF) imaging의 안전성과 타당성을 평가하였으며, 직접적으로 폐 질환이 있는 환자에서의 진단 또는 치료 효과를 평가하지는 않았습니다. 따라서 임상 적용에 있어서는 추가 연구가 필요합니다.",
+      "primary_category": "other",
+      "tags": [
+        "internal_medicine",
+        "respiratory"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "near-infrared fluorescence imaging with inhaled indocyanine green for pulmonary parenchyma visualization",
+      "study_design": "other",
+      "sample_size": 6,
+      "sample_size_quote": "Six purpose-bred dogs",
+      "objective": "흡입된 indocyanine green (ICG)를 사용하여 건강한 개의 정상 폐 실질에서 near-infrared fluorescence (NIRF) imaging의 안전성과 타당성을 평가하고, 투여 용량과 시간에 대한 임상적으로 유용한 정보를 제공하며, 폐 기능과 조직 병리학에 미치는 영향을 평가하는 것을 목적으로 하였습니다.",
+      "study_methods": "6마리의 연구용 개들이 흉강경 수술을 받는 동안 무작위로 ICG를 0.1, 0.5, 또는 1.0 mg/kg 용량으로 흡입 투여 받았습니다. 투여 시간은 1~10분 사이였고, 주관적 형광 강도를 기록하고 정량적 형광 분석을 위해 이미지를 저장하였으며, 폐 조직 생검을 시행하였습니다. 폐 기능에 대한 임상 평가는 14일간 이루어졌고, 6개월 후에 말초 폐 조직 생검이 반복적으로 진행되었습니다.",
+      "one_sentence_summary": "6마리의 건강한 개들을 대상으로 흡입된 indocyanine green (ICG)를 0.1, 0.5, 1.0 mg/kg 용량으로 투여하여 near-infrared fluorescence (NIRF) imaging의 안전성과 타당성을 평가하였습니다. 투여 후 평균 최초 형광 관찰 시간은 1.5분이었으며, 0.5 mg/kg과 1.0 mg/kg 투여군에서 강한 형광이 나타났고, 0.1 mg/kg 투여군에서는 중간 정도의 형광을 보였습니다. 정량적 형광은 용량에 비례하여 0.5 mg/kg 용량에서는 20분 후 baseline 대비 3배, 1.0 mg/kg 용량에서는 10배 증가하였으며, 조직학적 이상이나 폐 기능 저하는 관찰되지 않았습니다.",
+      "key_results": [
+        {
+          "result": "흡입된 ICG는 모든 개에서 실시간 폐 실질의 near-infrared fluorescence (NIRF)를 성공적으로 구현하였다.",
+          "evidence_quote": "Inhalation of ICG resulted in real-time NIRF of pulmonary parenchyma in all dogs."
+        },
+        {
+          "result": "투여 시간은 1~10분 사이였고, 최초 형광 관찰까지 걸린 평균 시간은 1.5분이었다.",
+          "evidence_quote": "Administration time ranged from 1 to 10 min and mean time to first fluorescence was 1.5 min."
+        },
+        {
+          "result": "0.5 mg/kg과 1.0 mg/kg 용량 군에서 주관적 최대 형광은 강했고, 0.1 mg/kg 군에서는 중간 정도였다.",
+          "evidence_quote": "Peak subjective fluorescence was strong in dogs receiving 0.5 and 1.0 mg/kg, and moderate in dogs receiving 0.1 mg/kg."
+        },
+        {
+          "result": "20분 후 0.5 mg/kg과 1.0 mg/kg 투여군에서 baseline 대비 각각 3배, 10배의 정량적 형광 증가가 있었다.",
+          "evidence_quote": "Peak quantitative fluorescence was positively correlated with dose, with a three-fold and 10-fold increase above baseline 20 min after administration of 0.5 and 1.0 mg/kg doses, respectively."
+        },
+        {
+          "result": "흡입된 ICG 투여 후 조직병리학적 이상 소견이나 호흡기 기능 저하 증거 없이 안전하였다.",
+          "evidence_quote": "No histologic abnormalities or clinical evidence of respiratory compromise following inhalation of ICG were observed."
+        }
+      ],
+      "authors_conclusion": "흡입된 indocyanine green (ICG)는 정상 개에서 신속한 폐 실질의 fluorescence를 제공하였고, 0.1-1.0 mg/kg 범위 내에서 임상적으로 시행 가능하며 안전한 것으로 결론지었습니다.",
+      "clinical_takeaway": "본 연구는 건강한 개를 대상으로 흡입된 ICG를 사용한 near-infrared fluorescence imaging이 폐 실질을 실시간으로 시각화하는 데 안전하고 효과적임을 보여줍니다. 특히 0.5 mg/kg 이상 투여 시 강한 형광 신호가 나타나며, 조직학적 부작용이나 폐 기능 저하는 관찰되지 않았기 때문에 해당 방법은 폐 병변 탐지 기술 개발 연구에 유용한 기반이 될 수 있습니다. 다만 건강한 개에서의 소규모 전임상 연구이므로, 폐 질환을 가진 환자에서의 유효성과 안전성은 추가 연구를 통해 검증해야 합니다.",
+      "limitations": [
+        "전임상 탐색적 연구로 소수의 정상 개 6마리만을 대상으로 하였음",
+        "폐 질환이 있는 환자를 포함하지 않아 임상 적용 가능성의 한계 존재",
+        "흡입 용량과 투여 시간 등 다양한 변수에 대한 추가 최적화가 필요함",
+        "추적 관찰 기간이 6개월로 제한되어 장기 안전성 평가에는 부족함",
+        "초록만 제공되어 상세 연구 방법 및 통계 분석 보고 부족"
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/vsu.70104",
+      "discovered_at": "2026-09-17 05:57:14.882123+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41940650/",
+      "summary_generated_at": "2026-12-20 02:02:01.259501+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -15053,19 +15244,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 797
+        "received": 792
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 525
+        "received": 519
       }
     },
-    "started_at": "2026-12-19T02:07:15.893339+00:00",
-    "since": "2026-11-04",
-    "processed": 2,
+    "started_at": "2026-12-20T01:54:55.833732+00:00",
+    "since": "2026-11-05",
+    "processed": 3,
     "refreshed": 0,
-    "failed": 20,
-    "deferred": 1423,
-    "finished_at": "2026-12-19T02:35:04.707049+00:00"
+    "failed": 14,
+    "deferred": 1426,
+    "finished_at": "2026-12-20T02:02:54.031798+00:00"
   }
 }
