@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T02:02:54.161342+00:00",
-  "last_successful_collection": "2026-12-20T01:54:55.833678Z",
+  "generated_at": "2026-12-21T02:07:10.199123+00:00",
+  "last_successful_collection": "2026-12-21T02:01:08.871731Z",
   "mode": "live",
   "papers": [
     {
@@ -11805,6 +11805,88 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Clinical outcomes of laparoscopic hepatectomy using en bloc hilar pedicle control in dogs with hepatic masses.",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": null,
+      "online_publication_date": "2026-06-10",
+      "publication_date_raw": "2026-Nov",
+      "doi": "10.1111/vsu.70124",
+      "pmid": "42272092",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/vsu.70124",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42272092/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 간 종양이 있는 반려견 10마리를 대상으로 laparoscopic hepatectomy를 시행하고 수술 후 단기 및 장기 임상 결과를 구체적으로 평가하였으므로 직간접적인 임상 적용 가능성이 매우 높습니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "surgery",
+        "minimally_invasive_surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "hepatic masses in dogs",
+      "study_design": "prospective",
+      "sample_size": 10,
+      "sample_size_quote": "A total of 10 client-owned dogs.",
+      "objective": "간 문 주변 혈관 및 담관(힐라 페디클)을 침범하지 않은 반려견의 간 종양에 대해 en bloc hilar pedicle control(EHPC)를 이용한 복강경 간 절제술의 수술 기법과 임상 결과를 평가하였다.",
+      "study_methods": "힐라 페디클(portal vein, hepatic artery, bile duct), 힐러스의 간정맥 및 하대정맥을 침범하지 않은 간 종양이 있는 반려견 10마리를 전향적으로 모집하였다. 복강경을 이용한 laparoscopic hepatectomy를 시행했으며, 수술 중 소견, 혈액 검사, 영상 검사, 조직병리학 결과 및 임상 경과를 기록하였다.",
+      "one_sentence_summary": "간 종양이 있는 client-owned 반려견 10마리를 대상으로 힐라 페디클을 침범하지 않는 경우에 복강경 간 절제술을 en bloc hilar pedicle control 방식으로 시행하였다. 모든 반려견이 laparotomy 전환 없이 수술을 완료하였고, 수술 시간 중앙값은 165분이었다. 조직병리학적으로 간세포암종 9례, 선종 1례, 결절성 과형성 2례가 확인되었다. 입원 기간 중앙값은 3일이었으며, 중재적 합병증으로는 한 마리에서 긴장성 기흉, 세 마리에서 Pringle maneuver 후 서맥과 저혈압이 발생하였다. 수술 후 최소 724일까지 추적했으며, 1마리에서 대망에 간세포암 전이가 발견되었으나 전반적으로 단기 및 장기 예후가 양호하였다.",
+      "key_results": [
+        {
+          "result": "모든 반려견이 laparotomy 전환 없이 laparoscopic hepatectomy를 완료하였다.",
+          "evidence_quote": "All dogs completed laparoscopic hepatectomy without conversion to laparotomy."
+        },
+        {
+          "result": "수술 시간 중앙값은 165분(범위 90-230분)이다.",
+          "evidence_quote": "Median operation time was 165 min (range: 90-230 min)."
+        },
+        {
+          "result": "조직병리학 결과, 간세포암종 9례, 선종 1례, 결절성 과형성 2례가 확인되었다.",
+          "evidence_quote": "Histopathology revealed hepatocellular carcinoma (n = 9) and adenoma (n = 1) and nodular hyperplasia (n = 2)."
+        },
+        {
+          "result": "입원 기간 중앙값은 3일(범위 2-4일)이다.",
+          "evidence_quote": "Median hospital stay was 3 days (range: 2-4 days)."
+        },
+        {
+          "result": "한 마리는 수술 중 발생한 횡격막 손상으로 인해 긴장성 기흉이 발생하였다.",
+          "evidence_quote": "One dog developed tension pneumothorax from an iatrogenic diaphragmatic injury"
+        },
+        {
+          "result": "세 마리는 Pringle maneuver 시행 후 서맥과 저혈압을 진단받았다.",
+          "evidence_quote": "three were diagnosed with bradycardia and hypotension following the Pringle maneuver"
+        },
+        {
+          "result": "수술 724일 후 한 마리에서 대망에 간세포암종의 전이 병변이 확인되었다.",
+          "evidence_quote": "Disseminated hepatocellular carcinoma lesions were detected on the greater omentum in one dog 724 days post-surgery."
+        },
+        {
+          "result": "모든 반려견이 수술 후 퇴원하였다.",
+          "evidence_quote": "All dogs were discharged."
+        }
+      ],
+      "authors_conclusion": "힐라 페디클, 힐러스의 간정맥 및 하대정맥이 침범되지 않은 간 종양 반려견에서 en bloc hilar pedicle control을 이용한 복강경 간 절제술이 안전하게 시행되었으며, 단기 및 장기 임상 경과가 양호하다고 결론지었다.",
+      "clinical_takeaway": "힐라 페디클 및 주변 주요 혈관 침범이 없는 간 종양 반려견에서 en bloc hilar pedicle control을 이용한 laparoscopic hepatectomy는 안전하고 효과적인 수술 방법임을 시사합니다. 수술 전 영상 검사로 침범 범위를 정확히 평가하는 것이 중요하며, 수술 중 발생 가능한 횡격막 손상과 Pringle maneuver 관련 심혈관 합병증을 주의 깊게 모니터링해야 합니다. 장기 추적에서 일부 환자에서 전이가 발견될 수 있으므로 적절한 장기 관찰이 필요합니다. 다만, 대상 수가 적고 후향적 개입이 없는 전향적 단일군 연구이므로 결과의 일반화에는 제한점이 존재합니다.",
+      "limitations": [
+        "연구 대상이 10마리 소수의 반려견으로 제한되어 있어 통계적 힘이 낮다.",
+        "대조군 또는 기존 수술법과 비교한 연구가 아니므로 상대적 유용성을 평가하기 어렵다.",
+        "명확한 후향적 대조 없이 단일 그룹의 전향적 연구로, 편향 가능성이 존재한다.",
+        "수술 후 추적 기간이 일부 개체에만 장기적으로 이루어졌으며, 전반적인 장기 예후 평가가 제한적이다.",
+        "초록 기반의 정보 제공으로 전체 논문 내용이 고려되지 않았다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 임상에서 간 종양이 확인된 실제 반려견을 대상으로 한 전향적 연구로, 침범 범위를 명확히 한 상태에서 minimal invasive surgery 기술의 적용 가능성을 평가하였으며, 안전성과 생존률 등 구체적 결과를 제시하여 임상적 근거가 충분히 인정됩니다.",
+      "id": "doi:10.1111/vsu.70124",
+      "discovered_at": "2026-11-06 03:25:45.099781+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42272092/",
+      "summary_generated_at": "2026-12-21 02:06:32.640720+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Favorable short- and long-term outcomes reported for cats following surgical management of biliary cystadenomas.",
       "journal": "Journal of the American Veterinary Medical Association",
       "journal_id": "javma",
@@ -15244,19 +15326,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 792
+        "received": 778
       },
       "europe_pmc": {
         "status": "ok",
         "received": 519
       }
     },
-    "started_at": "2026-12-20T01:54:55.833732+00:00",
-    "since": "2026-11-05",
-    "processed": 3,
+    "started_at": "2026-12-21T02:01:08.871780+00:00",
+    "since": "2026-11-06",
+    "processed": 1,
     "refreshed": 0,
-    "failed": 14,
-    "deferred": 1426,
-    "finished_at": "2026-12-20T02:02:54.031798+00:00"
+    "failed": 15,
+    "deferred": 1424,
+    "finished_at": "2026-12-21T02:07:10.027756+00:00"
   }
 }
