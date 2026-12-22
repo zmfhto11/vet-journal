@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T02:07:10.199123+00:00",
-  "last_successful_collection": "2026-12-21T02:01:08.871731Z",
+  "generated_at": "2026-12-22T03:59:45.937204+00:00",
+  "last_successful_collection": "2026-12-22T03:55:08.340466Z",
   "mode": "live",
   "papers": [
     {
@@ -1944,6 +1944,70 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43013978/",
       "summary_generated_at": "2026-11-13 03:26:00.847144+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Pregabalin and gabapentin in fractious cats: an exploratory comparison of handling-related outcomes and adverse effect profiles.",
+      "journal": "Journal of the American Veterinary Medical Association",
+      "journal_id": "javma",
+      "publication_date": "2026-11-06",
+      "online_publication_date": "2026-11-06",
+      "publication_date_raw": "2026-Nov-06",
+      "doi": "10.2460/javma.26.06.0480",
+      "pmid": "42994090",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.2460/javma.26.06.0480",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42994090/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 fractious behavior를 보이는 고양이를 대상으로 pregabalin과 gabapentin의 취급 용이성과 부작용 프로필을 직접 비교하여 실제 진료 현장에서의 사용 적합성을 평가했습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "fractic cats sedation and handling",
+      "study_design": "randomized_controlled_trial",
+      "sample_size": 32,
+      "sample_size_quote": "An exploratory double-blind, randomized crossover study enrolled 32 cats with a history of fractious behavior.",
+      "objective": "fractious behavior를 보이는 고양이에서 pregabalin과 gabapentin이 취급 용이성, 이동성 및 부작용에 미치는 차이를 비교 평가하기 위함입니다.",
+      "study_methods": "fractious behavior 병력을 가진 32마리 고양이 대상, 이중맹검, 무작위 교차 설계로 진행되었으며, 각 고양이는 15일 간격으로 무작위 순서에 따라 pregabalin (5 mg/kg, Bonqat) 또는 gabapentin (20 mg/kg, 조제약)을 검사 2시간 전에 투여받았습니다. 평가 변수는 수의사가 기록한 manageability와 보호자가 보고한 캐리어에 넣는 용이성, 이동의 용이성 및 부작용 관찰이 포함되었습니다.",
+      "one_sentence_summary": "fractious behavior가 있는 32마리의 고양이를 대상으로 한 이중맹검, 무작위 교차 시험에서, 각 고양이에게 pregabalin 5 mg/kg 또는 gabapentin 20 mg/kg이 검사 2시간 전에 투여되었습니다. 양 약물 모두 manageability, 캐리어 넣기 및 이동 용이성에서 중위수 점수가 겹쳐 비슷한 결과를 보였습니다. 부작용은 보호자가 보고한 바와 수의사가 관찰한 바가 다소 달랐는데, gabapentin에서 수의사 관찰 부작용 빈도가 높았고, drowsiness와 muscle relaxation이 주로 보고되었습니다. 고양이 개체 간 반응 차이가 뚜렷했습니다.",
+      "key_results": [
+        {
+          "result": "manageability, ease of placing the cat into the carrier, and ease of transport의 중간 점수(IQR)가 pregabalin과 gabapentin 간에 겹쳐 두 약물의 효과가 유사했다.",
+          "evidence_quote": "Median scores (with IQRs) overlapped between pregabalin and gabapentin for manageability, ease of placing the cat into the carrier, and ease of transport."
+        },
+        {
+          "result": "보호자가 보고한 부작용 발생률은 두 군 간 차이가 없었으나, 졸림과 근육 이완이 가장 흔한 부작용이었다.",
+          "evidence_quote": "Owner-reported adverse effects did not differ between treatments, and drowsiness and muscle relaxation were the most frequently owner-reported effects"
+        },
+        {
+          "result": "수의사가 관찰한 부작용은 gabapentin 투여 시 더 빈번하게 나타났다.",
+          "evidence_quote": "veterinarian-recorded adverse effects were more frequent with gabapentin."
+        },
+        {
+          "result": "고양이 개체별로 한 약물에 더 크게 반응하는 경우가 있어 개체별 차이가 있었다.",
+          "evidence_quote": "Marked interindividual variability was observed: some cats responded substantially better to one drug than to the other."
+        }
+      ],
+      "authors_conclusion": "본 탐색적 연구에서 pregabalin과 gabapentin은 fractious 고양이의 취급 용이성에서는 유사한 결과를 보였으나, 부작용 프로필에서는 차이가 있었으며 gabapentin이 수의사 관찰 부작용 빈도가 높았습니다. 개체별 약물 반응 차이가 있어 추가 연구가 필요합니다.",
+      "clinical_takeaway": "fractious behavior를 보이는 고양이에서 pregabalin과 gabapentin은 취급 및 이동 용이성에 있어 유사한 효과를 나타냈습니다. 다만, gabapentin은 수의사 관찰 부작용이 더 빈번해 상대적으로 pregabalin이 부작용 부담이 적을 가능성이 있습니다. 개체 간 약물 반응이 크게 다르므로, 한 약물이 효과가 없을 때 다른 약물을 시도해볼 수 있는 근거가 됩니다. 이 연구는 교차 시험으로 32마리 고양이를 대상으로 하였으나, 장기 부작용과 다양한 임상 상황에서의 검증은 추가 필요합니다.",
+      "limitations": [
+        "표본 크기가 32마리로 상대적으로 작고, 단기 평가에 한정되었다.",
+        "부작용 평가는 보호자 보고와 수의사 관찰로 다소 차이가 있어 객관적 부작용 측정에 한계가 있다.",
+        "단기간(15일 간격) 투여만 평가하여 장기 투여 시 효과와 안전성은 불명확하다.",
+        "탐색적 연구로서 다양한 임상 상황에 일반화하기에는 근거가 부족하다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "fractious 고양이에서 임상적으로 직접 관련된 handling ease와 부작용을 비교한 무작위 교차 설계 임상 연구로, 개체별 약물 반응 정보 및 부작용 차이를 근거로 한 약물 선택 시 참고할 가치가 있음.",
+      "id": "doi:10.2460/javma.26.06.0480",
+      "discovered_at": "2026-11-08 02:27:38.693263+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42994090/",
+      "summary_generated_at": "2026-12-22 03:56:29.742059+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -8430,6 +8494,70 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Survival outcomes in dogs treated with vinorelbine-based adjuvant treatment following surgical resection of grade II and III pulmonary carcinoma.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": "2026-08-04",
+      "online_publication_date": "2026-08-04",
+      "publication_date_raw": "2026-Aug-04",
+      "doi": "10.1111/jsap.70183",
+      "pmid": "42549582",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70183",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42549582/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 grade II 및 III pulmonary carcinoma를 가진 개에서 수술 절제 후 vinorelbine 기반의 보조화학요법이 단독 수술 대비 생존 기간에 미치는 영향을 평가하였으므로, 임상적으로 직접 적용 가능한 치료 효용에 관한 근거를 제공합니다.",
+      "primary_category": "oncology",
+      "tags": [
+        "oncology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "pulmonary carcinoma",
+      "study_design": "retrospective",
+      "sample_size": 56,
+      "sample_size_quote": "Fifty-six dogs with histologically confirmed grade II and III pulmonary carcinoma were evaluated in this study.",
+      "objective": "수술 절제 후 vinorelbine 기반 보조화학요법(단독 혹은 병합 요법)의 효과를 수술 단독 치료와 비교하여 진행 무병 생존 기간과 전체 생존 기간에 미치는 영향을 평가하였다.",
+      "study_methods": "본 후향적 다기관 연구는 조직학적으로 확인된 grade II 및 III pulmonary carcinoma를 가진 56마리의 개를 대상으로 하였다. 36마리는 수술 후 vinorelbine 기반 보조화학요법을 소유주의 결정에 따라 시행하였고, 20마리는 수술만 받았다. Cox 비례 위험 분석을 통해 진행 무병 생존 기간과 전체 생존 기간을 평가하였다.",
+      "one_sentence_summary": "grade II 및 III pulmonary carcinoma가 확진된 56마리의 개를 대상으로 후향적 분석을 실시하였다. 36마리 개는 수술 후 vinorelbine 기반 보조화학요법을 받았고, 20마리는 수술 단독 치료를 받았다. vinorelbine 기반 보조화학요법군에서 중앙 진행 무병 생존 기간은 232일(95% CI 137–385일)로 수술 단독군(124일, 95% CI 36–220일)보다 유의하게 길었으며(HR 0.39, P = .003), 중앙 전체 생존 기간도 316일(95% CI 180–457일)로 수술 단독군(124일, 95% CI 43–256일)보다 유의하게 연장되었다(HR 0.31, P < .001).",
+      "key_results": [
+        {
+          "result": "Vinorelbine 기반 보조화학요법을 받은 개들은 수술 단독 치료군에 비해 중앙 진행 무병 생존 기간이 232일로 유의하게 길었다.",
+          "evidence_quote": "The median progression-free survival was longer in dogs treated with vinorelbine-based adjuvant treatment (232 days, 95% CI 137 to 385 days) compared to dogs treated with surgical resection only (124 days, 95% CI 36 to 220 days) (HR 0.39, 95% CI 0.21 to 0.70, P = .003)."
+        },
+        {
+          "result": "Vinorelbine 기반 보조화학요법군의 중앙 전체 생존 기간은 316일로, 수술 단독 치료군(124일)보다 유의하게 길었다.",
+          "evidence_quote": "The median overall survival was longer in dogs treated with vinorelbine-based adjuvant treatment (316 days, 95% CI 180 to 457 days) compared to dogs treated with surgical resection only (124 days, 95% CI 43 to 256 days) (HR 0.31, 95% CI 0.17 to 0.58, P < .001)."
+        },
+        {
+          "result": "Vinorelbine 기반 보조화학요법과 종양 등급은 진행 무병 생존 기간과 전체 생존 기간의 독립적인 예측인자였다.",
+          "evidence_quote": "The use of vinorelbine-based adjuvant treatment and tumour grade were independent predictors of progression-free survival and survival (P < .001)."
+        },
+        {
+          "result": "본 연구의 치료 프로토콜 변이가 있어 치료 효능에 대한 확정적 결론 도출에는 제한점이 있다.",
+          "evidence_quote": "However, the variability in treatment protocols used in this study limits our ability to draw definitive conclusions regarding treatment efficacy."
+        }
+      ],
+      "authors_conclusion": "Vinorelbine 기반 보조화학요법이 grade II 및 III pulmonary carcinoma를 가진 개에서 수술 후 진행 무병 생존 기간 및 전체 생존 기간을 연장하는 것과 관련이 있음을 시사한다. 그러나 다양한 치료 프로토콜로 인해 치료 효능에 대한 확정적 결론에는 제한점이 있다.",
+      "clinical_takeaway": "grade II와 III pulmonary carcinoma 수술 후 vinorelbine 기반 보조화학요법은 진행 무병 생존 기간과 전체 생존 기간을 유의하게 연장하는 경향이 있음을 보여주었습니다. 이 결과는 보조화학요법 적용을 고려할 때 참고할 수 있는 중요한 근거를 제공하지만, 연구가 후향적이며 치료 프로토콜의 다양성으로 인해 일반화하기에는 제한점이 있음을 유념해야 합니다. 따라서 임상에서는 개별 증례에 따라 신중한 판단과 추가적인 증거를 바탕으로 보조화학요법 시행 여부를 결정하는 것이 바람직합니다.",
+      "limitations": [
+        "본 연구는 후향적 디자인으로 인과관계 해석에 한계가 있다.",
+        "치료 프로토콜이 다양하게 적용되어 표준화된 치료 효과 평가가 어렵다.",
+        "대상 개체수가 제한적이므로 결과의 일반화에 신중을 기해야 한다.",
+        "단편적 결과만 제공하는 초록 형식이라 전체 연구의 상세한 방법과 결과 확인에 한계가 있다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "임상적 직접성 및 구체적 생존 결과를 제시하는 다기관 후향적 연구로, grade II 및 III pulmonary carcinoma 개에서 수술 후 vinorelbine 기반 보조화학요법 적용을 고려하는 임상가에게 실질적 참고가 될 수 있기 때문에 권장한다.",
+      "id": "doi:10.1111/jsap.70183",
+      "discovered_at": "2026-09-17 05:57:06.076153+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42549582/",
+      "summary_generated_at": "2026-12-22 03:57:04.217354+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Cadaveric Feasibility Study Describing Transarticular Drilling of the Canine Anconeal Process through a Cranial Arthroscopic Portal.",
       "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
       "journal_id": "vcot",
@@ -8490,6 +8618,78 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42551861/",
       "summary_generated_at": "2026-11-07 02:51:25.413981+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "An exploratory evaluation of the frequency of perioperative changes in electrolyte, acid-base, creatinine, glucose, and lactate variables in dogs and cats undergoing cranial surgery for tumor resection.",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": "2026-08-03",
+      "online_publication_date": "2026-08-03",
+      "publication_date_raw": "2026-Nov",
+      "doi": "10.1111/vsu.70138",
+      "pmid": "42548148",
+      "pmcid": "PMC13736188",
+      "publisher_url": "https://doi.org/10.1111/vsu.70138",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42548148/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 실제 임상에서 뇌종양 절제를 위해 열린 두개수술을 받은 61마리 개와 14마리 고양이를 대상으로 수술 전, 중, 후의 전해질, 산염기, 크레아티닌, 포도당, 락테이트 수치 변화를 관찰함으로써 수술 중 전해질 이상증 중 특히 hyperkalemia(고칼륨혈증)의 빈도와 중증도를 평가한 연구로서, 바로 임상적 판독과 치료 결정에 참고가 되는 직접적인 자료를 제공한다.",
+      "primary_category": "surgery",
+      "tags": [
+        "internal_medicine",
+        "surgery",
+        "emergency_critical_care"
+      ],
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "disease_or_topic": "perioperative electrolyte and acid-base changes in cranial surgery for tumor resection",
+      "study_design": "retrospective",
+      "sample_size": 75,
+      "sample_size_quote": "A total of 75 animals met the inclusion criteria, including 61 dogs and 14 cats.",
+      "objective": "뇌종양 절제를 목적으로 두개수술을 받은 개와 고양이에서 수술 전, 중, 후 시점별로 혈중 전해질, 산염기, 크레아티닌, 포도당 및 락테이트 농도의 이상 유무와 정도, 특히 고칼륨혈증의 빈도와 심각성을 탐색적으로 평가하는 것이다.",
+      "study_methods": "2009년부터 2023년 사이에 개 61마리와 고양이 14마리가 두개골 개두술 또는 개두개술을 시행받았으며, 각 동물의 수술 전, 중(종양 절제 시기), 수술 직후 집중치료실 입실 시점을 기준으로 총 3차례의 point-of-care(POC) 혈액검사 결과를 후향적으로 분석하였다. 혈액검사 변수로는 전해질(나트륨, 칼륨, 이온화칼슘, 염소), 산염기(pH, bicarbonate, standard base excess 등), 크레아티닌, 포도당, 락테이트 등이 포함되었다. 투여받은 약물과 수액 요법도 기록되었으며, 고칼륨혈증의 경우 5.9mmol/L 초과를 mild, 6.0~6.9mmol/L 중등도, 7.0mmol/L 이상을 중증으로 구분했다. 통계적으로 반복 측정 ANOVA를 통해 시점별 칼륨 농도 변화를 분석하였다.",
+      "one_sentence_summary": "본 연구는 2009년부터 2023년까지 두개 수술로 뇌종양 제거를 받은 61마리 개와 14마리 고양이(총 75마리)를 대상으로 수술 전, 중, 후 3회 POC 혈액검사 결과를 후향적으로 분석하였다. 수술 중 칼륨 농도는 유의하게 증가했으나(평균 3.75→3.91→3.74mmol/L), 고칼륨혈증은 2건(3%)에서만 경증으로 관찰되었고 임상적 치료가 필요한 경우는 없었다. 나트륨, bicarbonate, 이온화칼슘 농도도 수술 중 다소 낮아졌으나 모두 경미하고 일시적이었다. 전해질 및 산염기 변화는 수술 중 흔하지만 대부분 경미하고 통상 정상 범위 내였다.",
+      "key_results": [
+        {
+          "result": "수술 중 고칼륨혈증(mild, <5.9 mmol/L)은 2/75(3%) 마리에서 관찰되었고 중등도 또는 중증 고칼륨혈증은 없었다.",
+          "evidence_quote": "Two of 75 (3%) animals experienced mild intraoperative hyperkalemia (<5.9 mmol/L), none experienced moderate or severe hyperkalemia."
+        },
+        {
+          "result": "수술 중 칼륨농도는 수술 전 3.75±0.45 mmol/L에서 수술 중 3.91±0.46 mmol/L로 유의하게 증가했다가, 수술 후 3.74±0.46 mmol/L로 다시 감소했다.",
+          "evidence_quote": "Mean (±SD) preoperative potassium concentration ([K+]; mmol/L) was 3.75 (±0.45), increasing to 3.91 (±0.46) intraoperatively, and decreasing postoperatively to 3.74 (±0.46). Intraoperative [K+] was significantly higher than postoperative (p < .001)."
+        },
+        {
+          "result": "수술 중 bicarbonate, sodium, ionized calcium 농도는 수술 전보다 낮았으나 수술 후에는 다시 정상 범위로 회복되었다.",
+          "evidence_quote": "Intraoperative bicarbonate, sodium, and ionized calcium concentrations were lower than preoperative concentrations but returned to baseline postoperatively and largely remained within institutional reference intervals."
+        },
+        {
+          "result": "대다수 환자에서 크레아티닌 농도는 신장 기능 정상 범주에 있었고, 수술 기간 중 급성 신손상 발생 가능성은 낮아 보였다.",
+          "evidence_quote": "Mean creatinine concentrations remained below the threshold used to define azotemia for most patients throughout the perioperative period and few animals exhibited variations of ≥0.3 mg/dL that would be considered clinically relevant."
+        },
+        {
+          "result": "수술 전(91%), 수술 중(97%), 수술 후(95%) 혈액검사 샘플은 주로 동맥혈이었다.",
+          "evidence_quote": "The majority of preoperative (n = 68; 91%), intraoperative (n = 73; 97%), and postoperative (n = 71; 95%) POC blood panels included in the study were arterial"
+        }
+      ],
+      "authors_conclusion": "두개 수술을 받은 개와 고양이에서 수술 전후 전해질, 산염기, 포도당 변화는 흔하나 대부분 경미하고 일시적이었다. 수술 중 칼륨 농도가 증가했으나 중등도 이상의 고칼륨혈증은 없었으며, 고칼륨혈증으로 인한 별도의 치료가 요구된 경우도 없었다. 전해질 변화는 마취기간, 수액 투여, 체액 균형 변화 등의 복합적 영향으로 보이며, 수술 중 POC 혈액검사를 통한 전해질 및 산염기 모니터링의 중요성을 뒷받침한다.",
+      "clinical_takeaway": "뇌종양 제거를 위해 두개 수술을 받는 개와 고양이에서 수술 중 칼륨 농도는 통계적으로 유의하게 상승하나, 임상적으로 중요한 고칼륨혈증은 매우 드물다는 점을 알 수 있습니다. 따라서, 이러한 환자들에게서 routine perioperative POC bloodwork를 통해 전해질과 산염기 균형을 면밀히 감시하는 것이 권장됩니다. 특히 mannitol 등 hyperosmolar therapy를 받는 경우에도 중증 고칼륨혈증 발생이 흔하지 않지만, 반복 투여 환자나 신장 기능 저하 환자에서는 주의가 필요합니다. 본 연구는 후향적이고 표본 수가 제한적이므로, 다양한 종양 유형이나 보다 복잡한 수술 환자에 대한 결과 일반화는 조심해야 합니다.",
+      "limitations": [
+        "후향적 연구 설계로 혈액검사 시점 및 변수 측정에 비표준성이 존재함",
+        "하이퍼오스몰러 치료를 받은 환자 수가 적고 hypertonic saline 투여는 매우 적어 관련 효과 평가 제한",
+        "수액 종류, 수혈, 글루코코르티코이드 투여 등 다양한 요인이 조절되지 않아 독립적 영향 분석 불가",
+        "종양 절제 시기의 정확한 기록 부재로 고칼륨혈증 발생 시점 평가 어려움",
+        "주로 meningioma가 대상이어서 공격적 형태 종양으로 결과 일반화에 한계"
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 임상 현장에서 실제 뇌종양 수술을 받은 개와 고양이를 대상으로 주요 전해질 및 산염기 변화와 특히 고칼륨혈증 발생 빈도를 상세히 분석하여, 수술 중 전해질 모니터링의 필요성을 임상적으로 입증하였다. 표본 크기와 직접 임상 적용 가능성, 그리고 생리학적 변화에 대한 체계적 데이터 제공 측면에서 높은 가치가 있어 임상 권고가 적절하다.",
+      "id": "doi:10.1111/vsu.70138",
+      "discovered_at": "2026-09-17 05:57:06.079759+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13736188",
+      "summary_generated_at": "2026-12-22 03:57:49.481922+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -11805,6 +12005,73 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Novel dorsal occipito-cervical fixation using a patient-specific implant and drill guide for a complex craniocervical junction anomaly in a dog.",
+      "journal": "Veterinary Surgery",
+      "journal_id": "vetsurg",
+      "publication_date": null,
+      "online_publication_date": "2026-06-10",
+      "publication_date_raw": "2026-Nov",
+      "doi": "10.1111/vsu.70123",
+      "pmid": "42272089",
+      "pmcid": "PMC13736214",
+      "publisher_url": "https://doi.org/10.1111/vsu.70123",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42272089/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 소형견에서 드문 복합적인 craniocervical junction anomaly (CCJA)를 대상으로 새로운 환자 맞춤형 임플란트를 사용한 수술 기법을 사례 보고 형식으로 기술하였으며, 실제 환자에서 수술 후 장기적인 신경학적 기능 개선과 안정성을 관찰하여 임상적 의의가 직접적입니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "surgery",
+        "orthopedics",
+        "neurology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "craniocervical junction anomalies",
+      "study_design": "case_report",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "소형견에서 복합적인 craniocervical junction anomaly를 안정화하기 위해 환자 맞춤형 dorsal occipito-cervical 임플란트와 드릴 가이드를 이용한 새로운 고정술 기법의 적용 가능성과 장기 결과를 평가하였다.",
+      "study_methods": "본 증례는 7개월령 Pomeranian 견이 심한 cervical pain과 ambulatory tetraparesis 증상으로 내원하였다. CT 및 MRI 검사에서 C2-C4의 척추 융합, occipital condyle hypoplasia, atlas ventral arch hypoplasia, atlanto-occipital 탈구 및 atlantoaxial 불안정성이 확인되었다. 3D CAD 프로그램과 CT 데이터를 통해 수술 전 환자 맞춤형 티타늄 임플란트와 이에 맞는 드릴 가이드를 제작하였다. 식염수 통과 확인된 수술 부위에 dorsal approach로 접근하여 임플란트를 적용하고, 수술 중 드릴 가이드를 사용해 정확한 나사 위치를 확보하였다. 수술 후 33개월간 임상 및 방사선학적 추적을 통해 기능 개선과 고정 안정성을 평가하였다.",
+      "one_sentence_summary": "7개월령 남아 Pomeranian 견 한 마리를 대상으로 하여 복합적인 CCJA 진단 후, CT 기반 3D 모델을 이용해 환자 맞춤형 드릴 가이드와 dorsal occipito-cervical 임플란트를 제작하여 고정 수술을 시행하였다. 수술 후 CT에서 정확한 정렬 및 임플란트 위치를 확인하였고, 33개월간 추적 관찰 시 걷기 기능이 회복되고 안정성이 유지되었다. 이는 중증의 해부학적 제약이 있는 소형견에서도 환자 맞춤형 임플란트가 효과적임을 시사한다.",
+      "key_results": [
+        {
+          "result": "수술 후 CT에서 ventral spinal cord 압박의 해소와 계획된 위치에 나사가 안전하게 삽입되었으며, spinal canal 침범이 없었다.",
+          "evidence_quote": "Postoperative CT demonstrated resolution of ventral compression of the spinal cord at the craniocervical junction, consistent with effective ventral reduction (Figure 5A–C). The screws were securely placed within the pedicles as planned, with no evidence of spinal canal penetration (Figure 5D–F)."
+        },
+        {
+          "result": "수술 후 2주 만에 환자가 다시 설 수 있었으며 2개월 내에 보행을 회복하였다.",
+          "evidence_quote": "The dog regained the ability to stand by 2 weeks and to walk by 2 months."
+        },
+        {
+          "result": "Helsinki Chronic Pain Index 점수가 수술 전 40/44에서 수술 후 24/44로 호전되어 통증 감소와 삶의 질 향상을 보였다.",
+          "evidence_quote": "The Helsinki Chronic Pain Index score improved from 40/44 preoperatively to 24/44, consistent with reduced pain and improved quality of life."
+        },
+        {
+          "result": "기존의 ventral stabilization이 어려운 심한 occipital condyle hypoplasia 및 C1 ventral arch hypoplasia에 의해 ventral screw 고정이 불가능해 dorsal approach를 선택하였다.",
+          "evidence_quote": "Ventral fixation is typically preferred for atlantoaxial instability; however, in this patient, severe hypoplasia of the C1 ventral arch and occipital condyles provided insufficient and unfavorably oriented bone stock for safe ventral screw purchase, rendering ventral bridging stabilization between C2 and the occipital condyles impracticable. A dorsal approach was therefore selected, allowing cranial extension of fixation points and potentially more favorable distribution of biomechanical forces."
+        }
+      ],
+      "authors_conclusion": "본 단일 사례는 소형견에서 환자 맞춤형 dorsal occipito-cervical 임플란트를 이용한 복합적인 CCJA의 안정화가 가능하며, 장기적 기능 회복과 임플란트 안정성을 보였음을 시사한다. 다만 케이스 수가 제한적이며 다양한 증례에 대한 확장성 평가와 비교 연구가 필요하다.",
+      "clinical_takeaway": "복합적인 craniocervical junction anomaly를 가진 소형견에서 기존 ventral stabilization이 불가능한 심한 골격 이상 시 환자 맞춤형 dorsal occipito-cervical 임플란트와 드릴 가이드가 정확한 정렬과 안정적인 고정을 가능하게 한다는 증례 보고입니다. 수술 후 33개월간 기능적 개선과 임플란트 안정성이 유지되어 임상적으로 의미 있는 결과를 보였습니다. 다만, 단일 증례로 제한되므로 적용 시 개별 해부학적 특성과 술자의 경험, 추가 연구의 필요성을 충분히 고려해야 합니다.",
+      "limitations": [
+        "단일 증례 보고로 일반화에 한계가 있다.",
+        "임상 경과 및 영상 소견에 근거한 생체역학적 설명으로 직접적인 생체역학 시험이나 조직학 평가가 포함되지 않았다.",
+        "임플란트 고정 실패(나사 풀림, 피로 손상) 가능성에 대한 장기적 평가가 더 필요하다.",
+        "최종 추적 시 advanced imaging 없이 신경학적 검사와 단순 방사선 검사만 시행되었다.",
+        "임플란트 위치 선정 시 일부 육안 판단이 개입되어 술자간 재현성에 영향을 줄 수 있다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "복합적인 CCJA가 있는 소형견에서 환자 맞춤형 임플란트를 이용한 새로운 dorsal occipito-cervical 고정술은 기존 수술법 적용이 어려운 심한 해부학적 제약을 극복하여 장기적인 안정성과 신경학적 기능 회복을 보였기에 임상적 가치가 큽니다.",
+      "id": "doi:10.1111/vsu.70123",
+      "discovered_at": "2026-11-06 03:25:45.108968+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13736214",
+      "summary_generated_at": "2026-12-22 03:59:21.255550+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Clinical outcomes of laparoscopic hepatectomy using en bloc hilar pedicle control in dogs with hepatic masses.",
       "journal": "Veterinary Surgery",
       "journal_id": "vetsurg",
@@ -14799,6 +15066,92 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Mediastinal Lymphoma in 70 Dogs Treated With Lomustine or Anthracycline-Based Multi-Agent Chemotherapy.",
+      "journal": "Veterinary and Comparative Oncology",
+      "journal_id": "vco",
+      "publication_date": null,
+      "online_publication_date": "2026-03-31",
+      "publication_date_raw": "2026-Jun",
+      "doi": "10.1111/vco.70062",
+      "pmid": "41914636",
+      "pmcid": "PMC13161738",
+      "publisher_url": "https://doi.org/10.1111/vco.70062",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41914636/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 70마리의 개에게서 발생한 primary mediastinal lymphoma에 대해 lomustine 또는 anthracycline 기반 다약제 화학요법 치료 후 결과를 분석하였으며, 치료 반응률과 생존기간 등 직접적인 임상 결과를 제시하고 있어 개 임상 진료에 직접적으로 적용 가능하다.",
+      "primary_category": "oncology",
+      "tags": [
+        "internal_medicine",
+        "oncology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "Primary mediastinal lymphoma in dogs",
+      "study_design": "retrospective",
+      "sample_size": 70,
+      "sample_size_quote": "This retrospective multi-institute study included 70 dogs with primary mediastinal lymphoma treated with lomustine-based (LOP/LOPP) or anthracycline-based (CHOP/CEOP) chemotherapy.",
+      "objective": "Primary mediastinal lymphoma가 드물어 임상 증상, 치료효과 및 예후 인자를 조사하고자 70마리 개 환자를 대상으로 화학요법 프로토콜별 성과와 예후 인자를 탐색하였다.",
+      "study_methods": "2009년에서 2023년 사이 10개 기관의 의무기록을 후향적으로 조사하여 primary mediastinal lymphoma 진단을 받은 개 70마리를 선정하였다. Lomustine 기반(LOP/LOPP) 또는 anthracycline 기반 (CHOP/CEOP) 첫 번째 화학요법 치료를 받은 경우만 포함하였으며, 조직학적/세포학적 진단과 면역표현형 분석을 진행하였다. 반응률, 무진행 생존기간(PFS), 전체 생존기간(OST) 및 예후 인자를 평가하였다.",
+      "one_sentence_summary": "70마리의 primary mediastinal lymphoma 진단을 받은 개를 대상으로 lomustine 기반(LOP/LOPP) 또는 anthracycline 기반(CHOP/CEOP) 다약제 화학요법 치료를 후향적으로 분석하였다. 92.7%에서 임상적 반응, 97.9%에서 객관적 반응을 보였고, 76.6%는 complete response를 달성했다. 중앙 무진행 생존기간은 132일, 중앙 전체 생존기간은 223일로 보고되었으며, 6개월, 1년, 2년 생존율은 각각 55.7%, 22.9%, 15.7%였다. 화학요법 프로토콜 간 생존률 차이는 통계적으로 유의하지 않았다.",
+      "key_results": [
+        {
+          "result": " 대부분의 면역표현형 분석에서 95.6%가 T-cell lineage에 해당하였다.",
+          "evidence_quote": "Most immunophenotyped cases were of T-cell lineage (95.6%)."
+        },
+        {
+          "result": "화학요법에 대한 임상 반응률은 92.7%, 객관적 반응률은 97.9%였고, 76.6%가 complete response를 보였다.",
+          "evidence_quote": "Clinical and objective response rates to chemotherapy were 92.7% and 97.9%, respectively, with 76.6% of dogs achieving a complete response."
+        },
+        {
+          "result": "중앙 무진행 생존기간은 132일(95% CI 83-181), 중앙 전체 생존기간(OST)은 223일(95% CI 175-271)로 나타났다.",
+          "evidence_quote": "Median progression free survival (PFS) was 132 days (95% CI 83-181), and median overall survival time (OST) was 223 days (95% CI 175-271)."
+        },
+        {
+          "result": "6개월, 1년, 2년 생존율은 각각 55.7%, 22.9%, 15.7%로 보고되었다.",
+          "evidence_quote": "The 6-month, 1-year, and 2-year survival rates were 55.7%, 22.9%, and 15.7%, respectively."
+        },
+        {
+          "result": "hypercalcaemia, chemotherapy-induced neutropenia, CD4+/CD8- 면역표현형이 무진행 생존기간 연장과 관련 있었다.",
+          "evidence_quote": "On multivariable analysis, factors associated with longer PFS included hypercalcaemia (p = 0.041), chemotherapy-induced neutropenia (p = 0.014) and CD4+/CD8- immunophenotype (p = 0.004)."
+        },
+        {
+          "result": "진단 시 neutropenia는 무진행 생존기간(p=0.015) 및 전체 생존기간(p=0.004) 단축과 연관되었다.",
+          "evidence_quote": "Neutropenia at diagnosis was associated with shorter PFS (p = 0.015) and OST (p = 0.004)."
+        },
+        {
+          "result": "LGL 모폴로지는 전체 생존기간 단축과 통계적으로 유의한 관련이 있었다(p=0.023).",
+          "evidence_quote": "Other factors associated with shorter OST included granular morphology (p = 0.023"
+        },
+        {
+          "result": "화학요법으로 유발된 neutropenia는 전체 생존기간 개선과 연관되었다(p=0.042).",
+          "evidence_quote": "Chemotherapy-induced neutropenia was associated with improved OST (p = 0.042)."
+        },
+        {
+          "result": "anthracycline-기반과 lomustine-기반 화학요법 간의 결과 차이는 통계적 유의성이 없었다.",
+          "evidence_quote": "Differences in outcome between anthracycline- or lomustine-based chemotherapy protocols were not statistically significant."
+        }
+      ],
+      "authors_conclusion": "본 연구는 개에서 primary mediastinal lymphoma가 드물지만 주로 T-cell lineage임을 확인하였고, 화학요법 프로토콜 간 생존차는 없었으나 hypercalcaemia, 진단 시 neutropenia, chemotherapy-induced neutropenia, CD4/CD8 면역표현형 등의 예후 인자를 제시하였다. 일반적으로 예후는 guarded에서 poor로 판단된다.",
+      "clinical_takeaway": "개에서 primary mediastinal lymphoma는 대부분 T-cell lymphoma이며, 화학요법 치료 시 132일 정도의 무진행 생존기간과 223일의 전체 생존기간을 기대할 수 있다. hypercalcaemia가 있는 환자는 무진행 생존기간이 더 길고, 진단 시 neutropenia는 예후 불량과 관련된다. 화학요법으로 유발된 neutropenia는 반대로 생존에 긍정적인 예후 인자이다. CD4+/CD8- 표현형은 더 좋은 예후와 연관되므로 면역표현형 분석이 임상 판단에 도움이 된다. anthracycline 기반과 lomustine 기반 화학요법의 효과 차이는 없었으나, 본 연구의 후향적 디자인과 치료 표준화 부족으로 확증하기 어려운 점은 주의해야 한다. 치료 선택 시 이러한 예후 인자를 고려해 개별화된 접근이 요구된다.",
+      "limitations": [
+        "후향적 다기관 연구로 치료 프로토콜과 평가 기준이 표준화되어 있지 않다.",
+        "bone marrow 평가가 대부분 시행되지 않아 골수 침범 여부와 예후 연관성을 정확히 평가하지 못했다.",
+        "면역표현형 분석과 병리학적 분류가 다양한 방법으로 시행되어 일관성이 부족하다.",
+        "표본수가 각 치료군별로 작아 통계적 힘이 제한적이다.",
+        "과거 스테로이드 치료가 일부 환자에서 시행되어 치료 반응에 영향을 미쳤을 가능성을 배제할 수 없다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "임상에 직접 적용 가능한 대규모 개 임상 집단 데이터이며, 세포면역표현형과 유용한 예후 인자를 명확히 제시하여 개별 환자 치료 방향 설정에 도움을 주기 때문이다.",
+      "id": "doi:10.1111/vco.70062",
+      "discovered_at": "2026-09-17 05:57:16.544585+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13161738",
+      "summary_generated_at": "2026-12-22 03:58:12.669615+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -15326,19 +15679,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 778
+        "received": 772
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 519
+        "received": 498
       }
     },
-    "started_at": "2026-12-21T02:01:08.871780+00:00",
-    "since": "2026-11-06",
-    "processed": 1,
+    "started_at": "2026-12-22T03:55:08.340527+00:00",
+    "since": "2026-11-07",
+    "processed": 5,
     "refreshed": 0,
     "failed": 15,
-    "deferred": 1424,
-    "finished_at": "2026-12-21T02:07:10.027756+00:00"
+    "deferred": 1421,
+    "finished_at": "2026-12-22T03:59:45.748626+00:00"
   }
 }
