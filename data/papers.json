@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T03:24:17.616424+00:00",
-  "last_successful_collection": "2026-12-23T03:18:39.891246Z",
+  "generated_at": "2026-12-24T03:20:06.585279+00:00",
+  "last_successful_collection": "2026-12-24T03:13:42.042124Z",
   "mode": "live",
   "papers": [
     {
@@ -15432,6 +15432,71 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Clinical presentation and outcome of Mycobacterium abscessus infection in six dogs - a retrospective study.",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": null,
+      "online_publication_date": "2026-03-17",
+      "publication_date_raw": "2026-Aug",
+      "doi": "10.1111/jsap.70114",
+      "pmid": "41845959",
+      "pmcid": "PMC13448753",
+      "publisher_url": "https://doi.org/10.1111/jsap.70114",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41845959/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 개에서 확인된 Mycobacterium abscessus 감염 환자의 임상 양상과 치료 결과를 후향적으로 분석하여, 진단과 치료에 직접적인 임상 정보를 제공합니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "infectious_disease",
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "Mycobacterium abscessus infection in dogs",
+      "study_design": "retrospective",
+      "sample_size": 6,
+      "sample_size_quote": "Six dogs of various breeds and ages were included in the study.",
+      "objective": "Mycobacterium abscessus 감염이 진단된 6마리 개의 임상 증상, 진단 결과, 치료 전략 및 치료 경과를 기술한다.",
+      "study_methods": "2017년부터 2025년까지 의무기록을 후향적으로 검토하였다. Mycobacterial culture 또는 polymerase chain reaction으로 감염이 확인된 개들이 포함되었으며, 신원 정보, 임상 증상, 진단 방법, 치료법, 결과 및 추적 관찰 내용을 수집하였다.",
+      "one_sentence_summary": "다양한 품종과 연령의 6마리 개에서 Mycobacterium abscessus 감염을 후향적으로 분석하였다. 2마리는 만성 호흡기 증상(기침 및 딱딱거림)으로, 4마리는 주로 우측 몸통에 위치한 피부/피하 결절과 배출 구멍을 동반하였다. 감염 진단은 모든 사례에서 culture와 PCR을 통해 확인되었으며, clarithromycin을 주 치료제로 사용하였다. 5마리의 경과 관찰 중 1마리는 완전 회복했으나, 1마리는 치료 중단 후 재발했고, 2마리는 안락사되었다.",
+      "key_results": [
+        {
+          "result": "2마리는 만성 호흡기 증상(기침, hacking)으로, 4마리는 우측 몸통 중심의 피부 및 피하 결절과 배출 구멍을 보였다.",
+          "evidence_quote": "Two dogs presented with chronic respiratory signs (2/6) (coughing and hacking), whereas the other four had cutaneous/subcutaneous nodules with draining tracts, frequently located on the right side of the trunk."
+        },
+        {
+          "result": "피부 조직병리검사(2마리에서 시행)에서 pyogranulomatous dermatitis와 panniculitis 소견이 나타났다.",
+          "evidence_quote": "Cutaneous histopathology (performed in two dogs) showed pyogranulomatous dermatitis and panniculitis."
+        },
+        {
+          "result": "치료 경과 추적 가능한 5마리 중 1마리는 완치, 1마리는 치료 중단 후 재발, 2마리는 안락사했다.",
+          "evidence_quote": "Clinical outcomes/follow-up were available for five dogs, with one dog fully recovered, one relapsed after discontinuation of therapy and two were euthanased."
+        },
+        {
+          "result": "2마리에서 동반된 staphylococcal 감염이 발견되었다.",
+          "evidence_quote": "Two dogs had a concurrent staphylococcal infection."
+        }
+      ],
+      "authors_conclusion": "Mycobacterium abscessus 감염은 개에서 만성 감염과 유사하게 나타나며 진단과 치료에 어려움이 있다. 감염 양상은 인간 사례와 유사하며, culture 및 PCR 진단이 필수적이고 clarithromycin이 주요 치료약제로 사용된다.",
+      "clinical_takeaway": "Mycobacterium abscessus 감염은 개에서 만성 호흡기 또는 피부 질환과 유사한 임상 증상을 보여 진단이 어렵고 혼동될 수 있습니다. 이 균주는 항생제에 대한 내재적 저항성이 있어 정확한 균주 확인을 위해 culture와 PCR 검사가 필수적이며, clarithromycin이 중요한 치료제로 권장됩니다. 그러나 임상 경과가 다양하고 일부에서는 재발이나 치료 실패가 발생할 수 있어, 추적 관찰과 복합 치료 전략이 필요합니다. 본 연구는 소수 증례 후향적 분석으로 일반화에 한계가 있으므로 임상 적용 시 주의가 요구됩니다.",
+      "limitations": [
+        "후향적 연구로서 환자선정과 치료법이 통제되지 않았다.",
+        "총 6마리만 포함되어 샘플 크기가 작아 일반화에 한계가 있다.",
+        "치료법과 병용 항생제 사용이 다양하여 효과 비교가 어렵다.",
+        "전체 전문 논문이 아닌 초록 정보에 기반하여 상세 자료가 부족하다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "개에서 드물지만 내재적 항균제 내성을 지닌 Mycobacterium abscessus 감염에 대한 임상적 증례 및 치료 결과 정보를 제공하여 유용하며, 임상 진단과 치료 계획 수립에 실질적 도움을 줄 수 있기 때문이다.",
+      "id": "doi:10.1111/jsap.70114",
+      "discovered_at": "2026-09-17 05:57:16.643571+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41845959/",
+      "summary_generated_at": "2026-12-24 03:18:28.876756+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -15959,19 +16024,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 716
+        "received": 712
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 503
+        "received": 496
       }
     },
-    "started_at": "2026-12-23T03:18:39.891299+00:00",
-    "since": "2026-11-08",
-    "processed": 4,
+    "started_at": "2026-12-24T03:13:42.042183+00:00",
+    "since": "2026-11-09",
+    "processed": 1,
     "refreshed": 0,
-    "failed": 42,
-    "deferred": 1393,
-    "finished_at": "2026-12-23T03:24:17.414779+00:00"
+    "failed": 23,
+    "deferred": 1417,
+    "finished_at": "2026-12-24T03:20:06.403087+00:00"
   }
 }
