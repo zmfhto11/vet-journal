@@ -226,20 +226,61 @@
         "pmid:42725899"
       ],
       "discovered_at": "2026-09-16T01:13:31.967749Z",
-      "updated_at": "2026-11-10T04:39:03.541633Z",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Korean prose requirement",
-      "last_attempt_at": "2026-11-10T04:39:03.397889Z",
-      "analysis": null,
-      "evidence_source": null,
-      "evidence_url": null,
-      "evidence_sha256": null,
-      "summary_generated_at": null,
-      "model": null,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "analysis_version": 0
+      "updated_at": "2026-12-25T03:24:52.618992Z",
+      "status": "processed",
+      "attempts": 4,
+      "last_error": null,
+      "last_attempt_at": "2026-12-25T03:24:51.930995Z",
+      "analysis": {
+        "clinical_relevance": "indirect",
+        "relevance_reason": "이 연구는 feline eltrombopag의 효능과 관련된 in vitro 실험적 증거와 문헌 인용의 혼란을 명확하게 하는 내용으로, 실제 임상 치료 효과에 대한 직접적 임상 연구는 아니며, 주로 학술적 정확성에 초점을 맞춘 간접적 관련성 연구입니다.",
+        "primary_category": "internal_medicine",
+        "tags": [
+          "internal_medicine"
+        ],
+        "species": [
+          "cat"
+        ],
+        "disease_or_topic": "immune thrombocytopenia",
+        "study_design": "other",
+        "sample_size": null,
+        "sample_size_quote": null,
+        "objective": "고양이에서 eltrombopag의 효능에 관해 미국수의내과학회(ACVIM) consensus statement에서 인용된 연구의 정확성을 검토하고 인용 문헌을 명확히 하는 것을 목적으로 하였습니다.",
+        "study_methods": "ACVIM consensus statement에서 고양이 immune thrombocytopenia 치료를 위한 thrombopoietin receptor agonists 부문에 인용된 선행 연구들을 검토하여, eltrombopag (SB-497115)와 유사하나 다른 화합물인 SB 394725를 평가한 연구가 잘못 인용된 사실을 밝혔습니다. 또한, eltrombopag 고양이 실험 데이터를 포함한 초기 학술 발표(Abstract)를 확인하여, 명확한 문헌 인용을 제안하였습니다.",
+        "one_sentence_summary": "이 연구는 ACVIM immune thrombocytopenia consensus statement에서 고양이에 대한 eltrombopag의 비효과성 근거 인용에 오류가 있음을 지적하였습니다. 본래 인용된 논문은 eltrombopag가 아닌 SB 394725라는 다른 화합물에 대해 다뤘으며, 고양이에서 eltrombopag의 비효과성은 초기 학술 발표(Abstract)에서 직접적인 실험 증거로 지지됨을 밝혔습니다. 이로써 eltrombopag의 고양이에서의 비효능성 결론은 유지되나, 인용 근거 문헌 교체 또는 보완이 권고되었습니다.",
+        "key_results": [
+          {
+            "result": "Eltrombopag (SB-497115)은 고양이 혈소판에서 활성 신호를 유발하지 않는 것으로 보고되었으며, 이는 고양이에서의 불활성 가능성을 시사한다.",
+            "evidence_quote": "In that study, SB-497115-induced signaling was detected in human and chimpanzee platelets, but not in feline platelets."
+          },
+          {
+            "result": "ACVIM consensus statement는 고양이에서 eltrombopag의 비효과성을 선언하였으나, 해당 근거 인용은 SB 394725에 대한 연구였으며, 이는 eltrombopag와는 다른 화합물이다.",
+            "evidence_quote": "In the treatment consensus statement, the evidence summary for thrombopoietin receptor agonists in cats states, “Eltrombopag is unlikely to be effective in cats,” citing reference 93.1 Reference 93 corresponds to the study by Erickson-Miller et al.2 describing the discovery and characterization of the nonpeptidyl thrombopoietin receptor agonist SB 394725. Although that study provides relevant evidence regarding the species specificity of this class of small-molecule thrombopoietin receptor agonists, the compound evaluated was SB 394725, which is a different compound from eltrombopag (SB-497115)."
+          },
+          {
+            "result": "SB-497115은 이후 eltrombopag로 개발되어 임상 사용되고 있다.",
+            "evidence_quote": "SB-497115 was subsequently developed clinically as eltrombopag."
+          }
+        ],
+        "authors_conclusion": "본 서한은 ACVIM consensus statement의 eltrombopag 관련 인용 오류를 지적하며, 고양이 대상 직접적인 실험 증거가 포함된 문헌으로 교체하길 제안합니다. 이로써 eltrombopag의 고양이에서의 비효능성 결론은 변하지 않지만, 인용의 정확성을 높일 수 있습니다.",
+        "clinical_takeaway": "고양이 immune thrombocytopenia 치료에서 eltrombopag의 효과가 낮을 것으로 간주하는 ACVIM consensus statement 내용은 기존 실험 데이터와 일치합니다. 다만, 임상적 판단 시 참고하는 문헌이 정확한 화합물에 대한 직접 실험 자료인지 확인하는 과정이 중요합니다. 본 연구는 정확한 문헌 인용의 중요성을 강조하며, 해당 약물의 고양이 대상 직접적 효능 연구 자체가 매우 제한적임을 상기시킵니다. 따라서 임상적 적용 전 추가적인 직접적인 임상 데이터 확보가 필요하며, 현재까지는 eltrombopag의 고양이에서의 효과 기대가 낮은 점을 고려해야 합니다.",
+        "limitations": [
+          "이 연구는 문헌 인용 오류 및 해명에 관한 서한으로, 별도의 임상시험이나 전향적 연구가 아님.",
+          "고양이에서 eltrombopag 직접 임상적 효능이나 부작용에 관한 데이터는 제공하지 않음.",
+          "전문가 의견 및 비임상 연구만으로 해석되어 실제 임상 적용에 제한이 있음.",
+          "초기 학술 발표(Abstract)에 의존한 부분이 있어 완전한 발표 논문에 비해 자료가 제한적임."
+        ],
+        "recommended": false,
+        "recommendation_reason": null
+      },
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13563665",
+      "evidence_sha256": "4c88d513bb63aa5cc6253fe2da3d64db65864efa23c3de73d6d69850cb1f4600",
+      "summary_generated_at": "2026-12-25T03:25:17.006419Z",
+      "model": "gpt-4.1-mini",
+      "input_tokens": 2640,
+      "output_tokens": 1087,
+      "analysis_version": 2
     },
     {
       "id": "doi:10.1111/vsu.70154",
@@ -442,7 +483,7 @@
         "pmid:42716105"
       ],
       "discovered_at": "2026-09-16T01:13:31.967749Z",
-      "updated_at": "2026-12-24T03:14:22.701461Z",
+      "updated_at": "2026-12-25T03:13:06.293252Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Unsupported number in summary prose",
@@ -480,7 +521,7 @@
         "pmid:42716104"
       ],
       "discovered_at": "2026-09-16T01:13:31.967749Z",
-      "updated_at": "2026-12-24T03:14:22.701168Z",
+      "updated_at": "2026-12-25T03:13:06.292738Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Unsupported sample size",
@@ -518,7 +559,7 @@
         "pmid:42716084"
       ],
       "discovered_at": "2026-09-16T01:13:31.968749Z",
-      "updated_at": "2026-12-24T03:14:22.702532Z",
+      "updated_at": "2026-12-25T03:13:06.294033Z",
       "status": "processed",
       "attempts": 8,
       "last_error": null,
@@ -598,7 +639,7 @@
         "pmid:42713725"
       ],
       "discovered_at": "2026-09-16T01:13:31.968749Z",
-      "updated_at": "2026-12-24T03:14:04.628005Z",
+      "updated_at": "2026-12-25T03:07:22.752865Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -687,7 +728,7 @@
         "pmid:42710546"
       ],
       "discovered_at": "2026-09-16T01:13:31.968749Z",
-      "updated_at": "2026-12-24T03:14:22.701737Z",
+      "updated_at": "2026-12-25T03:13:06.292998Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -776,7 +817,7 @@
         "pmid:42710541"
       ],
       "discovered_at": "2026-09-16T01:13:31.968749Z",
-      "updated_at": "2026-12-24T03:14:22.701996Z",
+      "updated_at": "2026-12-25T03:13:06.293514Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -856,7 +897,7 @@
         "pmid:42710536"
       ],
       "discovered_at": "2026-09-16T01:13:31.969749Z",
-      "updated_at": "2026-12-24T03:14:22.702275Z",
+      "updated_at": "2026-12-25T03:13:06.293771Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Unsupported numeric finding",
@@ -894,7 +935,7 @@
         "pmid:42706634"
       ],
       "discovered_at": "2026-09-16T01:13:31.969749Z",
-      "updated_at": "2026-12-24T03:14:04.628752Z",
+      "updated_at": "2026-12-25T03:07:22.753638Z",
       "status": "processed",
       "attempts": 4,
       "last_error": null,
@@ -1125,7 +1166,7 @@
         "pmid:42702519"
       ],
       "discovered_at": "2026-09-16T01:13:31.970749Z",
-      "updated_at": "2026-12-24T03:14:04.628255Z",
+      "updated_at": "2026-12-25T03:07:22.753379Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Korean prose requirement",
@@ -1285,7 +1326,7 @@
         "pmid:42697232"
       ],
       "discovered_at": "2026-09-16T01:13:31.972748Z",
-      "updated_at": "2026-12-24T03:14:22.702782Z",
+      "updated_at": "2026-12-25T03:13:06.294295Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Unsupported number in summary prose",
@@ -1738,7 +1779,7 @@
         "pmid:42685784"
       ],
       "discovered_at": "2026-09-16T01:13:31.976748Z",
-      "updated_at": "2026-12-24T03:14:22.719108Z",
+      "updated_at": "2026-12-25T03:13:06.295827Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "missing_abstract",
@@ -1776,7 +1817,7 @@
         "pmid:42685781"
       ],
       "discovered_at": "2026-09-16T01:13:31.976748Z",
-      "updated_at": "2026-12-24T03:14:22.718234Z",
+      "updated_at": "2026-12-25T03:13:06.295013Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "missing_abstract",
@@ -1814,7 +1855,7 @@
         "pmid:42685778"
       ],
       "discovered_at": "2026-09-16T01:13:31.977748Z",
-      "updated_at": "2026-12-24T03:14:22.719381Z",
+      "updated_at": "2026-12-25T03:13:06.296103Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "schema_:value_error",
@@ -1852,7 +1893,7 @@
         "pmid:42685771"
       ],
       "discovered_at": "2026-09-16T01:13:31.977748Z",
-      "updated_at": "2026-12-24T03:18:29.582393Z",
+      "updated_at": "2026-12-25T03:13:06.294536Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "missing_abstract",
@@ -1890,11 +1931,11 @@
         "pmid:42685768"
       ],
       "discovered_at": "2026-09-16T01:13:31.978817Z",
-      "updated_at": "2026-12-24T03:14:22.703333Z",
+      "updated_at": "2026-12-25T03:13:06.294772Z",
       "status": "failed",
-      "attempts": 3,
+      "attempts": 4,
       "last_error": "Unsupported number in summary prose",
-      "last_attempt_at": "2026-11-10T04:38:29.491956Z",
+      "last_attempt_at": "2026-12-25T03:23:05.039924Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -2476,7 +2517,7 @@
         "pmid:42647817"
       ],
       "discovered_at": "2026-09-16T01:13:31.982500Z",
-      "updated_at": "2026-12-24T03:14:04.640433Z",
+      "updated_at": "2026-12-25T03:07:22.765157Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Korean prose requirement",
@@ -2789,7 +2830,7 @@
         "pmid:42633783"
       ],
       "discovered_at": "2026-09-16T01:13:31.983521Z",
-      "updated_at": "2026-12-24T03:14:22.721681Z",
+      "updated_at": "2026-12-25T03:13:06.298479Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported sample size",
@@ -4039,7 +4080,7 @@
         "pmid:42680555"
       ],
       "discovered_at": "2026-09-16T01:13:36.176335Z",
-      "updated_at": "2026-12-24T03:14:04.629008Z",
+      "updated_at": "2026-12-25T03:07:22.753893Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -4383,7 +4424,7 @@
         "pmid:42674007"
       ],
       "discovered_at": "2026-09-16T01:13:36.181416Z",
-      "updated_at": "2026-12-24T03:14:22.718565Z",
+      "updated_at": "2026-12-25T03:13:06.295294Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -4479,7 +4520,7 @@
         "pmid:42674009"
       ],
       "discovered_at": "2026-09-16T01:13:36.182419Z",
-      "updated_at": "2026-12-24T03:14:22.718842Z",
+      "updated_at": "2026-12-25T03:13:06.295554Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -4818,7 +4859,7 @@
         "pmid:42012814"
       ],
       "discovered_at": "2026-09-16T01:13:36.191938Z",
-      "updated_at": "2026-12-24T03:14:22.726411Z",
+      "updated_at": "2026-12-25T03:13:06.303429Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -7176,9 +7217,9 @@
       "discovered_at": "2026-09-16T01:13:39.836842Z",
       "updated_at": "2026-09-17T23:21:22.868999Z",
       "status": "failed",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "journal_unverified",
-      "last_attempt_at": "2026-11-10T04:38:48.034899Z",
+      "last_attempt_at": "2026-12-25T03:23:41.636249Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -7252,9 +7293,9 @@
       "discovered_at": "2026-09-16T01:13:39.843805Z",
       "updated_at": "2026-09-17T23:21:22.869357Z",
       "status": "failed",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "journal_unverified",
-      "last_attempt_at": "2026-11-10T04:39:18.285253Z",
+      "last_attempt_at": "2026-12-25T03:25:18.024471Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -7328,9 +7369,9 @@
       "discovered_at": "2026-09-16T01:13:39.849400Z",
       "updated_at": "2026-09-17T23:21:22.869697Z",
       "status": "failed",
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "journal_unverified",
-      "last_attempt_at": "2026-11-10T04:38:54.852208Z",
+      "last_attempt_at": "2026-12-25T03:23:42.312291Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -8161,7 +8202,7 @@
         "pmid:42748963"
       ],
       "discovered_at": "2026-09-17T05:57:03.681436Z",
-      "updated_at": "2026-12-24T03:14:08.585449Z",
+      "updated_at": "2026-12-25T03:13:06.291386Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported numeric finding",
@@ -8308,7 +8349,7 @@
         "pmid:42744608"
       ],
       "discovered_at": "2026-09-17T05:57:03.687056Z",
-      "updated_at": "2026-12-24T03:14:04.633767Z",
+      "updated_at": "2026-12-25T03:07:22.758456Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -8434,7 +8475,7 @@
         "pmid:42661152"
       ],
       "discovered_at": "2026-09-17T05:57:03.693814Z",
-      "updated_at": "2026-12-24T03:14:04.629262Z",
+      "updated_at": "2026-12-25T03:07:22.754150Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -8715,7 +8756,7 @@
         "pmid:42648353"
       ],
       "discovered_at": "2026-09-17T05:57:03.706756Z",
-      "updated_at": "2026-12-24T03:14:22.720928Z",
+      "updated_at": "2026-12-25T03:13:06.297674Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -8753,7 +8794,7 @@
         "pmid:42648350"
       ],
       "discovered_at": "2026-09-17T05:57:03.709125Z",
-      "updated_at": "2026-12-24T03:14:22.719633Z",
+      "updated_at": "2026-12-25T03:13:06.296352Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -8832,7 +8873,7 @@
         "pmid:42648349"
       ],
       "discovered_at": "2026-09-17T05:57:03.711328Z",
-      "updated_at": "2026-12-24T03:14:22.721179Z",
+      "updated_at": "2026-12-25T03:13:06.297928Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported sample size",
@@ -8870,7 +8911,7 @@
         "pmid:42648345"
       ],
       "discovered_at": "2026-09-17T05:57:03.713585Z",
-      "updated_at": "2026-12-24T03:14:22.720664Z",
+      "updated_at": "2026-12-25T03:13:06.296877Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "ValidationError",
@@ -8908,7 +8949,7 @@
         "pmid:42648344"
       ],
       "discovered_at": "2026-09-17T05:57:03.715361Z",
-      "updated_at": "2026-12-24T03:14:22.719876Z",
+      "updated_at": "2026-12-25T03:13:06.296610Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -9692,7 +9733,7 @@
         "pmid:42633781"
       ],
       "discovered_at": "2026-09-17T05:57:03.747351Z",
-      "updated_at": "2026-12-24T03:14:22.723182Z",
+      "updated_at": "2026-12-25T03:13:06.300114Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "ValidationError",
@@ -9730,7 +9771,7 @@
         "pmid:42633779"
       ],
       "discovered_at": "2026-09-17T05:57:03.749864Z",
-      "updated_at": "2026-12-24T03:14:22.722402Z",
+      "updated_at": "2026-12-25T03:13:06.299308Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported numeric finding",
@@ -9806,7 +9847,7 @@
         "pmid:42633775"
       ],
       "discovered_at": "2026-09-17T05:57:03.754189Z",
-      "updated_at": "2026-12-24T03:14:22.722150Z",
+      "updated_at": "2026-12-25T03:13:06.298988Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -9929,7 +9970,7 @@
         "pmid:42633773"
       ],
       "discovered_at": "2026-09-17T05:57:05.916399Z",
-      "updated_at": "2026-12-24T03:14:22.721435Z",
+      "updated_at": "2026-12-25T03:13:06.298208Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "ValidationError",
@@ -9967,7 +10008,7 @@
         "pmid:42633771"
       ],
       "discovered_at": "2026-09-17T05:57:05.919058Z",
-      "updated_at": "2026-12-24T03:14:22.721917Z",
+      "updated_at": "2026-12-25T03:13:06.298730Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -10005,7 +10046,7 @@
         "pmid:42633770"
       ],
       "discovered_at": "2026-09-17T05:57:05.921328Z",
-      "updated_at": "2026-12-24T03:14:22.722670Z",
+      "updated_at": "2026-12-25T03:13:06.299580Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -10090,7 +10131,7 @@
         "pmid:42630097"
       ],
       "discovered_at": "2026-09-17T05:57:05.923765Z",
-      "updated_at": "2026-12-24T03:14:04.629739Z",
+      "updated_at": "2026-12-25T03:07:22.755556Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Summary number missing from displayed findings",
@@ -10242,7 +10283,7 @@
         "pmid:42617661"
       ],
       "discovered_at": "2026-09-17T05:57:05.933933Z",
-      "updated_at": "2026-12-24T03:14:22.723446Z",
+      "updated_at": "2026-12-25T03:13:06.300379Z",
       "status": "processed",
       "attempts": 3,
       "last_error": null,
@@ -10406,7 +10447,7 @@
         "pmid:42617659"
       ],
       "discovered_at": "2026-09-17T05:57:05.938789Z",
-      "updated_at": "2026-12-24T03:14:22.722925Z",
+      "updated_at": "2026-12-25T03:13:06.299845Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -10500,7 +10541,7 @@
         "pmid:42613071"
       ],
       "discovered_at": "2026-09-17T05:57:05.941106Z",
-      "updated_at": "2026-12-24T03:14:04.629504Z",
+      "updated_at": "2026-12-25T03:07:22.754392Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -10815,7 +10856,7 @@
         "pmid:42604724"
       ],
       "discovered_at": "2026-09-17T05:57:05.950815Z",
-      "updated_at": "2026-12-24T03:14:04.631001Z",
+      "updated_at": "2026-12-25T03:07:22.755788Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -11283,7 +11324,7 @@
         "pmid:42600641"
       ],
       "discovered_at": "2026-09-17T05:57:05.968731Z",
-      "updated_at": "2026-12-24T03:14:22.723689Z",
+      "updated_at": "2026-12-25T03:13:06.300641Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "missing_abstract",
@@ -11488,7 +11529,7 @@
         "pmid:42590801"
       ],
       "discovered_at": "2026-09-17T05:57:05.979336Z",
-      "updated_at": "2026-12-24T03:14:22.723930Z",
+      "updated_at": "2026-12-25T03:13:06.300895Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -11653,7 +11694,7 @@
         "pmid:42590790"
       ],
       "discovered_at": "2026-09-17T05:57:05.984855Z",
-      "updated_at": "2026-12-24T03:14:22.724165Z",
+      "updated_at": "2026-12-25T03:13:06.301148Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "RuntimeError",
@@ -11729,7 +11770,7 @@
         "pmid:42590788"
       ],
       "discovered_at": "2026-09-17T05:57:05.990127Z",
-      "updated_at": "2026-12-24T03:14:22.724647Z",
+      "updated_at": "2026-12-25T03:13:06.301630Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "ValidationError",
@@ -11767,7 +11808,7 @@
         "pmid:42590787"
       ],
       "discovered_at": "2026-09-17T05:57:05.992467Z",
-      "updated_at": "2026-12-24T03:14:22.724410Z",
+      "updated_at": "2026-12-25T03:13:06.301388Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "missing_abstract",
@@ -11805,7 +11846,7 @@
         "pmid:42586801"
       ],
       "discovered_at": "2026-09-17T05:57:05.994906Z",
-      "updated_at": "2026-12-24T03:14:04.632507Z",
+      "updated_at": "2026-12-25T03:07:22.757240Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Korean prose requirement",
@@ -11843,7 +11884,7 @@
         "pmid:42586720"
       ],
       "discovered_at": "2026-09-17T05:57:05.997711Z",
-      "updated_at": "2026-12-24T03:14:04.631257Z",
+      "updated_at": "2026-12-25T03:07:22.756030Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -12055,7 +12096,7 @@
         "pmid:42583882"
       ],
       "discovered_at": "2026-09-17T05:57:06.005151Z",
-      "updated_at": "2026-12-24T03:14:04.631505Z",
+      "updated_at": "2026-12-25T03:07:22.756515Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -12396,7 +12437,7 @@
         "pmid:42578818"
       ],
       "discovered_at": "2026-09-17T05:57:06.018128Z",
-      "updated_at": "2026-12-24T03:14:04.632223Z",
+      "updated_at": "2026-12-25T03:07:22.756999Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -12518,7 +12559,7 @@
         "pmid:42575716"
       ],
       "discovered_at": "2026-09-17T05:57:06.023642Z",
-      "updated_at": "2026-12-24T03:14:04.631983Z",
+      "updated_at": "2026-12-25T03:07:22.756757Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -12940,7 +12981,7 @@
         "pmid:42567197"
       ],
       "discovered_at": "2026-09-17T05:57:06.039218Z",
-      "updated_at": "2026-12-24T03:14:22.724881Z",
+      "updated_at": "2026-12-25T03:13:06.301867Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "missing_abstract",
@@ -13471,7 +13512,7 @@
         "pmid:42556405"
       ],
       "discovered_at": "2026-09-17T05:57:06.067388Z",
-      "updated_at": "2026-12-24T03:14:22.725391Z",
+      "updated_at": "2026-12-25T03:13:06.302107Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -13509,7 +13550,7 @@
         "pmid:42556400"
       ],
       "discovered_at": "2026-09-17T05:57:06.070102Z",
-      "updated_at": "2026-12-24T03:14:22.725677Z",
+      "updated_at": "2026-12-25T03:13:06.302370Z",
       "status": "processed",
       "attempts": 34,
       "last_error": null,
@@ -14083,7 +14124,7 @@
         "pmid:42526494"
       ],
       "discovered_at": "2026-09-17T05:57:06.099861Z",
-      "updated_at": "2026-12-24T03:14:22.727158Z",
+      "updated_at": "2026-12-25T03:13:06.304201Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -16584,7 +16625,7 @@
         "pmid:42302765"
       ],
       "discovered_at": "2026-09-17T05:57:10.348908Z",
-      "updated_at": "2026-12-24T03:14:08.583795Z",
+      "updated_at": "2026-12-25T03:09:20.162326Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -17129,7 +17170,7 @@
         "pmid:42247662"
       ],
       "discovered_at": "2026-09-17T05:57:10.384772Z",
-      "updated_at": "2026-12-24T03:14:08.579776Z",
+      "updated_at": "2026-12-25T03:09:20.158474Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -17857,7 +17898,7 @@
         "pmid:42184124"
       ],
       "discovered_at": "2026-09-17T05:57:10.435459Z",
-      "updated_at": "2026-12-24T03:14:08.580583Z",
+      "updated_at": "2026-12-25T03:09:20.160858Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -18151,7 +18192,7 @@
         "pmid:42172118"
       ],
       "discovered_at": "2026-09-17T05:57:10.451586Z",
-      "updated_at": "2026-12-24T03:14:08.580843Z",
+      "updated_at": "2026-12-25T03:09:20.161133Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -18189,7 +18230,7 @@
         "pmid:42166342"
       ],
       "discovered_at": "2026-09-17T05:57:10.454697Z",
-      "updated_at": "2026-12-24T03:14:08.581110Z",
+      "updated_at": "2026-12-25T03:09:20.161377Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -18479,7 +18520,7 @@
         "pmid:42160750"
       ],
       "discovered_at": "2026-09-17T05:57:10.473597Z",
-      "updated_at": "2026-12-24T03:14:08.584032Z",
+      "updated_at": "2026-12-25T03:09:20.162558Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -18517,7 +18558,7 @@
         "pmid:42149680"
       ],
       "discovered_at": "2026-09-17T05:57:10.477177Z",
-      "updated_at": "2026-12-24T03:14:08.577446Z",
+      "updated_at": "2026-12-25T03:09:20.156380Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -18555,7 +18596,7 @@
         "pmid:42149679"
       ],
       "discovered_at": "2026-09-17T05:57:10.481051Z",
-      "updated_at": "2026-12-24T03:14:08.584275Z",
+      "updated_at": "2026-12-25T03:09:20.162791Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -18676,7 +18717,7 @@
         "pmid:42139320"
       ],
       "discovered_at": "2026-09-17T05:57:10.488699Z",
-      "updated_at": "2026-12-24T03:14:08.581638Z",
+      "updated_at": "2026-12-25T03:09:20.159927Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -18801,7 +18842,7 @@
         "pmid:42132357"
       ],
       "discovered_at": "2026-09-17T05:57:10.496213Z",
-      "updated_at": "2026-12-24T03:14:08.581880Z",
+      "updated_at": "2026-12-25T03:09:20.160166Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -18895,7 +18936,7 @@
         "pmid:42132356"
       ],
       "discovered_at": "2026-09-17T05:57:10.500050Z",
-      "updated_at": "2026-12-24T03:14:08.580035Z",
+      "updated_at": "2026-12-25T03:09:20.158723Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -18983,7 +19024,7 @@
         "pmid:42132355"
       ],
       "discovered_at": "2026-09-17T05:57:10.504137Z",
-      "updated_at": "2026-12-24T03:14:08.577702Z",
+      "updated_at": "2026-12-25T03:09:20.156632Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -19021,7 +19062,7 @@
         "pmid:42132354"
       ],
       "discovered_at": "2026-09-17T05:57:14.630317Z",
-      "updated_at": "2026-12-24T03:14:08.584507Z",
+      "updated_at": "2026-12-25T03:09:20.163035Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -19097,7 +19138,7 @@
         "pmid:42127991"
       ],
       "discovered_at": "2026-09-17T05:57:14.638920Z",
-      "updated_at": "2026-12-24T03:14:08.582611Z",
+      "updated_at": "2026-12-25T03:09:20.159216Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -19135,7 +19176,7 @@
         "pmid:42117720"
       ],
       "discovered_at": "2026-09-17T05:57:14.643202Z",
-      "updated_at": "2026-12-24T03:14:08.582846Z",
+      "updated_at": "2026-12-25T03:09:20.159451Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -19221,7 +19262,7 @@
         "pmid:42117719"
       ],
       "discovered_at": "2026-09-17T05:57:14.647184Z",
-      "updated_at": "2026-12-24T03:14:08.584740Z",
+      "updated_at": "2026-12-25T03:09:20.163285Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -19259,7 +19300,7 @@
         "pmid:42105303"
       ],
       "discovered_at": "2026-09-17T05:57:14.651586Z",
-      "updated_at": "2026-12-24T03:14:08.581389Z",
+      "updated_at": "2026-12-25T03:09:20.161614Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -19297,7 +19338,7 @@
         "pmid:42105302"
       ],
       "discovered_at": "2026-09-17T05:57:14.655725Z",
-      "updated_at": "2026-12-24T03:14:08.583080Z",
+      "updated_at": "2026-12-25T03:09:20.159688Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -19335,7 +19376,7 @@
         "pmid:42105301"
       ],
       "discovered_at": "2026-09-17T05:57:14.660817Z",
-      "updated_at": "2026-12-24T03:14:08.582124Z",
+      "updated_at": "2026-12-25T03:09:20.160397Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -19767,7 +19808,7 @@
         "pmid:42059462"
       ],
       "discovered_at": "2026-09-17T05:57:14.696396Z",
-      "updated_at": "2026-12-24T03:14:22.726165Z",
+      "updated_at": "2026-12-25T03:13:06.303168Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -20443,7 +20484,7 @@
         "pmid:42003040"
       ],
       "discovered_at": "2026-09-17T05:57:14.763421Z",
-      "updated_at": "2026-12-24T03:14:04.638889Z",
+      "updated_at": "2026-12-25T03:07:22.763637Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -21599,7 +21640,7 @@
         "pmid:41949392"
       ],
       "discovered_at": "2026-09-17T05:57:14.872983Z",
-      "updated_at": "2026-12-24T03:14:08.571414Z",
+      "updated_at": "2026-12-25T03:09:20.150110Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -21675,7 +21716,7 @@
         "pmid:41940650"
       ],
       "discovered_at": "2026-09-17T05:57:14.882123Z",
-      "updated_at": "2026-12-24T03:14:08.572483Z",
+      "updated_at": "2026-12-25T03:09:20.151155Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -21916,7 +21957,7 @@
         "pmid:41923390"
       ],
       "discovered_at": "2026-09-17T05:57:16.539706Z",
-      "updated_at": "2026-12-24T03:14:04.639905Z",
+      "updated_at": "2026-12-25T03:07:22.764613Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -21954,7 +21995,7 @@
         "pmid:41914636"
       ],
       "discovered_at": "2026-09-17T05:57:16.544585Z",
-      "updated_at": "2026-12-24T03:14:04.639665Z",
+      "updated_at": "2026-12-25T03:07:22.764365Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -22059,7 +22100,7 @@
         "pmid:41914575"
       ],
       "discovered_at": "2026-09-17T05:57:16.549294Z",
-      "updated_at": "2026-12-24T03:14:04.639413Z",
+      "updated_at": "2026-12-25T03:07:22.764126Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -22401,7 +22442,7 @@
         "pmid:41873879"
       ],
       "discovered_at": "2026-09-17T05:57:16.597162Z",
-      "updated_at": "2026-12-24T03:14:22.725115Z",
+      "updated_at": "2026-12-25T03:13:06.302636Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -23059,7 +23100,7 @@
         "pmid:41821254"
       ],
       "discovered_at": "2026-09-17T05:57:16.659786Z",
-      "updated_at": "2026-12-24T03:14:08.578919Z",
+      "updated_at": "2026-12-25T03:09:20.157678Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -23097,7 +23138,7 @@
         "pmid:41817094"
       ],
       "discovered_at": "2026-09-17T05:57:16.666028Z",
-      "updated_at": "2026-12-24T03:14:08.585206Z",
+      "updated_at": "2026-12-25T03:13:06.290486Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -23135,11 +23176,11 @@
         "pmid:41816851"
       ],
       "discovered_at": "2026-09-17T05:57:16.671187Z",
-      "updated_at": "2026-12-24T03:14:04.640168Z",
-      "status": "pending",
-      "attempts": 0,
-      "last_error": null,
-      "last_attempt_at": null,
+      "updated_at": "2026-12-25T03:07:22.764885Z",
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "Unsupported sample size",
+      "last_attempt_at": "2026-12-25T03:24:27.860605Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -23174,10 +23215,10 @@
       ],
       "discovered_at": "2026-09-17T05:57:16.676849Z",
       "updated_at": "2026-09-28T23:28:18.689961Z",
-      "status": "pending",
-      "attempts": 0,
-      "last_error": null,
-      "last_attempt_at": null,
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "Unsupported number in summary prose",
+      "last_attempt_at": "2026-12-25T03:25:36.139401Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -23363,7 +23404,7 @@
         "pmid:41761443"
       ],
       "discovered_at": "2026-09-17T05:57:16.703855Z",
-      "updated_at": "2026-12-24T03:14:22.700877Z",
+      "updated_at": "2026-12-25T03:13:06.292466Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -24997,7 +25038,7 @@
         "pmid:41742556"
       ],
       "discovered_at": "2026-09-17T05:57:27.564225Z",
-      "updated_at": "2026-12-24T03:14:22.731742Z",
+      "updated_at": "2026-12-25T03:13:06.308665Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -25377,7 +25418,7 @@
         "pmid:41742546"
       ],
       "discovered_at": "2026-09-17T05:57:27.624379Z",
-      "updated_at": "2026-12-24T03:14:22.732255Z",
+      "updated_at": "2026-12-25T03:13:06.309194Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -26935,7 +26976,7 @@
         "pmid:41741970"
       ],
       "discovered_at": "2026-09-17T05:57:27.879684Z",
-      "updated_at": "2026-12-24T03:14:04.640681Z",
+      "updated_at": "2026-12-25T03:09:20.146743Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27011,7 +27052,7 @@
         "pmid:41736492"
       ],
       "discovered_at": "2026-09-17T05:57:27.892754Z",
-      "updated_at": "2026-12-24T03:14:04.640939Z",
+      "updated_at": "2026-12-25T03:09:20.147378Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27277,7 +27318,7 @@
         "pmid:41703787"
       ],
       "discovered_at": "2026-09-17T05:57:27.939614Z",
-      "updated_at": "2026-12-24T03:14:08.569554Z",
+      "updated_at": "2026-12-25T03:09:20.148219Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27353,7 +27394,7 @@
         "pmid:41669775"
       ],
       "discovered_at": "2026-09-17T05:57:27.951928Z",
-      "updated_at": "2026-12-24T03:14:22.720413Z",
+      "updated_at": "2026-12-25T03:13:06.297149Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27391,7 +27432,7 @@
         "pmid:41660743"
       ],
       "discovered_at": "2026-09-17T05:57:27.958575Z",
-      "updated_at": "2026-12-24T03:14:22.720142Z",
+      "updated_at": "2026-12-25T03:13:06.297418Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27429,7 +27470,7 @@
         "pmid:41656180"
       ],
       "discovered_at": "2026-09-17T05:57:27.964562Z",
-      "updated_at": "2026-12-24T03:14:08.569815Z",
+      "updated_at": "2026-12-25T03:09:20.148735Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27695,7 +27736,7 @@
         "pmid:41539479"
       ],
       "discovered_at": "2026-09-17T05:57:28.008288Z",
-      "updated_at": "2026-12-24T03:14:08.573536Z",
+      "updated_at": "2026-12-25T03:09:20.152205Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27733,7 +27774,7 @@
         "pmid:41491665"
       ],
       "discovered_at": "2026-09-17T05:57:28.015191Z",
-      "updated_at": "2026-12-24T03:14:08.578682Z",
+      "updated_at": "2026-12-25T03:09:20.158220Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27771,7 +27812,7 @@
         "pmid:41482995"
       ],
       "discovered_at": "2026-09-17T05:57:28.021116Z",
-      "updated_at": "2026-12-24T03:14:22.726648Z",
+      "updated_at": "2026-12-25T03:13:06.303693Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -27847,7 +27888,7 @@
         "pmid:41480820"
       ],
       "discovered_at": "2026-09-17T05:57:28.035325Z",
-      "updated_at": "2026-12-24T03:14:22.726907Z",
+      "updated_at": "2026-12-25T03:13:06.303947Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -28037,7 +28078,7 @@
         "pmid:41410358"
       ],
       "discovered_at": "2026-09-17T05:57:28.071280Z",
-      "updated_at": "2026-12-24T03:14:22.730415Z",
+      "updated_at": "2026-12-25T03:13:06.307462Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -28075,7 +28116,7 @@
         "pmid:41392698"
       ],
       "discovered_at": "2026-09-17T05:57:28.078905Z",
-      "updated_at": "2026-12-24T03:14:22.728434Z",
+      "updated_at": "2026-12-25T03:13:06.305170Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -28189,7 +28230,7 @@
         "pmid:41332342"
       ],
       "discovered_at": "2026-09-17T05:57:29.497842Z",
-      "updated_at": "2026-12-24T03:14:22.731984Z",
+      "updated_at": "2026-12-25T03:13:06.308927Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -28759,7 +28800,7 @@
         "pmid:41061722"
       ],
       "discovered_at": "2026-09-17T05:57:29.600555Z",
-      "updated_at": "2026-12-24T03:14:38.684701Z",
+      "updated_at": "2026-12-25T03:18:06.777051Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -28987,7 +29028,7 @@
         "pmid:40755289"
       ],
       "discovered_at": "2026-09-17T05:57:29.643255Z",
-      "updated_at": "2026-12-24T03:14:22.752990Z",
+      "updated_at": "2026-12-25T03:13:06.326015Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -29025,7 +29066,7 @@
         "pmid:40726046"
       ],
       "discovered_at": "2026-09-17T05:57:29.650254Z",
-      "updated_at": "2026-12-24T03:14:22.753295Z",
+      "updated_at": "2026-12-25T03:13:06.326279Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -29177,7 +29218,7 @@
         "pmid:38906168"
       ],
       "discovered_at": "2026-09-17T05:57:29.677857Z",
-      "updated_at": "2026-12-24T03:14:38.688787Z",
+      "updated_at": "2026-12-25T03:18:06.781167Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -35075,10 +35116,10 @@
       ],
       "discovered_at": "2026-09-17T05:57:48.487383Z",
       "updated_at": "2026-09-17T23:21:24.905541Z",
-      "status": "pending",
-      "attempts": 0,
-      "last_error": null,
-      "last_attempt_at": null,
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "journal_unverified",
+      "last_attempt_at": "2026-12-25T03:25:17.164980Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -35227,10 +35268,10 @@
       ],
       "discovered_at": "2026-09-17T05:57:48.522107Z",
       "updated_at": "2026-09-17T23:21:24.906198Z",
-      "status": "pending",
-      "attempts": 0,
-      "last_error": null,
-      "last_attempt_at": null,
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "journal_unverified",
+      "last_attempt_at": "2026-12-25T03:23:41.988325Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -35379,10 +35420,10 @@
       ],
       "discovered_at": "2026-09-17T05:57:48.556525Z",
       "updated_at": "2026-09-17T23:21:24.906876Z",
-      "status": "pending",
-      "attempts": 0,
-      "last_error": null,
-      "last_attempt_at": null,
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "journal_unverified",
+      "last_attempt_at": "2026-12-25T03:25:18.341323Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -40298,9 +40339,9 @@
       "discovered_at": "2026-09-18T01:46:59.562887Z",
       "updated_at": "2026-11-03T03:55:38.403601Z",
       "status": "processed",
-      "attempts": 71,
+      "attempts": 72,
       "last_error": "Unsupported number in summary prose",
-      "last_attempt_at": "2026-12-24T03:14:50.037019Z",
+      "last_attempt_at": "2026-12-25T03:20:53.254897Z",
       "analysis": {
         "clinical_relevance": "direct",
         "relevance_reason": "The study involves a clinical population of client-owned Labrador retrievers and evaluates owner-reported dermatological symptoms relevant for breeding decisions, directly relating to veterinary clinical practice regarding hereditary dermatologic conditions.",
@@ -40599,7 +40640,7 @@
         "pmid:42753794"
       ],
       "discovered_at": "2026-09-18T07:49:44.989495Z",
-      "updated_at": "2026-12-24T03:14:08.585959Z",
+      "updated_at": "2026-12-25T03:13:06.291640Z",
       "status": "processed",
       "attempts": 6,
       "last_error": null,
@@ -40855,7 +40896,7 @@
         "pmid:42760277"
       ],
       "discovered_at": "2026-09-19T23:22:09.703296Z",
-      "updated_at": "2026-12-24T03:14:04.633284Z",
+      "updated_at": "2026-12-25T03:07:22.757926Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Unsupported sample size",
@@ -42942,7 +42983,7 @@
         "pmid:42762832"
       ],
       "discovered_at": "2026-09-20T23:23:27.184644Z",
-      "updated_at": "2026-12-24T03:14:22.700534Z",
+      "updated_at": "2026-12-25T03:13:06.291911Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Unsupported number in summary prose",
@@ -43056,7 +43097,7 @@
         "pmid:42762828"
       ],
       "discovered_at": "2026-09-20T23:23:27.209521Z",
-      "updated_at": "2026-12-24T03:14:08.584970Z",
+      "updated_at": "2026-12-25T03:09:20.163515Z",
       "status": "processed",
       "attempts": 4,
       "last_error": null,
@@ -43138,7 +43179,7 @@
         "pmid:42762824"
       ],
       "discovered_at": "2026-09-20T23:23:27.218272Z",
-      "updated_at": "2026-12-24T03:14:08.585713Z",
+      "updated_at": "2026-12-25T03:13:06.291097Z",
       "status": "failed",
       "attempts": 4,
       "last_error": "Unsupported number in summary prose",
@@ -43290,7 +43331,7 @@
         "pmid:42765742"
       ],
       "discovered_at": "2026-09-21T23:24:34.217525Z",
-      "updated_at": "2026-12-24T03:14:04.635734Z",
+      "updated_at": "2026-12-25T03:07:22.760629Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Unsupported numeric finding",
@@ -43644,7 +43685,7 @@
         "pmid:42770669"
       ],
       "discovered_at": "2026-09-22T23:22:59.349831Z",
-      "updated_at": "2026-12-24T03:14:04.633030Z",
+      "updated_at": "2026-12-25T03:07:22.757698Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -44590,7 +44631,7 @@
         "pmid:42777771"
       ],
       "discovered_at": "2026-09-24T23:23:52.004235Z",
-      "updated_at": "2026-12-24T03:14:08.579484Z",
+      "updated_at": "2026-12-25T03:09:20.157937Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -44968,7 +45009,7 @@
         "pmid:40207935"
       ],
       "discovered_at": "2026-09-24T23:24:02.856705Z",
-      "updated_at": "2026-12-24T03:14:38.684177Z",
+      "updated_at": "2026-12-25T03:18:06.776567Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -45310,7 +45351,7 @@
         "pmid:42785358"
       ],
       "discovered_at": "2026-09-25T23:23:29.856922Z",
-      "updated_at": "2026-12-24T03:14:08.579171Z",
+      "updated_at": "2026-12-25T03:09:20.157409Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -46458,7 +46499,7 @@
         "pmid:40765239"
       ],
       "discovered_at": "2026-09-25T23:23:40.055524Z",
-      "updated_at": "2026-12-24T03:14:22.753563Z",
+      "updated_at": "2026-12-25T03:13:06.326528Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -46610,7 +46651,7 @@
         "pmid:40588816"
       ],
       "discovered_at": "2026-09-25T23:23:40.098955Z",
-      "updated_at": "2026-12-24T03:14:22.755423Z",
+      "updated_at": "2026-12-25T03:18:06.770064Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -46838,7 +46879,7 @@
         "pmid:40432548"
       ],
       "discovered_at": "2026-09-25T23:23:40.172887Z",
-      "updated_at": "2026-12-24T03:14:38.682340Z",
+      "updated_at": "2026-12-25T03:18:06.774763Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -47044,7 +47085,7 @@
         "pmid:42790500"
       ],
       "discovered_at": "2026-09-26T23:23:52.288265Z",
-      "updated_at": "2026-12-24T03:14:08.578442Z",
+      "updated_at": "2026-12-25T03:09:20.157142Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Summary number missing from displayed findings",
@@ -48082,7 +48123,7 @@
         "pmid:42815545"
       ],
       "discovered_at": "2026-10-01T23:24:26.372465Z",
-      "updated_at": "2026-12-24T03:14:08.576388Z",
+      "updated_at": "2026-12-25T03:09:20.155051Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "ValidationError",
@@ -48238,7 +48279,7 @@
         "pmid:42815526"
       ],
       "discovered_at": "2026-10-01T23:24:26.404212Z",
-      "updated_at": "2026-12-24T03:14:08.576123Z",
+      "updated_at": "2026-12-25T03:09:20.154511Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -48458,7 +48499,7 @@
         "pmid:42461253"
       ],
       "discovered_at": "2026-10-01T23:24:27.899942Z",
-      "updated_at": "2026-12-24T03:14:04.633998Z",
+      "updated_at": "2026-12-25T03:07:22.758703Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Finding quotation is not in evidence",
@@ -48724,7 +48765,7 @@
         "pmid:36860138"
       ],
       "discovered_at": "2026-10-01T23:24:30.576367Z",
-      "updated_at": "2026-12-24T03:14:38.691334Z",
+      "updated_at": "2026-12-25T03:18:06.783661Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -49402,7 +49443,7 @@
         "pmid:42826754"
       ],
       "discovered_at": "2026-10-04T03:00:16.298936Z",
-      "updated_at": "2026-12-24T03:14:08.574342Z",
+      "updated_at": "2026-12-25T03:09:20.152991Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -49440,7 +49481,7 @@
         "pmid:42826750"
       ],
       "discovered_at": "2026-10-04T03:00:16.311865Z",
-      "updated_at": "2026-12-24T03:14:08.573805Z",
+      "updated_at": "2026-12-25T03:09:20.152465Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -49478,7 +49519,7 @@
         "pmid:42826748"
       ],
       "discovered_at": "2026-10-04T03:00:16.324482Z",
-      "updated_at": "2026-12-24T03:14:08.574593Z",
+      "updated_at": "2026-12-25T03:09:20.153244Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -49668,7 +49709,7 @@
         "pmid:42826745"
       ],
       "discovered_at": "2026-10-04T03:00:16.346854Z",
-      "updated_at": "2026-12-24T03:14:08.575099Z",
+      "updated_at": "2026-12-25T03:09:20.153720Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -49706,7 +49747,7 @@
         "pmid:42826744"
       ],
       "discovered_at": "2026-10-04T03:00:16.359585Z",
-      "updated_at": "2026-12-24T03:14:08.574068Z",
+      "updated_at": "2026-12-25T03:09:20.152733Z",
       "status": "failed",
       "attempts": 3,
       "last_error": "Unsupported number in summary prose",
@@ -49744,7 +49785,7 @@
         "pmid:42826743"
       ],
       "discovered_at": "2026-10-04T03:00:16.370064Z",
-      "updated_at": "2026-12-24T03:14:08.576650Z",
+      "updated_at": "2026-12-25T03:09:20.155310Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -49823,7 +49864,7 @@
         "pmid:42826742"
       ],
       "discovered_at": "2026-10-04T03:00:16.382589Z",
-      "updated_at": "2026-12-24T03:14:08.574838Z",
+      "updated_at": "2026-12-25T03:09:20.153481Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -50958,7 +50999,7 @@
         "pmid:42836378"
       ],
       "discovered_at": "2026-10-06T23:27:00.706148Z",
-      "updated_at": "2026-12-24T03:14:04.631744Z",
+      "updated_at": "2026-12-25T03:07:22.756274Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "missing_abstract",
@@ -51124,7 +51165,7 @@
         "pmid:42833272"
       ],
       "discovered_at": "2026-10-06T23:27:00.747016Z",
-      "updated_at": "2026-12-24T03:14:08.575618Z",
+      "updated_at": "2026-12-25T03:09:20.153966Z",
       "status": "processed",
       "attempts": 2,
       "last_error": null,
@@ -51990,7 +52031,7 @@
         "pmid:42849502"
       ],
       "discovered_at": "2026-10-09T23:27:08.929367Z",
-      "updated_at": "2026-12-24T03:14:08.572202Z",
+      "updated_at": "2026-12-25T03:09:20.150878Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported numeric finding",
@@ -52408,7 +52449,7 @@
         "pmid:42854717"
       ],
       "discovered_at": "2026-10-10T23:25:53.114739Z",
-      "updated_at": "2026-12-24T03:14:08.573007Z",
+      "updated_at": "2026-12-25T03:09:20.151416Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "ValidationError",
@@ -53131,7 +53172,7 @@
         "pmid:42873829"
       ],
       "discovered_at": "2026-10-14T23:35:55.266848Z",
-      "updated_at": "2026-12-24T03:14:04.635969Z",
+      "updated_at": "2026-12-25T03:07:22.760132Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -58193,7 +58234,7 @@
         "pmid:42915570"
       ],
       "discovered_at": "2026-10-25T01:08:54.190697Z",
-      "updated_at": "2026-12-24T03:14:08.570633Z",
+      "updated_at": "2026-12-25T03:09:20.149281Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -58307,7 +58348,7 @@
         "pmid:42915224"
       ],
       "discovered_at": "2026-10-25T01:08:54.221725Z",
-      "updated_at": "2026-12-24T03:14:08.570086Z",
+      "updated_at": "2026-12-25T03:09:20.148484Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Summary number missing from displayed findings",
@@ -61436,7 +61477,7 @@
         "pmid:42979989"
       ],
       "discovered_at": "2026-11-05T03:28:35.497965Z",
-      "updated_at": "2026-12-24T03:14:04.635497Z",
+      "updated_at": "2026-12-25T03:07:22.760368Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Unsupported number in summary prose",
@@ -61474,7 +61515,7 @@
         "pmid:42981719"
       ],
       "discovered_at": "2026-11-06T03:25:42.283038Z",
-      "updated_at": "2026-12-24T03:14:08.568434Z",
+      "updated_at": "2026-12-25T03:09:20.147658Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Unsupported sample size",
@@ -61757,7 +61798,7 @@
         "pmid:42316973"
       ],
       "discovered_at": "2026-11-06T03:25:45.090052Z",
-      "updated_at": "2026-12-24T03:14:04.639126Z",
+      "updated_at": "2026-12-25T03:07:22.763879Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -62101,7 +62142,7 @@
         "pmid:42993774"
       ],
       "discovered_at": "2026-11-07T02:46:59.894544Z",
-      "updated_at": "2026-12-24T03:14:04.632771Z",
+      "updated_at": "2026-12-25T03:07:22.757468Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62374,7 +62415,7 @@
         "pmid:41888382"
       ],
       "discovered_at": "2026-11-09T02:39:00.633313Z",
-      "updated_at": "2026-12-24T03:14:22.699723Z",
+      "updated_at": "2026-12-25T03:13:06.292197Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -62412,7 +62453,7 @@
         "pmid:41601214"
       ],
       "discovered_at": "2026-11-09T02:39:00.645473Z",
-      "updated_at": "2026-12-24T03:14:22.725926Z",
+      "updated_at": "2026-12-25T03:13:06.302902Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62450,7 +62491,7 @@
         "pmid:41555673"
       ],
       "discovered_at": "2026-11-09T02:39:00.656847Z",
-      "updated_at": "2026-12-24T03:14:22.727426Z",
+      "updated_at": "2026-12-25T03:13:06.304449Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62488,7 +62529,7 @@
         "pmid:41485484"
       ],
       "discovered_at": "2026-11-09T02:39:00.668133Z",
-      "updated_at": "2026-12-24T03:14:22.727676Z",
+      "updated_at": "2026-12-25T03:13:06.304685Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62526,7 +62567,7 @@
         "pmid:41480847"
       ],
       "discovered_at": "2026-11-09T02:39:00.681108Z",
-      "updated_at": "2026-12-24T03:14:22.728172Z",
+      "updated_at": "2026-12-25T03:13:06.306227Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62564,7 +62605,7 @@
         "pmid:41451803"
       ],
       "discovered_at": "2026-11-09T02:39:00.693716Z",
-      "updated_at": "2026-12-24T03:14:22.728945Z",
+      "updated_at": "2026-12-25T03:13:06.305687Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62602,7 +62643,7 @@
         "pmid:41451783"
       ],
       "discovered_at": "2026-11-09T02:39:00.704413Z",
-      "updated_at": "2026-12-24T03:14:22.728688Z",
+      "updated_at": "2026-12-25T03:13:06.305431Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62640,7 +62681,7 @@
         "pmid:41450286"
       ],
       "discovered_at": "2026-11-09T02:39:00.716187Z",
-      "updated_at": "2026-12-24T03:14:22.729186Z",
+      "updated_at": "2026-12-25T03:13:06.305955Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62678,7 +62719,7 @@
         "pmid:41450266"
       ],
       "discovered_at": "2026-11-09T02:39:00.727438Z",
-      "updated_at": "2026-12-24T03:14:22.729698Z",
+      "updated_at": "2026-12-25T03:13:06.306968Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62716,7 +62757,7 @@
         "pmid:41431398"
       ],
       "discovered_at": "2026-11-09T02:39:00.739043Z",
-      "updated_at": "2026-12-24T03:14:22.729448Z",
+      "updated_at": "2026-12-25T03:13:06.306483Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62754,7 +62795,7 @@
         "pmid:41407317"
       ],
       "discovered_at": "2026-11-09T02:39:00.749535Z",
-      "updated_at": "2026-12-24T03:14:22.730168Z",
+      "updated_at": "2026-12-25T03:13:06.307222Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62792,7 +62833,7 @@
         "pmid:41387098"
       ],
       "discovered_at": "2026-11-09T02:39:00.759688Z",
-      "updated_at": "2026-12-24T03:14:22.730961Z",
+      "updated_at": "2026-12-25T03:13:06.307941Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62830,7 +62871,7 @@
         "pmid:41346019"
       ],
       "discovered_at": "2026-11-09T02:39:00.772987Z",
-      "updated_at": "2026-12-24T03:14:22.731228Z",
+      "updated_at": "2026-12-25T03:13:06.308184Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62868,7 +62909,7 @@
         "pmid:41332362"
       ],
       "discovered_at": "2026-11-09T02:39:00.784841Z",
-      "updated_at": "2026-12-24T03:14:22.731494Z",
+      "updated_at": "2026-12-25T03:13:06.308419Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62906,7 +62947,7 @@
         "pmid:40772441"
       ],
       "discovered_at": "2026-11-09T02:39:01.784795Z",
-      "updated_at": "2026-12-24T03:14:22.753839Z",
+      "updated_at": "2026-12-25T03:13:06.327020Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62944,7 +62985,7 @@
         "pmid:40741882"
       ],
       "discovered_at": "2026-11-09T02:39:01.798001Z",
-      "updated_at": "2026-12-24T03:14:22.754103Z",
+      "updated_at": "2026-12-25T03:13:06.326771Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -62982,7 +63023,7 @@
         "pmid:40660612"
       ],
       "discovered_at": "2026-11-09T02:39:01.809190Z",
-      "updated_at": "2026-12-24T03:14:22.754651Z",
+      "updated_at": "2026-12-25T03:18:06.768914Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63020,7 +63061,7 @@
         "pmid:40629520"
       ],
       "discovered_at": "2026-11-09T02:39:01.821031Z",
-      "updated_at": "2026-12-24T03:14:38.677440Z",
+      "updated_at": "2026-12-25T03:18:06.769788Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63058,7 +63099,7 @@
         "pmid:40628281"
       ],
       "discovered_at": "2026-11-09T02:39:01.831330Z",
-      "updated_at": "2026-12-24T03:14:38.678172Z",
+      "updated_at": "2026-12-25T03:18:06.770587Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63096,7 +63137,7 @@
         "pmid:40624983"
       ],
       "discovered_at": "2026-11-09T02:39:01.844309Z",
-      "updated_at": "2026-12-24T03:14:22.754910Z",
+      "updated_at": "2026-12-25T03:18:06.769246Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63134,7 +63175,7 @@
         "pmid:40624954"
       ],
       "discovered_at": "2026-11-09T02:39:01.855810Z",
-      "updated_at": "2026-12-24T03:14:22.755163Z",
+      "updated_at": "2026-12-25T03:18:06.769520Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63172,7 +63213,7 @@
         "pmid:40588813"
       ],
       "discovered_at": "2026-11-09T02:39:01.868850Z",
-      "updated_at": "2026-12-24T03:14:38.679018Z",
+      "updated_at": "2026-12-25T03:18:06.771110Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63210,7 +63251,7 @@
         "pmid:40588788"
       ],
       "discovered_at": "2026-11-09T02:39:01.880635Z",
-      "updated_at": "2026-12-24T03:14:38.678486Z",
+      "updated_at": "2026-12-25T03:18:06.770329Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63248,7 +63289,7 @@
         "pmid:40579840"
       ],
       "discovered_at": "2026-11-09T02:39:01.893283Z",
-      "updated_at": "2026-12-24T03:14:38.678761Z",
+      "updated_at": "2026-12-25T03:18:06.770849Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63286,7 +63327,7 @@
         "pmid:40579838"
       ],
       "discovered_at": "2026-11-09T02:39:01.904772Z",
-      "updated_at": "2026-12-24T03:14:38.679507Z",
+      "updated_at": "2026-12-25T03:18:06.771600Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63324,7 +63365,7 @@
         "pmid:40579832"
       ],
       "discovered_at": "2026-11-09T02:39:01.916466Z",
-      "updated_at": "2026-12-24T03:14:38.679740Z",
+      "updated_at": "2026-12-25T03:18:06.771881Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63362,7 +63403,7 @@
         "pmid:40579830"
       ],
       "discovered_at": "2026-11-09T02:39:01.927632Z",
-      "updated_at": "2026-12-24T03:14:38.680198Z",
+      "updated_at": "2026-12-25T03:18:06.772723Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63400,7 +63441,7 @@
         "pmid:40579826"
       ],
       "discovered_at": "2026-11-09T02:39:01.939977Z",
-      "updated_at": "2026-12-24T03:14:38.679969Z",
+      "updated_at": "2026-12-25T03:18:06.772186Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63438,7 +63479,7 @@
         "pmid:40552432"
       ],
       "discovered_at": "2026-11-09T02:39:01.953062Z",
-      "updated_at": "2026-12-24T03:14:38.679270Z",
+      "updated_at": "2026-12-25T03:18:06.771356Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63476,7 +63517,7 @@
         "pmid:40534538"
       ],
       "discovered_at": "2026-11-09T02:39:01.963385Z",
-      "updated_at": "2026-12-24T03:14:38.680944Z",
+      "updated_at": "2026-12-25T03:18:06.773228Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63514,7 +63555,7 @@
         "pmid:40534474"
       ],
       "discovered_at": "2026-11-09T02:39:01.972902Z",
-      "updated_at": "2026-12-24T03:14:38.680441Z",
+      "updated_at": "2026-12-25T03:18:06.772462Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63552,7 +63593,7 @@
         "pmid:40527492"
       ],
       "discovered_at": "2026-11-09T02:39:01.984810Z",
-      "updated_at": "2026-12-24T03:14:38.680707Z",
+      "updated_at": "2026-12-25T03:18:06.772970Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63590,7 +63631,7 @@
         "pmid:40509681"
       ],
       "discovered_at": "2026-11-09T02:39:01.997916Z",
-      "updated_at": "2026-12-24T03:14:38.681173Z",
+      "updated_at": "2026-12-25T03:18:06.773704Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63628,7 +63669,7 @@
         "pmid:40481733"
       ],
       "discovered_at": "2026-11-09T02:39:02.010289Z",
-      "updated_at": "2026-12-24T03:14:38.682104Z",
+      "updated_at": "2026-12-25T03:18:06.774510Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63666,7 +63707,7 @@
         "pmid:40468678"
       ],
       "discovered_at": "2026-11-09T02:39:02.023741Z",
-      "updated_at": "2026-12-24T03:14:38.681411Z",
+      "updated_at": "2026-12-25T03:18:06.773466Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63704,7 +63745,7 @@
         "pmid:40468621"
       ],
       "discovered_at": "2026-11-09T02:39:02.033901Z",
-      "updated_at": "2026-12-24T03:14:38.682599Z",
+      "updated_at": "2026-12-25T03:18:06.775031Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63742,7 +63783,7 @@
         "pmid:40468564"
       ],
       "discovered_at": "2026-11-09T02:39:02.046180Z",
-      "updated_at": "2026-12-24T03:14:38.681877Z",
+      "updated_at": "2026-12-25T03:18:06.774231Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63780,7 +63821,7 @@
         "pmid:40451264"
       ],
       "discovered_at": "2026-11-09T02:39:02.057104Z",
-      "updated_at": "2026-12-24T03:14:38.681644Z",
+      "updated_at": "2026-12-25T03:18:06.773966Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63818,7 +63859,7 @@
         "pmid:40329701"
       ],
       "discovered_at": "2026-11-09T02:39:02.068143Z",
-      "updated_at": "2026-12-24T03:14:38.683126Z",
+      "updated_at": "2026-12-25T03:18:06.775543Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63856,7 +63897,7 @@
         "pmid:40320832"
       ],
       "discovered_at": "2026-11-09T02:39:02.078911Z",
-      "updated_at": "2026-12-24T03:14:38.683394Z",
+      "updated_at": "2026-12-25T03:18:06.775803Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63894,7 +63935,7 @@
         "pmid:40320245"
       ],
       "discovered_at": "2026-11-09T02:39:02.092363Z",
-      "updated_at": "2026-12-24T03:14:38.683933Z",
+      "updated_at": "2026-12-25T03:18:06.776081Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63932,7 +63973,7 @@
         "pmid:40317771"
       ],
       "discovered_at": "2026-11-09T02:39:02.103097Z",
-      "updated_at": "2026-12-24T03:14:38.683681Z",
+      "updated_at": "2026-12-25T03:18:06.776327Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -63970,7 +64011,7 @@
         "pmid:37572005"
       ],
       "discovered_at": "2026-11-09T02:39:02.117300Z",
-      "updated_at": "2026-12-24T03:14:38.688541Z",
+      "updated_at": "2026-12-25T03:18:06.780889Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64008,7 +64049,7 @@
         "pmid:37203375"
       ],
       "discovered_at": "2026-11-09T02:39:02.128771Z",
-      "updated_at": "2026-12-24T03:14:38.689319Z",
+      "updated_at": "2026-12-25T03:18:06.781425Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64046,7 +64087,7 @@
         "pmid:28419560"
       ],
       "discovered_at": "2026-11-09T02:39:02.850274Z",
-      "updated_at": "2026-12-24T03:14:48.955748Z",
+      "updated_at": "2026-12-25T03:20:50.680376Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64084,7 +64125,7 @@
         "pmid:28233346"
       ],
       "discovered_at": "2026-11-09T02:39:02.861615Z",
-      "updated_at": "2026-12-24T03:14:48.956265Z",
+      "updated_at": "2026-12-25T03:20:50.680848Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64122,7 +64163,7 @@
         "pmid:25858585"
       ],
       "discovered_at": "2026-11-09T02:39:02.874856Z",
-      "updated_at": "2026-12-24T03:14:48.975030Z",
+      "updated_at": "2026-12-25T03:20:50.698235Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64160,7 +64201,7 @@
         "pmid:43001339"
       ],
       "discovered_at": "2026-11-10T04:36:48.737554Z",
-      "updated_at": "2026-12-24T03:13:59.715124Z",
+      "updated_at": "2026-12-25T03:06:38.488843Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Unsupported sample size",
@@ -64198,7 +64239,7 @@
         "pmid:43000681"
       ],
       "discovered_at": "2026-11-10T04:36:48.752901Z",
-      "updated_at": "2026-12-24T03:13:59.716564Z",
+      "updated_at": "2026-12-25T03:06:38.488605Z",
       "status": "failed",
       "attempts": 2,
       "last_error": "Korean prose requirement",
@@ -64236,11 +64277,11 @@
         "pmid:42478120"
       ],
       "discovered_at": "2026-11-10T04:36:50.196600Z",
-      "updated_at": "2026-12-24T03:14:04.633533Z",
+      "updated_at": "2026-12-25T03:07:22.758199Z",
       "status": "failed",
-      "attempts": 1,
-      "last_error": "Unsupported number in summary prose",
-      "last_attempt_at": "2026-11-10T04:38:20.178849Z",
+      "attempts": 2,
+      "last_error": "Summary number missing from displayed findings",
+      "last_attempt_at": "2026-12-25T03:21:32.686790Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -64274,7 +64315,7 @@
         "pmid:42429579"
       ],
       "discovered_at": "2026-11-10T04:36:50.215401Z",
-      "updated_at": "2026-12-24T03:14:04.634229Z",
+      "updated_at": "2026-12-25T03:07:22.758944Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -64366,7 +64407,7 @@
         "pmid:42423133"
       ],
       "discovered_at": "2026-11-10T04:36:50.231507Z",
-      "updated_at": "2026-12-24T03:14:04.634469Z",
+      "updated_at": "2026-12-25T03:07:22.759191Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -64445,20 +64486,65 @@
         "pmid:42421602"
       ],
       "discovered_at": "2026-11-10T04:36:50.247245Z",
-      "updated_at": "2026-12-24T03:14:04.634732Z",
-      "status": "failed",
-      "attempts": 1,
-      "last_error": "Unsupported number in summary prose",
-      "last_attempt_at": "2026-11-10T04:38:55.126165Z",
-      "analysis": null,
-      "evidence_source": null,
-      "evidence_url": null,
-      "evidence_sha256": null,
-      "summary_generated_at": null,
-      "model": null,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "analysis_version": 0
+      "updated_at": "2026-12-25T03:07:22.759425Z",
+      "status": "processed",
+      "attempts": 2,
+      "last_error": null,
+      "last_attempt_at": "2026-12-25T03:24:07.328137Z",
+      "analysis": {
+        "clinical_relevance": "direct",
+        "relevance_reason": "이 연구는 incompletely excised canine soft tissue sarcomas 환자에서 surgery 단독 치료와 surgery 후 adjuvant electrochemotherapy(ECT) 치료의 국소 재발률과 재발까지 기간(time to recurrence)을 비교하여, ECT가 국소 종양 조절에 미치는 영향을 직접적으로 평가했습니다. 따라서 연구 대상과 개입이 임상 현장에 직접 관련 있습니다.",
+        "primary_category": "oncology",
+        "tags": [
+          "internal_medicine",
+          "oncology",
+          "soft_tissue_surgery"
+        ],
+        "species": [
+          "dog"
+        ],
+        "disease_or_topic": "canine incompletely excised soft tissue sarcomas",
+        "study_design": "retrospective",
+        "sample_size": 43,
+        "sample_size_quote": "Forty-three dogs met the inclusion criteria: 22 underwent surgery alone, and 21 surgery followed by adjuvant ECT.",
+        "objective": "incompletely excised cutaneous or subcutaneous low and intermediate-grade soft tissue sarcomas 환자에서 surgery alone과 surgery 후 adjuvant electrochemotherapy의 재발률과 재발까지 기간(time to recurrence)을 비교하고 ECT 관련 독성을 평가함.",
+        "study_methods": "한 종양학 센터에서 비전이(non-metastatic)이고 완전한 검사(staged)가 이루어진, 최소 10개월 추적 관찰 가능한 43마리 개의 진료 기록을 후향적으로 검토했다. 대상은 surgery alone군(22마리)과 surgery 후 adjuvant ECT군(21마리)으로 나누었다. ECT는 며칠 간격으로 두 세션, 각각 정맥 내 bleomycin 투여 후 biphasic pulse를 plate 전극을 사용해 전달하는 방식이었다. 주요 평가 변수는 국소 재발률과 Kaplan-Meier법을 이용한 재발까지 기간(time to recurrence)이었고, ECT의 국소 독성도 기록했다.",
+        "one_sentence_summary": "비전이, low 및 intermediate-grade soft tissue sarcomas를 가진 43마리 개를 대상으로 한 후향적 연구에서, 22마리는 surgery alone을 받았고 21마리는 surgery 후 adjuvant electrochemotherapy(ECT)를 받았다. 재발률은 surgery alone군에서 68.2%, ECT군에서 33.3%였고, Kaplan-Meier 분석 결과 ECT군에서 재발까지 기간이 유의하게 더 길었다(median 미도달 vs. 534일, p=0.044). 치료는 대체로 잘 견뎌졌으며, 38%에서 경한 일시적 국소 염증이 관찰되었다.",
+        "key_results": [
+          {
+            "result": "surgery alone 군에서는 국소 재발률이 68.2%였고, surgery 후 ECT 군에서는 33.3%였다.",
+            "evidence_quote": "Recurrence occurred in 68.2% and 33.3% of cases, respectively."
+          },
+          {
+            "result": "Kaplan-Meier 분석에서 ECT군의 재발까지 기간이 surgery alone군에 비해 유의하게 길었으며, median time to recurrence는 ECT군에서 도달하지 않았고 surgery alone군에서 534일이었다(p = 0.044).",
+            "evidence_quote": "Kaplan-Meier analysis showed a significantly longer TTR in the ECT group (median not reached vs. 534 days; p = 0.044)."
+          },
+          {
+            "result": "ECT 치료는 비교적 안전했으며, 개의 38%에서 경한 일시적 국소 염증이 관찰되었다.",
+            "evidence_quote": "Treatment was well tolerated, with mild transient local inflammation in 38% of dogs."
+          }
+        ],
+        "authors_conclusion": "ECT는 incompletely excised canine soft tissue sarcomas 치료 시 국소 종양 조절을 개선하는 안전하고 유망한 보조치료법임을 본 연구는 시사했다.",
+        "clinical_takeaway": "incompletely excised soft tissue sarcomas 환자에서 surgery 단독 처치와 비교했을 때, surgery 후 adjuvant electrochemotherapy 치료는 국소 재발률을 절반 이하로 낮추고 재발까지 시간을 유의하게 연장시켰습니다. 이 연구는 ECT가 안전하게 잘 견뎌지며 경한 국소 염증 외 심각한 독성은 드물다는 점도 보고했습니다. 따라서 불완전 절제된 종양의 국소 재발 위험을 줄이기 위해 ECT 보조치료를 고려할 수 있는 근거를 제공합니다. 그러나 후향적 연구이고 표본 크기가 제한적이라는 점에서, 다양한 병기와 조직학적 특성의 환자에 대한 일반화는 신중해야 하며, 추가 전향적 연구가 필요합니다.",
+        "limitations": [
+          "후향적 연구 설계로 인한 편향 가능성",
+          "표본 크기가 43마리로 비교적 작음",
+          "단일 센터에서 수행되어 외적 타당성 제한",
+          "장기적 추적 관찰 부족으로 일부 재발이나 부작용이 누락되었을 가능성",
+          "환자별 종양 조직학적 세부 및 추가 치료변수가 제한적으로 보고됨",
+          "abstract만 제공되어 구체적 세부방법 및 통계분석 정보 부족"
+        ],
+        "recommended": true,
+        "recommendation_reason": "연구가 임상에서 실제 incompletely excised canine soft tissue sarcomas 환자에 적용 가능한 치료법으로 electrochemotherapy의 안전성과 효과를 직접적으로 평가해, 보조치료로 적극 고려할 만한 합리적 근거를 제시함으로써, 임상 의사결정에 실질적인 참고가 되기 때문입니다."
+      },
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42421602/",
+      "evidence_sha256": "170dc92bccc3bc04be89e6fb412c0220ef11e7c320a9f50bfae3bbb0c2683bca",
+      "summary_generated_at": "2026-12-25T03:24:27.673849Z",
+      "model": "gpt-4.1-mini",
+      "input_tokens": 2557,
+      "output_tokens": 1203,
+      "analysis_version": 2
     },
     {
       "id": "doi:10.1111/vco.70086",
@@ -64483,7 +64569,7 @@
         "pmid:42405426"
       ],
       "discovered_at": "2026-11-10T04:36:50.263712Z",
-      "updated_at": "2026-12-24T03:14:04.634992Z",
+      "updated_at": "2026-12-25T03:07:22.759658Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -64566,11 +64652,11 @@
         "pmid:42400110"
       ],
       "discovered_at": "2026-11-10T04:36:50.281607Z",
-      "updated_at": "2026-12-24T03:14:04.635255Z",
+      "updated_at": "2026-12-25T03:07:22.759891Z",
       "status": "failed",
-      "attempts": 1,
-      "last_error": "Unsupported number in summary prose",
-      "last_attempt_at": "2026-11-10T04:39:18.555746Z",
+      "attempts": 2,
+      "last_error": "Korean prose requirement",
+      "last_attempt_at": "2026-12-25T03:25:18.724539Z",
       "analysis": null,
       "evidence_source": null,
       "evidence_url": null,
@@ -64604,7 +64690,7 @@
         "pmid:29105159"
       ],
       "discovered_at": "2026-11-10T04:36:52.133488Z",
-      "updated_at": "2026-12-24T03:14:48.954744Z",
+      "updated_at": "2026-12-25T03:20:50.679386Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64642,7 +64728,7 @@
         "pmid:28963729"
       ],
       "discovered_at": "2026-11-10T04:36:52.150777Z",
-      "updated_at": "2026-12-24T03:14:48.955254Z",
+      "updated_at": "2026-12-25T03:20:50.679873Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64680,7 +64766,7 @@
         "pmid:28961336"
       ],
       "discovered_at": "2026-11-10T04:36:52.164594Z",
-      "updated_at": "2026-12-24T03:14:48.954987Z",
+      "updated_at": "2026-12-25T03:20:50.679632Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64718,7 +64804,7 @@
         "pmid:28804957"
       ],
       "discovered_at": "2026-11-10T04:36:52.180931Z",
-      "updated_at": "2026-12-24T03:14:48.955504Z",
+      "updated_at": "2026-12-25T03:20:50.680132Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64756,7 +64842,7 @@
         "pmid:28391649"
       ],
       "discovered_at": "2026-11-10T04:36:52.197926Z",
-      "updated_at": "2026-12-24T03:14:48.956007Z",
+      "updated_at": "2026-12-25T03:20:50.680614Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64794,7 +64880,7 @@
         "pmid:28158899"
       ],
       "discovered_at": "2026-11-10T04:36:52.211468Z",
-      "updated_at": "2026-12-24T03:14:48.956519Z",
+      "updated_at": "2026-12-25T03:20:50.681093Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64832,7 +64918,7 @@
         "pmid:27770509"
       ],
       "discovered_at": "2026-11-10T04:36:52.227968Z",
-      "updated_at": "2026-12-24T03:14:48.956764Z",
+      "updated_at": "2026-12-25T03:20:50.681323Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64870,7 +64956,7 @@
         "pmid:26192742"
       ],
       "discovered_at": "2026-11-10T04:36:52.244248Z",
-      "updated_at": "2026-12-24T03:14:48.974469Z",
+      "updated_at": "2026-12-25T03:20:50.697681Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64908,7 +64994,7 @@
         "pmid:25871966"
       ],
       "discovered_at": "2026-11-10T04:36:52.257758Z",
-      "updated_at": "2026-12-24T03:14:48.974764Z",
+      "updated_at": "2026-12-25T03:20:50.697962Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -64946,7 +65032,7 @@
         "pmid:43008074"
       ],
       "discovered_at": "2026-11-11T02:46:05.824598Z",
-      "updated_at": "2026-12-24T03:13:59.721376Z",
+      "updated_at": "2026-12-25T03:06:38.493633Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -65021,7 +65107,7 @@
         "pmid:43008073"
       ],
       "discovered_at": "2026-11-11T02:46:05.840106Z",
-      "updated_at": "2026-12-24T03:14:04.620951Z",
+      "updated_at": "2026-12-25T03:07:22.745518Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -65059,7 +65145,7 @@
         "pmid:43008072"
       ],
       "discovered_at": "2026-11-11T02:46:05.855603Z",
-      "updated_at": "2026-12-24T03:13:59.724258Z",
+      "updated_at": "2026-12-25T03:07:22.742208Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -65097,7 +65183,7 @@
         "pmid:43008071"
       ],
       "discovered_at": "2026-11-11T02:46:05.870359Z",
-      "updated_at": "2026-12-24T03:14:04.617930Z",
+      "updated_at": "2026-12-25T03:06:38.498549Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -65135,7 +65221,7 @@
         "pmid:43008070"
       ],
       "discovered_at": "2026-11-11T02:46:05.886890Z",
-      "updated_at": "2026-12-24T03:13:59.725709Z",
+      "updated_at": "2026-12-25T03:03:12.002543Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65173,7 +65259,7 @@
         "pmid:43006832"
       ],
       "discovered_at": "2026-11-11T02:46:05.901167Z",
-      "updated_at": "2026-12-24T03:13:59.724489Z",
+      "updated_at": "2026-12-25T03:07:22.742456Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -65211,7 +65297,7 @@
         "pmid:43016161"
       ],
       "discovered_at": "2026-11-13T03:24:38.014631Z",
-      "updated_at": "2026-12-24T03:13:59.721104Z",
+      "updated_at": "2026-12-25T03:06:38.493400Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65249,7 +65335,7 @@
         "pmid:43016160"
       ],
       "discovered_at": "2026-11-13T03:24:38.030355Z",
-      "updated_at": "2026-12-24T03:14:04.620687Z",
+      "updated_at": "2026-12-25T03:07:22.745276Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65287,7 +65373,7 @@
         "pmid:43013985"
       ],
       "discovered_at": "2026-11-13T03:24:38.044776Z",
-      "updated_at": "2026-12-24T03:14:04.628487Z",
+      "updated_at": "2026-12-25T03:07:22.753140Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -65325,7 +65411,7 @@
         "pmid:43013983"
       ],
       "discovered_at": "2026-11-13T03:24:38.058784Z",
-      "updated_at": "2026-12-24T03:14:04.626868Z",
+      "updated_at": "2026-12-25T03:07:22.751702Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "schema_:value_error",
@@ -65363,7 +65449,7 @@
         "pmid:43013978"
       ],
       "discovered_at": "2026-11-13T03:24:38.076124Z",
-      "updated_at": "2026-12-24T03:14:04.627552Z",
+      "updated_at": "2026-12-25T03:07:22.752179Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -65448,7 +65534,7 @@
         "pmid:43013976"
       ],
       "discovered_at": "2026-11-13T03:24:38.091037Z",
-      "updated_at": "2026-12-24T03:14:04.626642Z",
+      "updated_at": "2026-12-25T03:07:22.751469Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65486,7 +65572,7 @@
         "pmid:43013973"
       ],
       "discovered_at": "2026-11-13T03:24:38.105618Z",
-      "updated_at": "2026-12-24T03:14:04.627778Z",
+      "updated_at": "2026-12-25T03:07:22.752409Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -65524,7 +65610,7 @@
         "pmid:43013972"
       ],
       "discovered_at": "2026-11-13T03:24:38.122731Z",
-      "updated_at": "2026-12-24T03:14:04.627094Z",
+      "updated_at": "2026-12-25T03:07:22.751931Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65562,7 +65648,7 @@
         "pmid:40749724"
       ],
       "discovered_at": "2026-11-13T03:24:40.927478Z",
-      "updated_at": "2026-12-24T03:14:38.685222Z",
+      "updated_at": "2026-12-25T03:18:06.777528Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65600,7 +65686,7 @@
         "pmid:34286913"
       ],
       "discovered_at": "2026-11-13T03:24:41.495854Z",
-      "updated_at": "2026-12-24T03:14:38.696578Z",
+      "updated_at": "2026-12-25T03:20:50.666188Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65638,7 +65724,7 @@
         "pmid:31661586"
       ],
       "discovered_at": "2026-11-13T03:24:41.514725Z",
-      "updated_at": "2026-12-24T03:14:48.951613Z",
+      "updated_at": "2026-12-25T03:20:50.676404Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65676,7 +65762,7 @@
         "pmid:31317600"
       ],
       "discovered_at": "2026-11-13T03:24:41.531452Z",
-      "updated_at": "2026-12-24T03:14:48.953168Z",
+      "updated_at": "2026-12-25T03:20:50.677858Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -65714,7 +65800,7 @@
         "pmid:42089719"
       ],
       "discovered_at": "2026-11-13T03:24:47.298769Z",
-      "updated_at": "2026-12-24T03:14:08.577948Z",
+      "updated_at": "2026-12-25T03:09:20.156877Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -65752,7 +65838,7 @@
         "pmid:42089720"
       ],
       "discovered_at": "2026-11-13T03:24:47.315958Z",
-      "updated_at": "2026-12-24T03:14:08.580304Z",
+      "updated_at": "2026-12-25T03:09:20.158963Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -65815,7 +65901,7 @@
         "pmid:42089721"
       ],
       "discovered_at": "2026-11-13T03:24:47.334672Z",
-      "updated_at": "2026-12-24T03:14:08.582373Z",
+      "updated_at": "2026-12-25T03:09:20.160627Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -65924,7 +66010,7 @@
         "pmid:43023324"
       ],
       "discovered_at": "2026-11-14T03:12:25.473496Z",
-      "updated_at": "2026-12-24T03:13:59.715860Z",
+      "updated_at": "2026-12-25T03:06:38.487887Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -65962,7 +66048,7 @@
         "pmid:43021594"
       ],
       "discovered_at": "2026-11-14T03:12:25.487114Z",
-      "updated_at": "2026-12-24T03:13:59.722619Z",
+      "updated_at": "2026-12-25T03:06:38.496056Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -66000,7 +66086,7 @@
         "pmid:43021593"
       ],
       "discovered_at": "2026-11-14T03:12:25.499655Z",
-      "updated_at": "2026-12-24T03:13:59.720868Z",
+      "updated_at": "2026-12-25T03:06:38.493151Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -66090,7 +66176,7 @@
         "pmid:43021592"
       ],
       "discovered_at": "2026-11-14T03:12:25.512825Z",
-      "updated_at": "2026-12-24T03:14:04.620442Z",
+      "updated_at": "2026-12-25T03:07:22.745027Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -66128,7 +66214,7 @@
         "pmid:43021591"
       ],
       "discovered_at": "2026-11-14T03:12:25.524797Z",
-      "updated_at": "2026-12-24T03:13:59.724020Z",
+      "updated_at": "2026-12-25T03:07:22.741940Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -66209,7 +66295,7 @@
         "pmid:40413720"
       ],
       "discovered_at": "2026-11-14T03:12:28.890094Z",
-      "updated_at": "2026-12-24T03:14:38.682861Z",
+      "updated_at": "2026-12-25T03:18:06.775288Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -66247,7 +66333,7 @@
         "pmid:35263279"
       ],
       "discovered_at": "2026-11-14T03:12:28.905437Z",
-      "updated_at": "2026-12-24T03:14:48.951336Z",
+      "updated_at": "2026-12-25T03:20:50.676161Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -66285,7 +66371,7 @@
         "pmid:43031315"
       ],
       "discovered_at": "2026-11-15T02:38:23.410326Z",
-      "updated_at": "2026-12-24T03:13:59.715624Z",
+      "updated_at": "2026-12-25T03:06:38.487648Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -66382,7 +66468,7 @@
         "pmid:43031287"
       ],
       "discovered_at": "2026-11-15T02:38:23.421908Z",
-      "updated_at": "2026-12-24T03:13:59.716332Z",
+      "updated_at": "2026-12-25T03:06:38.488370Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -66420,7 +66506,7 @@
         "pmid:43031276"
       ],
       "discovered_at": "2026-11-15T02:38:23.431840Z",
-      "updated_at": "2026-12-24T03:13:59.716092Z",
+      "updated_at": "2026-12-25T03:06:38.488134Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -66458,7 +66544,7 @@
         "pmid:43031273"
       ],
       "discovered_at": "2026-11-15T02:38:23.443426Z",
-      "updated_at": "2026-12-24T03:13:59.714101Z",
+      "updated_at": "2026-12-25T03:06:38.486399Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -66496,7 +66582,7 @@
         "pmid:43031255"
       ],
       "discovered_at": "2026-11-15T02:38:23.456524Z",
-      "updated_at": "2026-12-24T03:13:59.714868Z",
+      "updated_at": "2026-12-25T03:06:38.487165Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -66534,7 +66620,7 @@
         "pmid:43031242"
       ],
       "discovered_at": "2026-11-15T02:38:23.469196Z",
-      "updated_at": "2026-12-24T03:13:59.714605Z",
+      "updated_at": "2026-12-25T03:06:38.486904Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -66572,7 +66658,7 @@
         "pmid:43025439"
       ],
       "discovered_at": "2026-11-15T02:38:23.478846Z",
-      "updated_at": "2026-12-24T03:14:08.583561Z",
+      "updated_at": "2026-12-25T03:09:20.162092Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -66610,7 +66696,7 @@
         "pmid:43025060"
       ],
       "discovered_at": "2026-11-15T02:38:23.491415Z",
-      "updated_at": "2026-12-24T03:14:04.626178Z",
+      "updated_at": "2026-12-25T03:07:22.750978Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -66648,7 +66734,7 @@
         "pmid:43025059"
       ],
       "discovered_at": "2026-11-15T02:38:23.502282Z",
-      "updated_at": "2026-12-24T03:14:04.625728Z",
+      "updated_at": "2026-12-25T03:07:22.750460Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -66686,7 +66772,7 @@
         "pmid:43025058"
       ],
       "discovered_at": "2026-11-15T02:38:23.514155Z",
-      "updated_at": "2026-12-24T03:14:04.625503Z",
+      "updated_at": "2026-12-25T03:07:22.750212Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -66724,7 +66810,7 @@
         "pmid:43025057"
       ],
       "discovered_at": "2026-11-15T02:38:23.527263Z",
-      "updated_at": "2026-12-24T03:14:04.625033Z",
+      "updated_at": "2026-12-25T03:07:22.749717Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -66762,7 +66848,7 @@
         "pmid:43025056"
       ],
       "discovered_at": "2026-11-15T02:38:23.538762Z",
-      "updated_at": "2026-12-24T03:14:04.627327Z",
+      "updated_at": "2026-12-25T03:07:22.752639Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -66800,7 +66886,7 @@
         "pmid:43025055"
       ],
       "discovered_at": "2026-11-15T02:38:23.549741Z",
-      "updated_at": "2026-12-24T03:14:04.625272Z",
+      "updated_at": "2026-12-25T03:07:22.749946Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -66892,7 +66978,7 @@
         "pmid:43025054"
       ],
       "discovered_at": "2026-11-15T02:38:23.561614Z",
-      "updated_at": "2026-12-24T03:14:04.626416Z",
+      "updated_at": "2026-12-25T03:07:22.751232Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -66930,7 +67016,7 @@
         "pmid:42155477"
       ],
       "discovered_at": "2026-11-15T02:38:26.240268Z",
-      "updated_at": "2026-12-24T03:14:38.685522Z",
+      "updated_at": "2026-12-25T03:18:06.777762Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -67018,7 +67104,7 @@
         "pmid:42140230"
       ],
       "discovered_at": "2026-11-15T02:38:26.256983Z",
-      "updated_at": "2026-12-24T03:14:38.685790Z",
+      "updated_at": "2026-12-25T03:18:06.778045Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -67106,20 +67192,72 @@
         "pmid:41825482"
       ],
       "discovered_at": "2026-11-15T02:38:26.275243Z",
-      "updated_at": "2026-12-24T03:14:38.686524Z",
-      "status": "pending",
-      "attempts": 0,
+      "updated_at": "2026-12-25T03:18:06.778805Z",
+      "status": "processed",
+      "attempts": 1,
       "last_error": null,
-      "last_attempt_at": null,
-      "analysis": null,
-      "evidence_source": null,
-      "evidence_url": null,
-      "evidence_sha256": null,
-      "summary_generated_at": null,
-      "model": null,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "analysis_version": 0
+      "last_attempt_at": "2026-12-25T03:23:42.724508Z",
+      "analysis": {
+        "clinical_relevance": "direct",
+        "relevance_reason": "이 연구는 개의 고관절 스트레스 방사선 촬영 시 사용되는 네 가지 서로 다른 sedation/anaesthesia protocol을 비교하여 직접적인 임상적 영향을 평가하였기 때문에 직접적인 연관성이 있습니다.",
+        "primary_category": "internal_medicine",
+        "tags": [
+          "internal_medicine",
+          "anesthesia",
+          "orthopedics",
+          "emergency_critical_care"
+        ],
+        "species": [
+          "dog"
+        ],
+        "disease_or_topic": "canine hip dysplasia stress radiography sedation protocols",
+        "study_design": "prospective",
+        "sample_size": 10,
+        "sample_size_quote": "Ten Beagle dogs were randomly assigned",
+        "objective": "개의 고관절 스트레스 방사선 촬영 시 최대 laxity index에 대한 sedation/anaesthesia protocol의 영향을 평가하는 것입니다.",
+        "study_methods": "총 10마리의 Beagle 개가 무작위로 네 가지 서로 다른 sedation/anaesthesia protocol 하에서 세 차례의 스트레스 방사선 촬영을 받도록 배정되었습니다. 각 프로토콜마다 체온, 심박수, 호흡수 등의 생리학적 지표와 절차의 용이성 그리고 laxity index가 평가되었습니다.",
+        "one_sentence_summary": "10마리 Beagle 개를 대상으로 네 가지 sedation/anaesthesia protocol (A: dexmedetomidine/butorphanol, B: dexmedetomidine/butorphanol/midazolam, C: dexmedetomidine/ketamine, D: dexmedetomidine/propofol)을 무작위로 교차 적용하며 고관절 스트레스 방사선 촬영 시 최대 laxity index와 절차 용이성을 평가했습니다. 모든 프로토콜에서 주요 생리적 지표는 정상 범위 내에 있었으나 protocol C에서 한 마리가 발작을 경험하였고, protocol A와 B에서는 laxity 지수의 plateau phase가 확인되었습니다. 전반적으로 protocol B가 가장 높은 점수를 받으며 이상 반응 없이 최적의 sedation 프로토콜로 나타났습니다.",
+        "key_results": [
+          {
+            "result": "모든 protocol에서 체온, 심박수, 호흡수는 정상 범위 내에 유지되었다.",
+            "evidence_quote": "Parameters such as temperature, heart rate and respiratory rate remained within normal ranges for all protocols."
+          },
+          {
+            "result": "protocol C에서 dexmedetomidine과 ketamine 조합 사용 후 한 마리가 발작을 경험하였다.",
+            "evidence_quote": "One dog experienced a seizure after dexmedetomidine and ketamine sedation (protocol C)."
+          },
+          {
+            "result": "protocol B와 A는 절차의 용이성 면에서 protocol C와 D보다 유의미하게 더 좋은 평가를 받았다.",
+            "evidence_quote": "Protocol B (dexmedetomidine/butorphanol/midazolam) and protocol A (dexmedetomidine/butorphanol) scored significantly better than protocol C (dexmedetomidine/ketamine) and D (dexmedetomidine/propofol) in various aspects of ease of the procedure."
+          },
+          {
+            "result": "최대 laxity 지수는 protocol A, B, D에서 유사하였으나 plateau phase는 A와 B에서만 관찰되었다.",
+            "evidence_quote": "While the maximum laxity was similar between protocols A, B and D, only in protocols A and B, a plateau phase was reached."
+          },
+          {
+            "result": "protocol B가 전반적으로 가장 우수한 점수를 받았다.",
+            "evidence_quote": "Overall, protocols A and B performed similarly; the best scores were, however, consistently allocated to protocol B."
+          }
+        ],
+        "authors_conclusion": "고관절 스트레스 방사선 촬영 시 dexmedetomidine, butorphanol, midazolam 조합의 sedation protocol이 실용적이고 높은 laxity index를 제공하며 부작용이 없는 가장 바람직한 방법으로 평가된다.",
+        "clinical_takeaway": "개의 고관절 스트레스 방사선 촬영 시 선택하는 sedation protocol은 검사 정확도와 환자 안전에 매우 중요합니다. 이 연구에서 dexmedetomidine, butorphanol, midazolam 세 약물을 조합한 protocol B가 가장 우수한 절차의 용이성과 안정성을 보였으며, 최대 laxity index도 높아 임상에서 이상적인 선택이 될 수 있음을 시사합니다. 다만, 발작 등의 중대한 부작용은 ketamine 조합 프로토콜에서 관찰되어 주의가 필요합니다. 본 연구는 소수의 Beagle 개 대상이고 교차 시험 디자인이므로 다양한 품종과 임상 환경으로 확대 적용 시 신중한 해석이 요구됩니다. 따라서 protocol B는 고관절 이형성증 스트레스 촬영의 sedative로 유력하나, 환자 상태에 따라 맞춤 선택이 필요합니다.",
+        "limitations": [
+          "연구 대상이 10마리 Beagle 개로 제한되어 품종 간 차이가 반영되지 않았다.",
+          "세 차례의 교차 시험이였으나 해당 연구의 통계power나 장기적 부작용 평가는 언급되지 않았다.",
+          "abstract-only evidence로 상세한 프로토콜 용량 및 부작용 관리 방법 등이 부족하다.",
+          "임상 현장 다양한 환자군 적용 가능성 및 외부 타당도는 평가되지 않았다."
+        ],
+        "recommended": true,
+        "recommendation_reason": "본 연구는 개 고관절 스트레스 방사선 촬영에 직접 적용 가능한 여러 sedation protocol을 비교 분석하여, 명확한 부작용 사례와 작업 용이성 및 검사 지표 차이를 제시하였습니다. 이는 임상에서 sedation 선택 시 중요한 근거로써 활용 가능하며, 구체적 조합을 제시해 사용을 권장할 만합니다."
+      },
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41825482/",
+      "evidence_sha256": "67b4e768f0cebf43d9e49e50a6d641c481accb3ec722dadfc79daaf720a233ca",
+      "summary_generated_at": "2026-12-25T03:24:07.014712Z",
+      "model": "gpt-4.1-mini",
+      "input_tokens": 2562,
+      "output_tokens": 1200,
+      "analysis_version": 2
     },
     {
       "id": "doi:10.1055/a-2817-6823",
@@ -67144,7 +67282,7 @@
         "pmid:41812685"
       ],
       "discovered_at": "2026-11-15T02:38:27.091475Z",
-      "updated_at": "2026-12-24T03:14:38.686758Z",
+      "updated_at": "2026-12-25T03:18:06.779071Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67182,7 +67320,7 @@
         "pmid:41794045"
       ],
       "discovered_at": "2026-11-15T02:38:27.105156Z",
-      "updated_at": "2026-12-24T03:14:38.686995Z",
+      "updated_at": "2026-12-25T03:18:06.779338Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67220,7 +67358,7 @@
         "pmid:41734783"
       ],
       "discovered_at": "2026-11-15T02:38:27.119330Z",
-      "updated_at": "2026-12-24T03:14:38.687287Z",
+      "updated_at": "2026-12-25T03:18:06.779592Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67258,7 +67396,7 @@
         "pmid:41539332"
       ],
       "discovered_at": "2026-11-15T02:38:27.131715Z",
-      "updated_at": "2026-12-24T03:14:38.688060Z",
+      "updated_at": "2026-12-25T03:18:06.780386Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67296,7 +67434,7 @@
         "pmid:41490877"
       ],
       "discovered_at": "2026-11-15T02:38:27.143722Z",
-      "updated_at": "2026-12-24T03:14:38.688307Z",
+      "updated_at": "2026-12-25T03:18:06.780639Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67334,7 +67472,7 @@
         "pmid:43036113"
       ],
       "discovered_at": "2026-11-17T05:04:00.559010Z",
-      "updated_at": "2026-12-24T03:13:59.704469Z",
+      "updated_at": "2026-12-25T03:06:38.476218Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -67372,7 +67510,7 @@
         "pmid:43035927"
       ],
       "discovered_at": "2026-11-17T05:04:00.574323Z",
-      "updated_at": "2026-12-24T03:13:59.712949Z",
+      "updated_at": "2026-12-25T03:06:38.485155Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67410,7 +67548,7 @@
         "pmid:43035099"
       ],
       "discovered_at": "2026-11-17T05:04:00.588785Z",
-      "updated_at": "2026-12-24T03:14:08.583324Z",
+      "updated_at": "2026-12-25T03:09:20.161849Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -67448,7 +67586,7 @@
         "pmid:42431237"
       ],
       "discovered_at": "2026-11-17T05:04:02.394027Z",
-      "updated_at": "2026-12-24T03:14:22.727915Z",
+      "updated_at": "2026-12-25T03:13:06.304922Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67486,7 +67624,7 @@
         "pmid:42385783"
       ],
       "discovered_at": "2026-11-17T05:04:03.889260Z",
-      "updated_at": "2026-12-24T03:14:22.729931Z",
+      "updated_at": "2026-12-25T03:13:06.306727Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -67524,7 +67662,7 @@
         "pmid:42385770"
       ],
       "discovered_at": "2026-11-17T05:04:03.902364Z",
-      "updated_at": "2026-12-24T03:14:22.730683Z",
+      "updated_at": "2026-12-25T03:13:06.307705Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -67562,7 +67700,7 @@
         "pmid:43040871"
       ],
       "discovered_at": "2026-11-18T04:17:40.464715Z",
-      "updated_at": "2026-12-24T03:13:59.713416Z",
+      "updated_at": "2026-12-25T03:06:38.485391Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -67600,7 +67738,7 @@
         "pmid:43040794"
       ],
       "discovered_at": "2026-11-18T04:17:40.481052Z",
-      "updated_at": "2026-12-24T03:13:59.713872Z",
+      "updated_at": "2026-12-25T03:06:38.486138Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -67695,7 +67833,7 @@
         "pmid:43049541"
       ],
       "discovered_at": "2026-11-19T04:10:25.969301Z",
-      "updated_at": "2026-12-24T03:13:59.712489Z",
+      "updated_at": "2026-12-25T03:06:38.484671Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -67733,7 +67871,7 @@
         "pmid:43046768"
       ],
       "discovered_at": "2026-11-19T04:10:25.982737Z",
-      "updated_at": "2026-12-24T03:13:59.704221Z",
+      "updated_at": "2026-12-25T03:06:38.475966Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -67825,7 +67963,7 @@
         "pmid:43045463"
       ],
       "discovered_at": "2026-11-19T04:10:25.995251Z",
-      "updated_at": "2026-12-24T03:13:59.715380Z",
+      "updated_at": "2026-12-25T03:06:38.487410Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -67863,7 +68001,7 @@
         "pmid:43044246"
       ],
       "discovered_at": "2026-11-19T04:10:26.005632Z",
-      "updated_at": "2026-12-24T03:14:04.623326Z",
+      "updated_at": "2026-12-25T03:07:22.747947Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -67901,7 +68039,7 @@
         "pmid:43044244"
       ],
       "discovered_at": "2026-11-19T04:10:26.017462Z",
-      "updated_at": "2026-12-24T03:14:04.622398Z",
+      "updated_at": "2026-12-25T03:07:22.746975Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -67939,7 +68077,7 @@
         "pmid:43044241"
       ],
       "discovered_at": "2026-11-19T04:10:26.029349Z",
-      "updated_at": "2026-12-24T03:14:04.622157Z",
+      "updated_at": "2026-12-25T03:07:22.746728Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -67977,7 +68115,7 @@
         "pmid:43044239"
       ],
       "discovered_at": "2026-11-19T04:10:26.040244Z",
-      "updated_at": "2026-12-24T03:14:04.622856Z",
+      "updated_at": "2026-12-25T03:07:22.747460Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -68015,7 +68153,7 @@
         "pmid:43044233"
       ],
       "discovered_at": "2026-11-19T04:10:26.050700Z",
-      "updated_at": "2026-12-24T03:14:04.623086Z",
+      "updated_at": "2026-12-25T03:07:22.747689Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -68053,7 +68191,7 @@
         "pmid:43044232"
       ],
       "discovered_at": "2026-11-19T04:10:26.062121Z",
-      "updated_at": "2026-12-24T03:14:04.622626Z",
+      "updated_at": "2026-12-25T03:07:22.747224Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -68091,7 +68229,7 @@
         "pmid:43055506"
       ],
       "discovered_at": "2026-11-20T03:58:06.660888Z",
-      "updated_at": "2026-12-24T03:13:59.722378Z",
+      "updated_at": "2026-12-25T03:06:38.495777Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -68129,7 +68267,7 @@
         "pmid:43055505"
       ],
       "discovered_at": "2026-11-20T03:58:06.674575Z",
-      "updated_at": "2026-12-24T03:13:59.720633Z",
+      "updated_at": "2026-12-25T03:06:38.492908Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -68213,7 +68351,7 @@
         "pmid:43055504"
       ],
       "discovered_at": "2026-11-20T03:58:06.687055Z",
-      "updated_at": "2026-12-24T03:14:04.620196Z",
+      "updated_at": "2026-12-25T03:07:22.744759Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68251,7 +68389,7 @@
         "pmid:43050781"
       ],
       "discovered_at": "2026-11-20T03:58:06.697564Z",
-      "updated_at": "2026-12-24T03:14:04.624803Z",
+      "updated_at": "2026-12-25T03:07:22.749485Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -68289,7 +68427,7 @@
         "pmid:43062967"
       ],
       "discovered_at": "2026-11-21T03:57:25.447806Z",
-      "updated_at": "2026-12-24T03:13:59.720148Z",
+      "updated_at": "2026-12-25T03:06:38.492441Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -68327,7 +68465,7 @@
         "pmid:43062029"
       ],
       "discovered_at": "2026-11-21T03:57:25.462145Z",
-      "updated_at": "2026-12-24T03:14:04.617683Z",
+      "updated_at": "2026-12-25T03:06:38.498313Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -68365,7 +68503,7 @@
         "pmid:43062028"
       ],
       "discovered_at": "2026-11-21T03:57:25.475227Z",
-      "updated_at": "2026-12-24T03:13:59.720396Z",
+      "updated_at": "2026-12-25T03:06:38.492674Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -68403,7 +68541,7 @@
         "pmid:43059157"
       ],
       "discovered_at": "2026-11-21T03:57:25.488621Z",
-      "updated_at": "2026-12-24T03:13:59.712260Z",
+      "updated_at": "2026-12-25T03:06:38.484428Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -68487,7 +68625,7 @@
         "pmid:43057293"
       ],
       "discovered_at": "2026-11-21T03:57:25.501598Z",
-      "updated_at": "2026-12-24T03:13:59.703980Z",
+      "updated_at": "2026-12-25T03:06:38.475720Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -68525,7 +68663,7 @@
         "pmid:43057291"
       ],
       "discovered_at": "2026-11-21T03:57:25.514458Z",
-      "updated_at": "2026-12-24T03:14:08.576905Z",
+      "updated_at": "2026-12-25T03:09:20.155557Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -68609,7 +68747,7 @@
         "pmid:38779941"
       ],
       "discovered_at": "2026-11-21T03:57:28.159743Z",
-      "updated_at": "2026-12-24T03:14:38.686289Z",
+      "updated_at": "2026-12-25T03:18:06.778549Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68647,7 +68785,7 @@
         "pmid:43063984"
       ],
       "discovered_at": "2026-11-22T03:09:12.145507Z",
-      "updated_at": "2026-12-24T03:14:08.577170Z",
+      "updated_at": "2026-12-25T03:09:20.155801Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -68685,7 +68823,7 @@
         "pmid:41806484"
       ],
       "discovered_at": "2026-11-22T03:09:14.726328Z",
-      "updated_at": "2026-12-24T03:14:22.754377Z",
+      "updated_at": "2026-12-25T03:13:06.327258Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68723,7 +68861,7 @@
         "pmid:33165966"
       ],
       "discovered_at": "2026-11-22T03:09:15.665840Z",
-      "updated_at": "2026-12-24T03:14:48.951868Z",
+      "updated_at": "2026-12-25T03:20:50.676642Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68761,7 +68899,7 @@
         "pmid:33026128"
       ],
       "discovered_at": "2026-11-22T03:09:15.677730Z",
-      "updated_at": "2026-12-24T03:14:48.952115Z",
+      "updated_at": "2026-12-25T03:20:50.676877Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68799,7 +68937,7 @@
         "pmid:32935881"
       ],
       "discovered_at": "2026-11-22T03:09:15.690333Z",
-      "updated_at": "2026-12-24T03:14:48.952373Z",
+      "updated_at": "2026-12-25T03:20:50.677123Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68837,7 +68975,7 @@
         "pmid:32415794"
       ],
       "discovered_at": "2026-11-22T03:09:15.704408Z",
-      "updated_at": "2026-12-24T03:14:48.952618Z",
+      "updated_at": "2026-12-25T03:20:50.677360Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68875,7 +69013,7 @@
         "pmid:31650629"
       ],
       "discovered_at": "2026-11-22T03:09:15.718338Z",
-      "updated_at": "2026-12-24T03:14:48.952875Z",
+      "updated_at": "2026-12-25T03:20:50.677591Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68913,7 +69051,7 @@
         "pmid:30990928"
       ],
       "discovered_at": "2026-11-22T03:09:16.558444Z",
-      "updated_at": "2026-12-24T03:14:48.953452Z",
+      "updated_at": "2026-12-25T03:20:50.678124Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68951,7 +69089,7 @@
         "pmid:30835925"
       ],
       "discovered_at": "2026-11-22T03:09:16.572510Z",
-      "updated_at": "2026-12-24T03:14:48.953711Z",
+      "updated_at": "2026-12-25T03:20:50.678372Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -68989,7 +69127,7 @@
         "pmid:30793806"
       ],
       "discovered_at": "2026-11-22T03:09:16.583368Z",
-      "updated_at": "2026-12-24T03:14:48.953974Z",
+      "updated_at": "2026-12-25T03:20:50.678608Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69027,7 +69165,7 @@
         "pmid:30666754"
       ],
       "discovered_at": "2026-11-22T03:09:16.595305Z",
-      "updated_at": "2026-12-24T03:14:48.954225Z",
+      "updated_at": "2026-12-25T03:20:50.678869Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69065,7 +69203,7 @@
         "pmid:30623495"
       ],
       "discovered_at": "2026-11-22T03:09:16.608797Z",
-      "updated_at": "2026-12-24T03:14:48.954490Z",
+      "updated_at": "2026-12-25T03:20:50.679143Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69103,7 +69241,7 @@
         "pmid:43067102"
       ],
       "discovered_at": "2026-11-23T03:42:33.818346Z",
-      "updated_at": "2026-12-24T03:14:04.625953Z",
+      "updated_at": "2026-12-25T03:07:22.750728Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -69141,7 +69279,7 @@
         "pmid:43067100"
       ],
       "discovered_at": "2026-11-23T03:42:33.828983Z",
-      "updated_at": "2026-12-24T03:14:04.624332Z",
+      "updated_at": "2026-12-25T03:07:22.748992Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -69179,7 +69317,7 @@
         "pmid:43067098"
       ],
       "discovered_at": "2026-11-23T03:42:33.843070Z",
-      "updated_at": "2026-12-24T03:14:04.624571Z",
+      "updated_at": "2026-12-25T03:07:22.749249Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -69217,7 +69355,7 @@
         "pmid:43067097"
       ],
       "discovered_at": "2026-11-23T03:42:33.857539Z",
-      "updated_at": "2026-12-24T03:14:04.624073Z",
+      "updated_at": "2026-12-25T03:07:22.748730Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -69255,7 +69393,7 @@
         "pmid:41035374"
       ],
       "discovered_at": "2026-11-23T03:42:36.646209Z",
-      "updated_at": "2026-12-24T03:14:22.752639Z",
+      "updated_at": "2026-12-25T03:13:06.325730Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69293,7 +69431,7 @@
         "pmid:39915894"
       ],
       "discovered_at": "2026-11-23T03:42:36.665231Z",
-      "updated_at": "2026-12-24T03:14:38.684438Z",
+      "updated_at": "2026-12-25T03:18:06.776806Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69331,7 +69469,7 @@
         "pmid:38961691"
       ],
       "discovered_at": "2026-11-23T03:42:36.680821Z",
-      "updated_at": "2026-12-24T03:14:38.686033Z",
+      "updated_at": "2026-12-25T03:18:06.778305Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69369,7 +69507,7 @@
         "pmid:38465850"
       ],
       "discovered_at": "2026-11-23T03:42:36.694836Z",
-      "updated_at": "2026-12-24T03:14:38.687815Z",
+      "updated_at": "2026-12-25T03:18:06.780124Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69407,7 +69545,7 @@
         "pmid:37592810"
       ],
       "discovered_at": "2026-11-23T03:42:36.708975Z",
-      "updated_at": "2026-12-24T03:14:38.687560Z",
+      "updated_at": "2026-12-25T03:18:06.779852Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69445,7 +69583,7 @@
         "pmid:37526594"
       ],
       "discovered_at": "2026-11-23T03:42:36.722785Z",
-      "updated_at": "2026-12-24T03:14:38.689051Z",
+      "updated_at": "2026-12-25T03:18:06.781673Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69483,7 +69621,7 @@
         "pmid:37208839"
       ],
       "discovered_at": "2026-11-23T03:42:36.736495Z",
-      "updated_at": "2026-12-24T03:14:38.689566Z",
+      "updated_at": "2026-12-25T03:18:06.781914Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69521,7 +69659,7 @@
         "pmid:36689101"
       ],
       "discovered_at": "2026-11-23T03:42:36.749981Z",
-      "updated_at": "2026-12-24T03:14:38.695659Z",
+      "updated_at": "2026-12-25T03:18:06.788330Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69559,7 +69697,7 @@
         "pmid:35484990"
       ],
       "discovered_at": "2026-11-23T03:42:36.762690Z",
-      "updated_at": "2026-12-24T03:14:38.697030Z",
+      "updated_at": "2026-12-25T03:20:50.667101Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69597,7 +69735,7 @@
         "pmid:34952995"
       ],
       "discovered_at": "2026-11-23T03:42:37.373423Z",
-      "updated_at": "2026-12-24T03:14:38.697308Z",
+      "updated_at": "2026-12-25T03:20:50.667356Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69635,7 +69773,7 @@
         "pmid:33427378"
       ],
       "discovered_at": "2026-11-23T03:42:37.388218Z",
-      "updated_at": "2026-12-24T03:14:48.942195Z",
+      "updated_at": "2026-12-25T03:20:50.667602Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69673,7 +69811,7 @@
         "pmid:43073020"
       ],
       "discovered_at": "2026-11-24T06:56:53.372971Z",
-      "updated_at": "2026-12-24T03:13:59.713177Z",
+      "updated_at": "2026-12-25T03:06:38.485626Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -69757,7 +69895,7 @@
         "pmid:43072739"
       ],
       "discovered_at": "2026-11-24T06:56:53.388087Z",
-      "updated_at": "2026-12-24T03:14:08.575869Z",
+      "updated_at": "2026-12-25T03:09:20.154770Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69795,7 +69933,7 @@
         "pmid:43071810"
       ],
       "discovered_at": "2026-11-24T06:56:53.401327Z",
-      "updated_at": "2026-12-24T03:13:59.719908Z",
+      "updated_at": "2026-12-25T03:06:38.492205Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -69833,7 +69971,7 @@
         "pmid:43069691"
       ],
       "discovered_at": "2026-11-24T06:56:53.413732Z",
-      "updated_at": "2026-12-24T03:13:59.710319Z",
+      "updated_at": "2026-12-25T03:06:38.482405Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -69871,7 +70009,7 @@
         "pmid:43069688"
       ],
       "discovered_at": "2026-11-24T06:56:53.426362Z",
-      "updated_at": "2026-12-24T03:13:59.711314Z",
+      "updated_at": "2026-12-25T03:06:38.484184Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -69909,7 +70047,7 @@
         "pmid:43068686"
       ],
       "discovered_at": "2026-11-24T06:56:53.438745Z",
-      "updated_at": "2026-12-24T03:14:08.578191Z",
+      "updated_at": "2026-12-25T03:09:20.156086Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -70672,7 +70810,7 @@
         "pmid:36748822"
       ],
       "discovered_at": "2026-11-24T06:56:56.886517Z",
-      "updated_at": "2026-12-24T03:14:38.694513Z",
+      "updated_at": "2026-12-25T03:18:06.786840Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -81971,7 +82109,7 @@
         "pmid:43074470"
       ],
       "discovered_at": "2026-11-25T05:25:43.695212Z",
-      "updated_at": "2026-12-24T03:13:59.712022Z",
+      "updated_at": "2026-12-25T03:06:38.483922Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -82009,7 +82147,7 @@
         "pmid:43084916"
       ],
       "discovered_at": "2026-11-26T05:00:16.832077Z",
-      "updated_at": "2026-12-24T03:14:04.623819Z",
+      "updated_at": "2026-12-25T03:07:22.748474Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -82047,7 +82185,7 @@
         "pmid:43084913"
       ],
       "discovered_at": "2026-11-26T05:00:16.852450Z",
-      "updated_at": "2026-12-24T03:14:04.623559Z",
+      "updated_at": "2026-12-25T03:07:22.748207Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -82085,7 +82223,7 @@
         "pmid:43082252"
       ],
       "discovered_at": "2026-11-26T05:00:16.868848Z",
-      "updated_at": "2026-12-24T03:13:59.714344Z",
+      "updated_at": "2026-12-25T03:06:38.486652Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -82168,7 +82306,7 @@
         "pmid:43078452"
       ],
       "discovered_at": "2026-11-26T05:00:16.889785Z",
-      "updated_at": "2026-12-24T03:14:08.575361Z",
+      "updated_at": "2026-12-25T03:09:20.154236Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -82206,7 +82344,7 @@
         "pmid:43098659"
       ],
       "discovered_at": "2026-11-27T05:01:21.405337Z",
-      "updated_at": "2026-12-24T03:13:59.713645Z",
+      "updated_at": "2026-12-25T03:06:38.485864Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -82244,7 +82382,7 @@
         "pmid:43095890"
       ],
       "discovered_at": "2026-11-27T05:01:21.428876Z",
-      "updated_at": "2026-12-24T03:14:04.617423Z",
+      "updated_at": "2026-12-25T03:06:38.498075Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -82282,7 +82420,7 @@
         "pmid:43094287"
       ],
       "discovered_at": "2026-11-27T05:01:21.449587Z",
-      "updated_at": "2026-12-24T03:13:59.711555Z",
+      "updated_at": "2026-12-25T03:06:38.483422Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -82320,7 +82458,7 @@
         "pmid:43094270"
       ],
       "discovered_at": "2026-11-27T05:01:21.473269Z",
-      "updated_at": "2026-12-24T03:13:59.711793Z",
+      "updated_at": "2026-12-25T03:06:38.483667Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -82412,7 +82550,7 @@
         "pmid:43094257"
       ],
       "discovered_at": "2026-11-27T05:01:21.493903Z",
-      "updated_at": "2026-12-24T03:13:59.709764Z",
+      "updated_at": "2026-12-25T03:06:38.481846Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -82493,7 +82631,7 @@
         "pmid:43094213"
       ],
       "discovered_at": "2026-11-27T05:01:21.516835Z",
-      "updated_at": "2026-12-24T03:13:59.710574Z",
+      "updated_at": "2026-12-25T03:06:38.482906Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -82586,7 +82724,7 @@
         "pmid:43102283"
       ],
       "discovered_at": "2026-11-28T04:43:58.405937Z",
-      "updated_at": "2026-12-24T03:13:59.712723Z",
+      "updated_at": "2026-12-25T03:06:38.484909Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -82675,7 +82813,7 @@
         "pmid:43099923"
       ],
       "discovered_at": "2026-11-28T04:43:58.426235Z",
-      "updated_at": "2026-12-24T03:13:59.711060Z",
+      "updated_at": "2026-12-25T03:06:38.482661Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -82747,7 +82885,7 @@
         "pmid:43099914"
       ],
       "discovered_at": "2026-11-28T04:43:58.449691Z",
-      "updated_at": "2026-12-24T03:13:59.709485Z",
+      "updated_at": "2026-12-25T03:06:38.481580Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -82785,7 +82923,7 @@
         "pmid:43099831"
       ],
       "discovered_at": "2026-11-28T04:43:58.470453Z",
-      "updated_at": "2026-12-24T03:13:59.710039Z",
+      "updated_at": "2026-12-25T03:06:38.482131Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -82822,7 +82960,7 @@
         "title:7a6d2b6af1dc531903bba6db"
       ],
       "discovered_at": "2026-11-28T04:46:42.275647Z",
-      "updated_at": "2026-12-24T03:14:22.751749Z",
+      "updated_at": "2026-12-25T03:13:06.325365Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -82860,7 +82998,7 @@
         "pmid:43104588"
       ],
       "discovered_at": "2026-11-29T03:44:05.409060Z",
-      "updated_at": "2026-12-24T03:13:59.708916Z",
+      "updated_at": "2026-12-25T03:06:38.481042Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -82898,7 +83036,7 @@
         "pmid:43106697"
       ],
       "discovered_at": "2026-11-30T04:13:22.815425Z",
-      "updated_at": "2026-12-24T03:13:59.709148Z",
+      "updated_at": "2026-12-25T03:06:38.481310Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -82936,7 +83074,7 @@
         "pmid:43113167"
       ],
       "discovered_at": "2026-12-01T11:45:44.275088Z",
-      "updated_at": "2026-12-24T03:14:08.573278Z",
+      "updated_at": "2026-12-25T03:09:20.151945Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -83020,7 +83158,7 @@
         "pmid:43107667"
       ],
       "discovered_at": "2026-12-01T11:45:44.296696Z",
-      "updated_at": "2026-12-24T03:14:08.572749Z",
+      "updated_at": "2026-12-25T03:09:20.151683Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -83101,7 +83239,7 @@
         "pmid:43119035"
       ],
       "discovered_at": "2026-12-02T18:13:11.672103Z",
-      "updated_at": "2026-12-24T03:14:08.571948Z",
+      "updated_at": "2026-12-25T03:09:20.150632Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -83139,7 +83277,7 @@
         "pmid:43118302"
       ],
       "discovered_at": "2026-12-02T18:13:11.688848Z",
-      "updated_at": "2026-12-24T03:14:04.616031Z",
+      "updated_at": "2026-12-25T03:06:38.497339Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -83177,7 +83315,7 @@
         "pmid:43118301"
       ],
       "discovered_at": "2026-12-02T18:13:11.705697Z",
-      "updated_at": "2026-12-24T03:13:59.725210Z",
+      "updated_at": "2026-12-25T03:06:38.499265Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -83215,7 +83353,7 @@
         "pmid:43118300"
       ],
       "discovered_at": "2026-12-02T18:13:11.720985Z",
-      "updated_at": "2026-12-24T03:13:59.722124Z",
+      "updated_at": "2026-12-25T03:06:38.495475Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -83299,7 +83437,7 @@
         "pmid:43118299"
       ],
       "discovered_at": "2026-12-02T18:13:11.740124Z",
-      "updated_at": "2026-12-24T03:13:59.719398Z",
+      "updated_at": "2026-12-25T03:06:38.491731Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -83337,7 +83475,7 @@
         "pmid:43118298"
       ],
       "discovered_at": "2026-12-02T18:13:11.755795Z",
-      "updated_at": "2026-12-24T03:14:04.619723Z",
+      "updated_at": "2026-12-25T03:07:22.744276Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -83375,7 +83513,7 @@
         "pmid:43118297"
       ],
       "discovered_at": "2026-12-02T18:13:11.771431Z",
-      "updated_at": "2026-12-24T03:13:59.723557Z",
+      "updated_at": "2026-12-25T03:07:22.741427Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -83413,7 +83551,7 @@
         "pmid:43118296"
       ],
       "discovered_at": "2026-12-02T18:13:11.789020Z",
-      "updated_at": "2026-12-24T03:14:04.616832Z",
+      "updated_at": "2026-12-25T03:06:38.497581Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -83451,7 +83589,7 @@
         "pmid:43118148"
       ],
       "discovered_at": "2026-12-02T18:13:11.805376Z",
-      "updated_at": "2026-12-24T03:13:59.719660Z",
+      "updated_at": "2026-12-25T03:06:38.491964Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -83540,7 +83678,7 @@
         "pmid:43118147"
       ],
       "discovered_at": "2026-12-02T18:13:11.822533Z",
-      "updated_at": "2026-12-24T03:14:04.619961Z",
+      "updated_at": "2026-12-25T03:07:22.744522Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -83578,7 +83716,7 @@
         "pmid:43118146"
       ],
       "discovered_at": "2026-12-02T18:13:11.838374Z",
-      "updated_at": "2026-12-24T03:13:59.723790Z",
+      "updated_at": "2026-12-25T03:07:22.741691Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -83616,7 +83754,7 @@
         "pmid:43118145"
       ],
       "discovered_at": "2026-12-02T18:13:11.853914Z",
-      "updated_at": "2026-12-24T03:14:04.617142Z",
+      "updated_at": "2026-12-25T03:06:38.497827Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -83701,7 +83839,7 @@
         "pmid:43118144"
       ],
       "discovered_at": "2026-12-02T18:13:11.871215Z",
-      "updated_at": "2026-12-24T03:13:59.725472Z",
+      "updated_at": "2026-12-25T03:03:11.384327Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "RuntimeError",
@@ -83739,7 +83877,7 @@
         "pmid:42532508"
       ],
       "discovered_at": "2026-12-02T18:13:13.490116Z",
-      "updated_at": "2026-12-24T03:14:04.636201Z",
+      "updated_at": "2026-12-25T03:07:22.760901Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -83777,7 +83915,7 @@
         "pmid:42526511"
       ],
       "discovered_at": "2026-12-02T18:13:13.510087Z",
-      "updated_at": "2026-12-24T03:14:04.636442Z",
+      "updated_at": "2026-12-25T03:07:22.761173Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -83815,7 +83953,7 @@
         "pmid:42493469"
       ],
       "discovered_at": "2026-12-02T18:13:13.530989Z",
-      "updated_at": "2026-12-24T03:14:04.636674Z",
+      "updated_at": "2026-12-25T03:07:22.761428Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -83908,7 +84046,7 @@
         "pmid:42486512"
       ],
       "discovered_at": "2026-12-02T18:13:13.548921Z",
-      "updated_at": "2026-12-24T03:14:04.636906Z",
+      "updated_at": "2026-12-25T03:07:22.761680Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -83946,7 +84084,7 @@
         "pmid:42473271"
       ],
       "discovered_at": "2026-12-02T18:13:13.569037Z",
-      "updated_at": "2026-12-24T03:14:04.637137Z",
+      "updated_at": "2026-12-25T03:07:22.761920Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -84034,7 +84172,7 @@
         "pmid:42472666"
       ],
       "discovered_at": "2026-12-02T18:13:15.492626Z",
-      "updated_at": "2026-12-24T03:14:04.637892Z",
+      "updated_at": "2026-12-25T03:07:22.762646Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -84106,7 +84244,7 @@
         "pmid:42460852"
       ],
       "discovered_at": "2026-12-02T18:13:15.511205Z",
-      "updated_at": "2026-12-24T03:14:04.637377Z",
+      "updated_at": "2026-12-25T03:07:22.762172Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -84144,7 +84282,7 @@
         "pmid:42460798"
       ],
       "discovered_at": "2026-12-02T18:13:15.530190Z",
-      "updated_at": "2026-12-24T03:14:04.637628Z",
+      "updated_at": "2026-12-25T03:07:22.762410Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -84182,7 +84320,7 @@
         "pmid:42444042"
       ],
       "discovered_at": "2026-12-02T18:13:15.547314Z",
-      "updated_at": "2026-12-24T03:14:04.638408Z",
+      "updated_at": "2026-12-25T03:07:22.763152Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -84220,7 +84358,7 @@
         "pmid:42429078"
       ],
       "discovered_at": "2026-12-02T18:13:15.564210Z",
-      "updated_at": "2026-12-24T03:14:04.638148Z",
+      "updated_at": "2026-12-25T03:07:22.762882Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -84258,7 +84396,7 @@
         "pmid:42425518"
       ],
       "discovered_at": "2026-12-02T18:13:15.584135Z",
-      "updated_at": "2026-12-24T03:14:04.638651Z",
+      "updated_at": "2026-12-25T03:07:22.763398Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -84296,7 +84434,7 @@
         "pmid:43130369"
       ],
       "discovered_at": "2026-12-03T22:06:08.008056Z",
-      "updated_at": "2026-12-24T03:13:59.719127Z",
+      "updated_at": "2026-12-25T03:06:38.491497Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -84334,7 +84472,7 @@
         "pmid:43125660"
       ],
       "discovered_at": "2026-12-03T22:06:08.023070Z",
-      "updated_at": "2026-12-24T03:13:59.708183Z",
+      "updated_at": "2026-12-25T03:06:38.480261Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -84372,7 +84510,7 @@
         "pmid:43125648"
       ],
       "discovered_at": "2026-12-03T22:06:08.038732Z",
-      "updated_at": "2026-12-24T03:13:59.708436Z",
+      "updated_at": "2026-12-25T03:06:38.480529Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -84410,7 +84548,7 @@
         "pmid:43131665"
       ],
       "discovered_at": "2026-12-04T11:31:36.328461Z",
-      "updated_at": "2026-12-24T03:14:04.621697Z",
+      "updated_at": "2026-12-25T03:07:22.746255Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -84490,7 +84628,7 @@
         "pmid:43138488"
       ],
       "discovered_at": "2026-12-05T04:20:15.926624Z",
-      "updated_at": "2026-12-24T03:13:59.718895Z",
+      "updated_at": "2026-12-25T03:06:38.491265Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -84528,7 +84666,7 @@
         "pmid:43139350"
       ],
       "discovered_at": "2026-12-06T03:55:22.339267Z",
-      "updated_at": "2026-12-24T03:14:08.571681Z",
+      "updated_at": "2026-12-25T03:09:20.150375Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -84614,7 +84752,7 @@
         "pmid:43138779"
       ],
       "discovered_at": "2026-12-06T03:55:22.361974Z",
-      "updated_at": "2026-12-24T03:14:04.621928Z",
+      "updated_at": "2026-12-25T03:07:22.746494Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -84652,7 +84790,7 @@
         "pmid:43138778"
       ],
       "discovered_at": "2026-12-06T03:55:22.381733Z",
-      "updated_at": "2026-12-24T03:14:04.621456Z",
+      "updated_at": "2026-12-25T03:07:22.746010Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -84690,7 +84828,7 @@
         "pmid:43144579"
       ],
       "discovered_at": "2026-12-07T04:15:30.499491Z",
-      "updated_at": "2026-12-24T03:14:04.619478Z",
+      "updated_at": "2026-12-25T03:07:22.744027Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -84728,7 +84866,7 @@
         "pmid:43144578"
       ],
       "discovered_at": "2026-12-07T04:15:30.512088Z",
-      "updated_at": "2026-12-24T03:13:59.723325Z",
+      "updated_at": "2026-12-25T03:07:22.741163Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -84766,7 +84904,7 @@
         "pmid:43143093"
       ],
       "discovered_at": "2026-12-07T04:15:30.523889Z",
-      "updated_at": "2026-12-24T03:14:08.571147Z",
+      "updated_at": "2026-12-25T03:09:20.149839Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -84804,7 +84942,7 @@
         "pmid:43146742"
       ],
       "discovered_at": "2026-12-08T08:11:05.580860Z",
-      "updated_at": "2026-12-24T03:13:59.703731Z",
+      "updated_at": "2026-12-25T03:06:38.475469Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -84889,7 +85027,7 @@
         "pmid:43146637"
       ],
       "discovered_at": "2026-12-08T08:11:05.601730Z",
-      "updated_at": "2026-12-24T03:13:59.707182Z",
+      "updated_at": "2026-12-25T03:06:38.479239Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -84927,7 +85065,7 @@
         "pmid:43162350"
       ],
       "discovered_at": "2026-12-10T11:16:12.731980Z",
-      "updated_at": "2026-12-24T03:13:59.706218Z",
+      "updated_at": "2026-12-25T03:06:38.477965Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -84965,7 +85103,7 @@
         "pmid:43154181"
       ],
       "discovered_at": "2026-12-10T11:16:12.755638Z",
-      "updated_at": "2026-12-24T03:13:59.710822Z",
+      "updated_at": "2026-12-25T03:06:38.483170Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -85003,7 +85141,7 @@
         "pmid:40930150"
       ],
       "discovered_at": "2026-12-10T11:16:17.273229Z",
-      "updated_at": "2026-12-24T03:14:38.684966Z",
+      "updated_at": "2026-12-25T03:18:06.777288Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85041,7 +85179,7 @@
         "pmid:43168511"
       ],
       "discovered_at": "2026-12-11T12:01:26.388314Z",
-      "updated_at": "2026-12-24T03:13:59.705722Z",
+      "updated_at": "2026-12-25T03:06:38.477462Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -85079,7 +85217,7 @@
         "pmid:43168493"
       ],
       "discovered_at": "2026-12-11T12:01:26.403704Z",
-      "updated_at": "2026-12-24T03:13:59.705975Z",
+      "updated_at": "2026-12-25T03:06:38.477719Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -85176,7 +85314,7 @@
         "pmid:43166664"
       ],
       "discovered_at": "2026-12-11T12:01:26.416238Z",
-      "updated_at": "2026-12-24T03:14:08.570370Z",
+      "updated_at": "2026-12-25T03:09:20.149012Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -85265,7 +85403,7 @@
         "pmid:43165997"
       ],
       "discovered_at": "2026-12-11T12:01:26.427010Z",
-      "updated_at": "2026-12-24T03:14:04.630235Z",
+      "updated_at": "2026-12-25T03:07:22.754859Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -85303,7 +85441,7 @@
         "pmid:43165996"
       ],
       "discovered_at": "2026-12-11T12:01:26.439127Z",
-      "updated_at": "2026-12-24T03:14:04.618172Z",
+      "updated_at": "2026-12-25T03:07:22.742722Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85341,7 +85479,7 @@
         "pmid:43165993"
       ],
       "discovered_at": "2026-12-11T12:01:26.451158Z",
-      "updated_at": "2026-12-24T03:14:04.629990Z",
+      "updated_at": "2026-12-25T03:07:22.754627Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -85379,7 +85517,7 @@
         "pmid:43165991"
       ],
       "discovered_at": "2026-12-11T12:01:26.461251Z",
-      "updated_at": "2026-12-24T03:14:04.630483Z",
+      "updated_at": "2026-12-25T03:07:22.755098Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -85417,7 +85555,7 @@
         "pmid:43165981"
       ],
       "discovered_at": "2026-12-11T12:01:26.473190Z",
-      "updated_at": "2026-12-24T03:13:59.725939Z",
+      "updated_at": "2026-12-25T03:06:38.493866Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85455,7 +85593,7 @@
         "pmid:43165979"
       ],
       "discovered_at": "2026-12-11T12:01:26.487748Z",
-      "updated_at": "2026-12-24T03:13:59.726171Z",
+      "updated_at": "2026-12-25T03:06:38.494125Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85493,7 +85631,7 @@
         "pmid:43165970"
       ],
       "discovered_at": "2026-12-11T12:01:26.498071Z",
-      "updated_at": "2026-12-24T03:14:04.630746Z",
+      "updated_at": "2026-12-25T03:07:22.755327Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -85531,7 +85669,7 @@
         "pmid:43165968"
       ],
       "discovered_at": "2026-12-11T12:01:26.511619Z",
-      "updated_at": "2026-12-24T03:14:04.621202Z",
+      "updated_at": "2026-12-25T03:07:22.745750Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -85569,7 +85707,7 @@
         "pmid:43165966"
       ],
       "discovered_at": "2026-12-11T12:01:26.523843Z",
-      "updated_at": "2026-12-24T03:14:04.618451Z",
+      "updated_at": "2026-12-25T03:07:22.742991Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85607,7 +85745,7 @@
         "pmid:43165588"
       ],
       "discovered_at": "2026-12-11T12:01:26.534890Z",
-      "updated_at": "2026-12-24T03:13:59.718413Z",
+      "updated_at": "2026-12-25T03:06:38.490773Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85645,7 +85783,7 @@
         "pmid:43165587"
       ],
       "discovered_at": "2026-12-11T12:01:26.546264Z",
-      "updated_at": "2026-12-24T03:14:04.619212Z",
+      "updated_at": "2026-12-25T03:07:22.743759Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -85683,7 +85821,7 @@
         "pmid:43165586"
       ],
       "discovered_at": "2026-12-11T12:01:26.558679Z",
-      "updated_at": "2026-12-24T03:13:59.723084Z",
+      "updated_at": "2026-12-25T03:07:22.740868Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85721,7 +85859,7 @@
         "pmid:43165585"
       ],
       "discovered_at": "2026-12-11T12:01:26.572518Z",
-      "updated_at": "2026-12-24T03:13:59.726885Z",
+      "updated_at": "2026-12-25T03:06:38.497092Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85759,7 +85897,7 @@
         "pmid:43165584"
       ],
       "discovered_at": "2026-12-11T12:01:26.586109Z",
-      "updated_at": "2026-12-24T03:13:59.724956Z",
+      "updated_at": "2026-12-25T03:06:38.499029Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85797,7 +85935,7 @@
         "pmid:43165583"
       ],
       "discovered_at": "2026-12-11T12:01:26.597910Z",
-      "updated_at": "2026-12-24T03:13:59.721883Z",
+      "updated_at": "2026-12-25T03:06:38.495198Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -85835,7 +85973,7 @@
         "pmid:43165582"
       ],
       "discovered_at": "2026-12-11T12:01:26.609296Z",
-      "updated_at": "2026-12-24T03:13:59.718649Z",
+      "updated_at": "2026-12-25T03:06:38.491030Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -85873,7 +86011,7 @@
         "pmid:43164235"
       ],
       "discovered_at": "2026-12-11T12:01:26.624192Z",
-      "updated_at": "2026-12-24T03:13:59.706469Z",
+      "updated_at": "2026-12-25T03:06:38.478216Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -85911,7 +86049,7 @@
         "pmid:43177750"
       ],
       "discovered_at": "2026-12-12T12:18:31.061555Z",
-      "updated_at": "2026-12-24T03:13:59.726650Z",
+      "updated_at": "2026-12-25T03:06:38.496825Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -85949,7 +86087,7 @@
         "pmid:43177749"
       ],
       "discovered_at": "2026-12-12T12:18:31.078398Z",
-      "updated_at": "2026-12-24T03:14:04.618967Z",
+      "updated_at": "2026-12-25T03:07:22.743513Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -85987,7 +86125,7 @@
         "pmid:43172684"
       ],
       "discovered_at": "2026-12-12T12:18:31.095925Z",
-      "updated_at": "2026-12-24T03:14:08.570893Z",
+      "updated_at": "2026-12-25T03:09:20.149561Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -86080,7 +86218,7 @@
         "pmid:43172330"
       ],
       "discovered_at": "2026-12-12T12:18:31.112090Z",
-      "updated_at": "2026-12-24T03:13:59.703469Z",
+      "updated_at": "2026-12-25T03:06:38.475203Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86118,7 +86256,7 @@
         "pmid:43172320"
       ],
       "discovered_at": "2026-12-12T12:18:31.127478Z",
-      "updated_at": "2026-12-24T03:13:59.708680Z",
+      "updated_at": "2026-12-25T03:06:38.480784Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -86156,7 +86294,7 @@
         "pmid:43182092"
       ],
       "discovered_at": "2026-12-14T10:43:20.087886Z",
-      "updated_at": "2026-12-24T03:13:59.705224Z",
+      "updated_at": "2026-12-25T03:06:38.476935Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -86194,7 +86332,7 @@
         "pmid:43189048"
       ],
       "discovered_at": "2026-12-15T16:47:14.200188Z",
-      "updated_at": "2026-12-24T03:13:59.704704Z",
+      "updated_at": "2026-12-25T03:06:38.476458Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -86273,7 +86411,7 @@
         "pmid:43189032"
       ],
       "discovered_at": "2026-12-15T16:47:14.222756Z",
-      "updated_at": "2026-12-24T03:13:59.704969Z",
+      "updated_at": "2026-12-25T03:06:38.476692Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -86311,7 +86449,7 @@
         "pmid:43188360"
       ],
       "discovered_at": "2026-12-15T16:47:14.249230Z",
-      "updated_at": "2026-12-24T03:13:59.702078Z",
+      "updated_at": "2026-12-25T03:06:38.473938Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -86349,7 +86487,7 @@
         "pmid:43187967"
       ],
       "discovered_at": "2026-12-15T16:47:14.270149Z",
-      "updated_at": "2026-12-24T03:13:59.702865Z",
+      "updated_at": "2026-12-25T03:06:38.474649Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Summary number missing from displayed findings",
@@ -86387,7 +86525,7 @@
         "pmid:43187062"
       ],
       "discovered_at": "2026-12-15T16:47:14.290891Z",
-      "updated_at": "2026-12-24T03:13:59.703181Z",
+      "updated_at": "2026-12-25T03:06:38.474927Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -86425,7 +86563,7 @@
         "pmid:36951591"
       ],
       "discovered_at": "2026-12-15T16:47:18.223475Z",
-      "updated_at": "2026-12-24T03:14:38.689829Z",
+      "updated_at": "2026-12-25T03:18:06.782160Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86463,7 +86601,7 @@
         "pmid:36919188"
       ],
       "discovered_at": "2026-12-15T16:47:18.244803Z",
-      "updated_at": "2026-12-24T03:14:38.690080Z",
+      "updated_at": "2026-12-25T03:18:06.782397Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86501,7 +86639,7 @@
         "pmid:36892108"
       ],
       "discovered_at": "2026-12-15T16:47:18.269077Z",
-      "updated_at": "2026-12-24T03:14:38.690848Z",
+      "updated_at": "2026-12-25T03:18:06.783158Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86539,7 +86677,7 @@
         "pmid:36856192"
       ],
       "discovered_at": "2026-12-15T16:47:18.288657Z",
-      "updated_at": "2026-12-24T03:14:38.690342Z",
+      "updated_at": "2026-12-25T03:18:06.782633Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86577,7 +86715,7 @@
         "pmid:36852498"
       ],
       "discovered_at": "2026-12-15T16:47:18.310503Z",
-      "updated_at": "2026-12-24T03:14:38.693269Z",
+      "updated_at": "2026-12-25T03:18:06.785600Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86615,7 +86753,7 @@
         "pmid:36840424"
       ],
       "discovered_at": "2026-12-15T16:47:18.333688Z",
-      "updated_at": "2026-12-24T03:14:38.692327Z",
+      "updated_at": "2026-12-25T03:18:06.784413Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86653,7 +86791,7 @@
         "pmid:36825688"
       ],
       "discovered_at": "2026-12-15T16:47:18.358822Z",
-      "updated_at": "2026-12-24T03:14:38.691839Z",
+      "updated_at": "2026-12-25T03:18:06.784174Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86691,7 +86829,7 @@
         "pmid:36821075"
       ],
       "discovered_at": "2026-12-15T16:47:18.379726Z",
-      "updated_at": "2026-12-24T03:14:38.691088Z",
+      "updated_at": "2026-12-25T03:18:06.783417Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86729,7 +86867,7 @@
         "pmid:36809682"
       ],
       "discovered_at": "2026-12-15T16:47:18.403067Z",
-      "updated_at": "2026-12-24T03:14:38.692785Z",
+      "updated_at": "2026-12-25T03:18:06.785137Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86767,7 +86905,7 @@
         "pmid:36807589"
       ],
       "discovered_at": "2026-12-15T16:47:18.424596Z",
-      "updated_at": "2026-12-24T03:14:38.693794Z",
+      "updated_at": "2026-12-25T03:18:06.785831Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86805,7 +86943,7 @@
         "pmid:36798032"
       ],
       "discovered_at": "2026-12-15T16:47:18.446236Z",
-      "updated_at": "2026-12-24T03:14:38.693535Z",
+      "updated_at": "2026-12-25T03:18:06.786085Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86843,7 +86981,7 @@
         "pmid:36786663"
       ],
       "discovered_at": "2026-12-15T16:47:18.472110Z",
-      "updated_at": "2026-12-24T03:14:38.694036Z",
+      "updated_at": "2026-12-25T03:18:06.786344Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86881,7 +87019,7 @@
         "pmid:36785918"
       ],
       "discovered_at": "2026-12-15T16:47:18.496826Z",
-      "updated_at": "2026-12-24T03:14:38.694743Z",
+      "updated_at": "2026-12-25T03:18:06.787112Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86919,7 +87057,7 @@
         "pmid:36780177"
       ],
       "discovered_at": "2026-12-15T16:47:18.519505Z",
-      "updated_at": "2026-12-24T03:14:38.692075Z",
+      "updated_at": "2026-12-25T03:18:06.784653Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86957,7 +87095,7 @@
         "pmid:36772950"
       ],
       "discovered_at": "2026-12-15T16:47:18.541684Z",
-      "updated_at": "2026-12-24T03:14:38.694281Z",
+      "updated_at": "2026-12-25T03:18:06.786596Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -86995,7 +87133,7 @@
         "pmid:36762697"
       ],
       "discovered_at": "2026-12-15T16:47:18.564492Z",
-      "updated_at": "2026-12-24T03:14:38.692557Z",
+      "updated_at": "2026-12-25T03:18:06.784889Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87033,7 +87171,7 @@
         "pmid:36708202"
       ],
       "discovered_at": "2026-12-15T16:47:18.588317Z",
-      "updated_at": "2026-12-24T03:14:38.696348Z",
+      "updated_at": "2026-12-25T03:18:06.788800Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87071,7 +87209,7 @@
         "pmid:36708199"
       ],
       "discovered_at": "2026-12-15T16:47:18.613445Z",
-      "updated_at": "2026-12-24T03:14:38.695434Z",
+      "updated_at": "2026-12-25T03:18:06.787605Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87109,7 +87247,7 @@
         "pmid:36704850"
       ],
       "discovered_at": "2026-12-15T16:47:18.635028Z",
-      "updated_at": "2026-12-24T03:14:38.694970Z",
+      "updated_at": "2026-12-25T03:18:06.787845Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87147,7 +87285,7 @@
         "pmid:36692189"
       ],
       "discovered_at": "2026-12-15T16:47:18.657732Z",
-      "updated_at": "2026-12-24T03:14:38.695885Z",
+      "updated_at": "2026-12-25T03:18:06.788090Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87185,7 +87323,7 @@
         "pmid:36661389"
       ],
       "discovered_at": "2026-12-15T16:47:18.685139Z",
-      "updated_at": "2026-12-24T03:14:38.696111Z",
+      "updated_at": "2026-12-25T03:18:06.788564Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87223,7 +87361,7 @@
         "pmid:34894007"
       ],
       "discovered_at": "2026-12-15T16:47:18.711335Z",
-      "updated_at": "2026-12-24T03:14:48.945755Z",
+      "updated_at": "2026-12-25T03:20:50.670632Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87261,7 +87399,7 @@
         "pmid:34825415"
       ],
       "discovered_at": "2026-12-15T16:47:18.737815Z",
-      "updated_at": "2026-12-24T03:14:48.943154Z",
+      "updated_at": "2026-12-25T03:20:50.668104Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87299,7 +87437,7 @@
         "pmid:34825412"
       ],
       "discovered_at": "2026-12-15T16:47:18.763485Z",
-      "updated_at": "2026-12-24T03:14:48.943445Z",
+      "updated_at": "2026-12-25T03:20:50.668345Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87337,7 +87475,7 @@
         "pmid:34783081"
       ],
       "discovered_at": "2026-12-15T16:47:18.786583Z",
-      "updated_at": "2026-12-24T03:14:48.942863Z",
+      "updated_at": "2026-12-25T03:20:50.667845Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87375,7 +87513,7 @@
         "pmid:34761438"
       ],
       "discovered_at": "2026-12-15T16:47:18.811244Z",
-      "updated_at": "2026-12-24T03:14:48.945496Z",
+      "updated_at": "2026-12-25T03:20:50.670371Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87413,7 +87551,7 @@
         "pmid:34751462"
       ],
       "discovered_at": "2026-12-15T16:47:18.832178Z",
-      "updated_at": "2026-12-24T03:14:48.944264Z",
+      "updated_at": "2026-12-25T03:20:50.669357Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87451,7 +87589,7 @@
         "pmid:34751442"
       ],
       "discovered_at": "2026-12-15T16:47:18.853419Z",
-      "updated_at": "2026-12-24T03:14:48.944787Z",
+      "updated_at": "2026-12-25T03:20:50.669117Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87489,7 +87627,7 @@
         "pmid:34750853"
       ],
       "discovered_at": "2026-12-15T16:47:18.874027Z",
-      "updated_at": "2026-12-24T03:14:48.944538Z",
+      "updated_at": "2026-12-25T03:20:50.669616Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87527,7 +87665,7 @@
         "pmid:34741477"
       ],
       "discovered_at": "2026-12-15T16:47:18.897777Z",
-      "updated_at": "2026-12-24T03:14:48.945265Z",
+      "updated_at": "2026-12-25T03:20:50.670124Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87565,7 +87703,7 @@
         "pmid:34738673"
       ],
       "discovered_at": "2026-12-15T16:47:18.922002Z",
-      "updated_at": "2026-12-24T03:14:48.945024Z",
+      "updated_at": "2026-12-25T03:20:50.669868Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87603,7 +87741,7 @@
         "pmid:34738665"
       ],
       "discovered_at": "2026-12-15T16:47:18.942212Z",
-      "updated_at": "2026-12-24T03:14:48.946568Z",
+      "updated_at": "2026-12-25T03:20:50.671403Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87641,7 +87779,7 @@
         "pmid:34738653"
       ],
       "discovered_at": "2026-12-15T16:47:18.965879Z",
-      "updated_at": "2026-12-24T03:14:48.946811Z",
+      "updated_at": "2026-12-25T03:20:50.671643Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87679,7 +87817,7 @@
         "pmid:34716708"
       ],
       "discovered_at": "2026-12-15T16:47:18.987914Z",
-      "updated_at": "2026-12-24T03:14:48.943737Z",
+      "updated_at": "2026-12-25T03:20:50.668606Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87717,7 +87855,7 @@
         "pmid:34714561"
       ],
       "discovered_at": "2026-12-15T16:47:19.009836Z",
-      "updated_at": "2026-12-24T03:14:48.946047Z",
+      "updated_at": "2026-12-25T03:20:50.670894Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87755,7 +87893,7 @@
         "pmid:34704630"
       ],
       "discovered_at": "2026-12-15T16:47:19.035023Z",
-      "updated_at": "2026-12-24T03:14:48.946318Z",
+      "updated_at": "2026-12-25T03:20:50.671156Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87793,7 +87931,7 @@
         "pmid:34694033"
       ],
       "discovered_at": "2026-12-15T16:47:19.080765Z",
-      "updated_at": "2026-12-24T03:14:48.947047Z",
+      "updated_at": "2026-12-25T03:20:50.671879Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87831,7 +87969,7 @@
         "pmid:34687084"
       ],
       "discovered_at": "2026-12-15T16:47:19.102496Z",
-      "updated_at": "2026-12-24T03:14:48.948966Z",
+      "updated_at": "2026-12-25T03:20:50.673074Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87869,7 +88007,7 @@
         "pmid:34687072"
       ],
       "discovered_at": "2026-12-15T16:47:19.126204Z",
-      "updated_at": "2026-12-24T03:14:48.949216Z",
+      "updated_at": "2026-12-25T03:20:50.673305Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87907,7 +88045,7 @@
         "pmid:34676903"
       ],
       "discovered_at": "2026-12-15T16:47:19.155055Z",
-      "updated_at": "2026-12-24T03:14:48.949474Z",
+      "updated_at": "2026-12-25T03:20:50.673763Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87945,7 +88083,7 @@
         "pmid:34672378"
       ],
       "discovered_at": "2026-12-15T16:47:19.181781Z",
-      "updated_at": "2026-12-24T03:14:48.947288Z",
+      "updated_at": "2026-12-25T03:20:50.672132Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -87983,7 +88121,7 @@
         "pmid:34672018"
       ],
       "discovered_at": "2026-12-15T16:47:19.202604Z",
-      "updated_at": "2026-12-24T03:14:48.947517Z",
+      "updated_at": "2026-12-25T03:20:50.672366Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88021,7 +88159,7 @@
         "pmid:34658074"
       ],
       "discovered_at": "2026-12-15T16:47:19.967911Z",
-      "updated_at": "2026-12-24T03:14:48.949713Z",
+      "updated_at": "2026-12-25T03:20:50.674458Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88059,7 +88197,7 @@
         "pmid:34655128"
       ],
       "discovered_at": "2026-12-15T16:47:19.989565Z",
-      "updated_at": "2026-12-24T03:14:48.947970Z",
+      "updated_at": "2026-12-25T03:20:50.672601Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88097,7 +88235,7 @@
         "pmid:34642962"
       ],
       "discovered_at": "2026-12-15T16:47:20.013522Z",
-      "updated_at": "2026-12-24T03:14:48.948708Z",
+      "updated_at": "2026-12-25T03:20:50.673991Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88135,7 +88273,7 @@
         "pmid:34623697"
       ],
       "discovered_at": "2026-12-15T16:47:20.036330Z",
-      "updated_at": "2026-12-24T03:14:48.950414Z",
+      "updated_at": "2026-12-25T03:20:50.675163Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88173,7 +88311,7 @@
         "pmid:34617625"
       ],
       "discovered_at": "2026-12-15T16:47:20.062747Z",
-      "updated_at": "2026-12-24T03:14:48.950872Z",
+      "updated_at": "2026-12-25T03:20:50.675654Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88211,7 +88349,7 @@
         "pmid:34599607"
       ],
       "discovered_at": "2026-12-15T16:47:20.085731Z",
-      "updated_at": "2026-12-24T03:14:48.949945Z",
+      "updated_at": "2026-12-25T03:20:50.674686Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88249,7 +88387,7 @@
         "pmid:34596276"
       ],
       "discovered_at": "2026-12-15T16:47:20.107637Z",
-      "updated_at": "2026-12-24T03:14:48.948199Z",
+      "updated_at": "2026-12-25T03:20:50.673533Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88287,7 +88425,7 @@
         "pmid:34590754"
       ],
       "discovered_at": "2026-12-15T16:47:20.126422Z",
-      "updated_at": "2026-12-24T03:14:48.951097Z",
+      "updated_at": "2026-12-25T03:20:50.675907Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88325,7 +88463,7 @@
         "pmid:34590746"
       ],
       "discovered_at": "2026-12-15T16:47:20.152619Z",
-      "updated_at": "2026-12-24T03:14:48.950641Z",
+      "updated_at": "2026-12-25T03:20:50.674914Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88363,7 +88501,7 @@
         "pmid:34586685"
       ],
       "discovered_at": "2026-12-15T16:47:20.176992Z",
-      "updated_at": "2026-12-24T03:14:48.950176Z",
+      "updated_at": "2026-12-25T03:20:50.675395Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88401,7 +88539,7 @@
         "pmid:34586683"
       ],
       "discovered_at": "2026-12-15T16:47:20.197976Z",
-      "updated_at": "2026-12-24T03:14:48.948449Z",
+      "updated_at": "2026-12-25T03:20:50.674229Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88439,7 +88577,7 @@
         "pmid:43192200"
       ],
       "discovered_at": "2026-12-16T10:12:17.178303Z",
-      "updated_at": "2026-12-24T03:13:59.717948Z",
+      "updated_at": "2026-12-25T03:06:38.490304Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -88515,7 +88653,7 @@
         "pmid:43192185"
       ],
       "discovered_at": "2026-12-16T10:12:17.191166Z",
-      "updated_at": "2026-12-24T03:13:59.717267Z",
+      "updated_at": "2026-12-25T03:06:38.489563Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -88598,7 +88736,7 @@
         "pmid:43192175"
       ],
       "discovered_at": "2026-12-16T10:12:17.206537Z",
-      "updated_at": "2026-12-24T03:13:59.717494Z",
+      "updated_at": "2026-12-25T03:06:38.489803Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "schema_:value_error",
@@ -88636,7 +88774,7 @@
         "pmid:43192169"
       ],
       "discovered_at": "2026-12-16T10:12:17.223003Z",
-      "updated_at": "2026-12-24T03:13:59.717722Z",
+      "updated_at": "2026-12-25T03:06:38.490058Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -88674,7 +88812,7 @@
         "pmid:43192164"
       ],
       "discovered_at": "2026-12-16T10:12:17.238500Z",
-      "updated_at": "2026-12-24T03:13:59.718176Z",
+      "updated_at": "2026-12-25T03:06:38.490541Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -88761,7 +88899,7 @@
         "pmid:43192160"
       ],
       "discovered_at": "2026-12-16T10:12:17.253966Z",
-      "updated_at": "2026-12-24T03:13:59.717028Z",
+      "updated_at": "2026-12-25T03:06:38.489324Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -88844,7 +88982,7 @@
         "pmid:36896810"
       ],
       "discovered_at": "2026-12-16T10:15:53.498246Z",
-      "updated_at": "2026-12-24T03:14:38.690601Z",
+      "updated_at": "2026-12-25T03:18:06.782893Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88882,7 +89020,7 @@
         "pmid:36809664"
       ],
       "discovered_at": "2026-12-16T10:16:17.359042Z",
-      "updated_at": "2026-12-24T03:14:38.693011Z",
+      "updated_at": "2026-12-25T03:18:06.785370Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88920,7 +89058,7 @@
         "pmid:36840365"
       ],
       "discovered_at": "2026-12-16T10:16:17.372920Z",
-      "updated_at": "2026-12-24T03:14:38.691592Z",
+      "updated_at": "2026-12-25T03:18:06.783919Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88958,7 +89096,7 @@
         "pmid:36708236"
       ],
       "discovered_at": "2026-12-16T10:16:17.389348Z",
-      "updated_at": "2026-12-24T03:14:38.695198Z",
+      "updated_at": "2026-12-25T03:18:06.787363Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -88996,7 +89134,7 @@
         "pmid:35621084"
       ],
       "discovered_at": "2026-12-16T10:16:17.404833Z",
-      "updated_at": "2026-12-24T03:14:38.696806Z",
+      "updated_at": "2026-12-25T03:20:50.666811Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89034,7 +89172,7 @@
         "pmid:34755391"
       ],
       "discovered_at": "2026-12-16T10:16:17.421509Z",
-      "updated_at": "2026-12-24T03:14:48.944002Z",
+      "updated_at": "2026-12-25T03:20:50.668857Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89072,7 +89210,7 @@
         "pmid:34599615"
       ],
       "discovered_at": "2026-12-16T10:16:17.441869Z",
-      "updated_at": "2026-12-24T03:14:48.947744Z",
+      "updated_at": "2026-12-25T03:20:50.672834Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89110,7 +89248,7 @@
         "pmid:43194659"
       ],
       "discovered_at": "2026-12-17T03:14:21.549102Z",
-      "updated_at": "2026-12-24T03:13:59.707452Z",
+      "updated_at": "2026-12-25T03:06:38.479498Z",
       "status": "processed",
       "attempts": 1,
       "last_error": null,
@@ -89198,7 +89336,7 @@
         "pmid:43200584"
       ],
       "discovered_at": "2026-12-18T02:16:47.247372Z",
-      "updated_at": "2026-12-24T03:13:59.707706Z",
+      "updated_at": "2026-12-25T03:06:38.479747Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -89236,7 +89374,7 @@
         "pmid:43200184"
       ],
       "discovered_at": "2026-12-18T02:16:47.270071Z",
-      "updated_at": "2026-12-24T03:13:59.707947Z",
+      "updated_at": "2026-12-25T03:06:38.479987Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -89274,7 +89412,7 @@
         "pmid:43210928"
       ],
       "discovered_at": "2026-12-19T02:07:17.500385Z",
-      "updated_at": "2026-12-24T03:13:59.726416Z",
+      "updated_at": "2026-12-25T03:06:38.496570Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89312,7 +89450,7 @@
         "pmid:43210927"
       ],
       "discovered_at": "2026-12-19T02:07:17.515796Z",
-      "updated_at": "2026-12-24T03:13:59.724719Z",
+      "updated_at": "2026-12-25T03:06:38.498785Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Korean prose requirement",
@@ -89350,7 +89488,7 @@
         "pmid:43210926"
       ],
       "discovered_at": "2026-12-19T02:07:17.530568Z",
-      "updated_at": "2026-12-24T03:13:59.721637Z",
+      "updated_at": "2026-12-25T03:06:38.494909Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported number in summary prose",
@@ -89388,7 +89526,7 @@
         "pmid:43209083"
       ],
       "discovered_at": "2026-12-19T02:07:17.547808Z",
-      "updated_at": "2026-12-24T03:13:59.722852Z",
+      "updated_at": "2026-12-25T03:07:22.740252Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -89426,7 +89564,7 @@
         "pmid:43209082"
       ],
       "discovered_at": "2026-12-19T02:07:17.564318Z",
-      "updated_at": "2026-12-24T03:14:04.618707Z",
+      "updated_at": "2026-12-25T03:07:22.743257Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89464,7 +89602,7 @@
         "pmid:43211292"
       ],
       "discovered_at": "2026-12-20T01:54:57.561045Z",
-      "updated_at": "2026-12-24T03:13:59.716796Z",
+      "updated_at": "2026-12-25T03:06:38.489088Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89502,7 +89640,7 @@
         "pmid:43218936"
       ],
       "discovered_at": "2026-12-22T03:55:09.703849Z",
-      "updated_at": "2026-12-24T03:13:59.706703Z",
+      "updated_at": "2026-12-25T03:06:38.478712Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -89540,7 +89678,7 @@
         "pmid:43218136"
       ],
       "discovered_at": "2026-12-22T03:55:09.725453Z",
-      "updated_at": "2026-12-24T03:13:59.706935Z",
+      "updated_at": "2026-12-25T03:06:38.478965Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "missing_abstract",
@@ -89578,7 +89716,7 @@
         "pmid:43224910"
       ],
       "discovered_at": "2026-12-23T03:18:41.157298Z",
-      "updated_at": "2026-12-24T03:13:59.705478Z",
+      "updated_at": "2026-12-25T03:06:38.477203Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "Unsupported sample size",
@@ -89615,7 +89753,7 @@
         "doi:10.1111/jvim.12581"
       ],
       "discovered_at": "2026-12-23T03:18:58.265026Z",
-      "updated_at": "2026-12-24T03:14:49.019033Z",
+      "updated_at": "2026-12-25T03:20:50.740678Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89652,7 +89790,7 @@
         "title:46afcc43c91229eb1af21bc7"
       ],
       "discovered_at": "2026-12-23T03:18:58.285872Z",
-      "updated_at": "2026-12-24T03:14:49.060171Z",
+      "updated_at": "2026-12-25T03:20:50.780420Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89689,7 +89827,7 @@
         "title:ad8561ad8dd8549dbe922ae3"
       ],
       "discovered_at": "2026-12-23T03:18:58.306211Z",
-      "updated_at": "2026-12-24T03:14:49.074776Z",
+      "updated_at": "2026-12-25T03:20:50.794560Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89727,7 +89865,7 @@
         "pmid:43227986"
       ],
       "discovered_at": "2026-12-24T03:13:45.256545Z",
-      "updated_at": "2026-12-24T03:14:08.569209Z",
+      "updated_at": "2026-12-25T03:09:20.147944Z",
       "status": "failed",
       "attempts": 1,
       "last_error": "schema_:value_error",
@@ -89764,7 +89902,7 @@
         "title:9681f80b32a89e59b74fae6b"
       ],
       "discovered_at": "2026-12-24T03:14:48.974105Z",
-      "updated_at": "2026-12-24T03:14:48.974105Z",
+      "updated_at": "2026-12-25T03:20:50.697318Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89801,7 +89939,7 @@
         "title:2d5947f59fa3333ccfbdfd44"
       ],
       "discovered_at": "2026-12-24T03:14:48.988884Z",
-      "updated_at": "2026-12-24T03:14:48.988884Z",
+      "updated_at": "2026-12-25T03:20:50.711533Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89838,7 +89976,7 @@
         "title:f856180fddd1db53737c8d8d"
       ],
       "discovered_at": "2026-12-24T03:14:49.004527Z",
-      "updated_at": "2026-12-24T03:14:49.004527Z",
+      "updated_at": "2026-12-25T03:20:50.726086Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89875,7 +90013,7 @@
         "title:3626605f9c1b52c847721168"
       ],
       "discovered_at": "2026-12-24T03:14:49.018736Z",
-      "updated_at": "2026-12-24T03:14:49.018736Z",
+      "updated_at": "2026-12-25T03:20:50.740292Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89912,7 +90050,7 @@
         "title:301a6bb3183532198050feaf"
       ],
       "discovered_at": "2026-12-24T03:14:49.032596Z",
-      "updated_at": "2026-12-24T03:14:49.032596Z",
+      "updated_at": "2026-12-25T03:20:50.753596Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89949,7 +90087,7 @@
         "title:1efdfd30613bcd001a646403"
       ],
       "discovered_at": "2026-12-24T03:14:49.045495Z",
-      "updated_at": "2026-12-24T03:14:49.045495Z",
+      "updated_at": "2026-12-25T03:20:50.766079Z",
       "status": "pending",
       "attempts": 0,
       "last_error": null,
@@ -89963,10 +90101,205 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "analysis_version": 0
+    },
+    {
+      "id": "doi:10.1093/jvimsj/aalag210",
+      "metadata": {
+        "title": "Acute and chronic exposure to increased air quality health index is associated with lung inflammation in horses.",
+        "journal": "Journal of Veterinary Internal Medicine",
+        "journal_id": "jvim",
+        "publication_date": "2026-11-02",
+        "online_publication_date": null,
+        "publication_date_raw": "2026-Nov-02",
+        "doi": "10.1093/jvimsj/aalag210",
+        "pmid": "43237434",
+        "pmcid": null,
+        "publisher_url": "https://doi.org/10.1093/jvimsj/aalag210",
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237434/",
+        "abstract": "BACKGROUND: Wildfire activity is increasing, raising concerns about respiratory health in horses. The air quality health index (AQHI) assesses health risks in humans, but its relevance to horses remains unclear. HYPOTHESIS/OBJECTIVES: Evaluate the effects of acute and chronic exposure to increased AQHI respectively on lung inflammation severity and contribution of AQHI constituents (fine particulate matter [PM2.5], NO2, and O₃) to lung inflammation severity. ANIMALS: One hundred five horses presented to a referral practice over 3 years. METHODS: Exploratory retrospective study: Horses were categorized as normal or as having mild, moderate, or severe inflammation based on bronchoalveolar lavage (BAL) cytology results. Neutrophilic inflammation also was evaluated separately. These findings were compared with air pollutant concentration data (monitoring station within 100 km of horses) across Western Canada. Ordinal regression models were used to test associations between pollutant concentrations and inflammation severity. RESULTS: Each 1 point increase in the maximum AQHI recorded on the BAL sampling day was associated with increased BAL inflammation severity (odds ratio [OR], 1.49; 95% CI, 1.06-2.10; P = .02), and increased BAL neutrophilia (OR, 1.53; 95% CI, 1.13-2.09; P = .01). Each 1 μg/m3 increase in PM2.5 was associated with odds of more severe inflammation (OR, 1.03; 95% CI, 1.00-1.07; P = .03). All but one NO2 variables on the day of BAL as well as 7, 14, 30 and 42 days before BAL were associated with neutrophilic airway inflammation. CONCLUSIONS AND CLINICAL IMPORTANCE: Short-term and cumulative increased AQHI are associated with severity of lung inflammation in horses.",
+        "source": "pubmed",
+        "source_id": "43237434"
+      },
+      "aliases": [
+        "doi:10.1093/jvimsj/aalag210",
+        "pmid:43237434"
+      ],
+      "discovered_at": "2026-12-25T03:03:11.315912Z",
+      "updated_at": "2026-12-25T03:06:38.494361Z",
+      "status": "pending",
+      "attempts": 0,
+      "last_error": null,
+      "last_attempt_at": null,
+      "analysis": null,
+      "evidence_source": null,
+      "evidence_url": null,
+      "evidence_sha256": null,
+      "summary_generated_at": null,
+      "model": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "analysis_version": 0
+    },
+    {
+      "id": "doi:10.1093/jvimsj/aalag333",
+      "metadata": {
+        "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
+        "journal": "Journal of Veterinary Internal Medicine",
+        "journal_id": "jvim",
+        "publication_date": "2026-11-02",
+        "online_publication_date": null,
+        "publication_date_raw": "2026-Nov-02",
+        "doi": "10.1093/jvimsj/aalag333",
+        "pmid": "43237433",
+        "pmcid": null,
+        "publisher_url": "https://doi.org/10.1093/jvimsj/aalag333",
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237433/",
+        "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
+        "source": "pubmed",
+        "source_id": "43237433"
+      },
+      "aliases": [
+        "doi:10.1093/jvimsj/aalag333",
+        "pmid:43237433"
+      ],
+      "discovered_at": "2026-12-25T03:03:11.331889Z",
+      "updated_at": "2026-12-25T03:06:38.496307Z",
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "Unsupported sample size",
+      "last_attempt_at": "2026-12-25T03:22:51.312302Z",
+      "analysis": null,
+      "evidence_source": null,
+      "evidence_url": null,
+      "evidence_sha256": null,
+      "summary_generated_at": null,
+      "model": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "analysis_version": 0
+    },
+    {
+      "id": "doi:10.1093/jvimsj/aalag314",
+      "metadata": {
+        "title": "Expanding the genetic and clinical spectrum of mucopolysaccharidosis type I in dogs by identification of three novel pathogenic IDUA variants.",
+        "journal": "Journal of Veterinary Internal Medicine",
+        "journal_id": "jvim",
+        "publication_date": "2026-11-02",
+        "online_publication_date": null,
+        "publication_date_raw": "2026-Nov-02",
+        "doi": "10.1093/jvimsj/aalag314",
+        "pmid": "43237432",
+        "pmcid": null,
+        "publisher_url": "https://doi.org/10.1093/jvimsj/aalag314",
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237432/",
+        "abstract": "BACKGROUND: Mucopolysaccharidoses are a group of inherited lysosomal storage diseases. Mucopolysaccharidosis type I (MPS I) has been reported in dogs, but the clinical and genetic spectrum of MPS I in dogs remains unclear, with only a few pathogenic variants reported. OBJECTIVE: Identify disease-associated variants in dogs with MPS I and characterize the associated clinical, biochemical, and genetic findings to expand current understanding of the genetic and phenotypic variability in dogs with MPS I. ANIMALS: Five client-owned dogs diagnosed with MPS I across three ancestry backgrounds. METHODS: Clinical and biochemical findings were described, with radiographic and histopathologic data included when available. A candidate gene approach using PCR followed by sequencing was used to identify disease-associated variants. RESULTS: Corneal clouding and joint laxity were noted in all five dogs. Additional findings, including facial abnormalities, stunted growth, heart murmurs, cytoplasmic abnormalities of leukocytes, and morphologic vertebral abnormalities were recorded in some cases. Three novel homozygous variants in the IDUA gene were identified and considered pathogenic: a single nucleotide deletion (c.164del; p.(Leu55ArgfsTer52)) in two American Pit Bull Terrier dogs, a nonsense single nucleotide variant (c.892G > T; p.(Glu298Ter)) in two mixed breed dogs resembling American Pit Bull Terriers, and an 8-bp deletion (c.21_28del; p.(Pro9GlyfsTer50)) in a mixed breed dog with strong Siberian Husky ancestry. CONCLUSIONS AND CLINICAL IMPORTANCE: We identified three novel pathogenic IDUA variants and described the associated clinical phenotypes in dogs with MPS I, thereby expanding the recognized genetic and clinical spectrum of this disorder.",
+        "source": "pubmed",
+        "source_id": "43237432"
+      },
+      "aliases": [
+        "doi:10.1093/jvimsj/aalag314",
+        "pmid:43237432"
+      ],
+      "discovered_at": "2026-12-25T03:03:11.349147Z",
+      "updated_at": "2026-12-25T03:06:38.494645Z",
+      "status": "failed",
+      "attempts": 1,
+      "last_error": "Summary number missing from displayed findings",
+      "last_attempt_at": "2026-12-25T03:23:26.982340Z",
+      "analysis": null,
+      "evidence_source": null,
+      "evidence_url": null,
+      "evidence_sha256": null,
+      "summary_generated_at": null,
+      "model": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "analysis_version": 0
+    },
+    {
+      "id": "doi:10.1111/jsap.70235",
+      "metadata": {
+        "title": "Feline scapular fractures: classification, management and long-term outcomes in 23 cats (2010-2024).",
+        "journal": "Journal of Small Animal Practice",
+        "journal_id": "jsap",
+        "publication_date": "2026-12-23",
+        "online_publication_date": "2026-12-23",
+        "publication_date_raw": "2026-Dec-23",
+        "doi": "10.1111/jsap.70235",
+        "pmid": "43235855",
+        "pmcid": null,
+        "publisher_url": "https://doi.org/10.1111/jsap.70235",
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235855/",
+        "abstract": "OBJECTIVES: Report the classification, concurrent injuries, treatment and outcome of feline scapular fractures. METHODS: Retrospective descriptive study of feline scapular fractures presented to a single referral hospital. Data obtained included clinical examination, imaging findings, concurrent injuries, scapular fracture classification and treatment. Fractures were classified using a previously established system: stable extra-articular, unstable extra-articular and intra-articular (IA). Long-term owner follow-up incorporating the Feline Musculoskeletal Pain Index - short form. RESULTS: A total of 23 cats (25 fractures) were included. Vehicular trauma was the predominant cause (11/23 cats). Concurrent injuries occurred in 22/23 cats, most commonly thoracic (14/23). Fractures were classified as stable extra-articular (12/25), unstable extra-articular (11/25) and intra-articular (2/25). All unstable extra-articular fractures were comminuted and displaced. Seventeen fractures were managed conservatively (8/12 stable extra-articular, 8/11 unstable extra-articular, 1/2 intra-articular) and three surgically (1/12 stable extra-articular, 1/11 unstable extra-articular, 1/2 intra-articular). Four cats (five fractures) died prior to fracture treatment. Long-term follow-up was available for 12/19 cats that survived to discharge. Most conservatively managed cats (8/10) returned to normal activity following injury. This included five SEA, three UEA and one chronic IA fracture(s). Concurrent spinal injury was responsible for the remaining two conservatively managed cats (2 UEA) not returning to normal activity. Owner-reported functional ability was normal based on Feline Musculoskeletal Pain Index - short form scores. CLINICAL SIGNIFICANCE: Cats are predominantly affected by extra-articular scapular fractures, generally sustained following vehicular trauma. Careful examination is essential due to the likelihood of concurrent injuries. Despite having unstable extra-articular fractures, some cats in this series were successfully managed conservatively.",
+        "source": "pubmed",
+        "source_id": "43235855"
+      },
+      "aliases": [
+        "doi:10.1111/jsap.70235",
+        "pmid:43235855"
+      ],
+      "discovered_at": "2026-12-25T03:03:11.365077Z",
+      "updated_at": "2026-12-25T03:06:38.478451Z",
+      "status": "processed",
+      "attempts": 1,
+      "last_error": null,
+      "last_attempt_at": "2026-12-25T03:21:17.186986Z",
+      "analysis": {
+        "clinical_relevance": "direct",
+        "relevance_reason": "본 연구는 23마리의 임상 feline scapular fractures 사례를 대상으로 fracture 분류, 동반 손상, 치료법 및 장기 예후를 후향적으로 분석하였으며, 실제 환자에서의 보존적 및 외과적 치료 결과와 기능 회복 여부를 구체적으로 보고하였다.",
+        "primary_category": "surgery",
+        "tags": [
+          "orthopedics",
+          "surgery"
+        ],
+        "species": [
+          "cat"
+        ],
+        "disease_or_topic": "feline scapular fractures",
+        "study_design": "retrospective",
+        "sample_size": 23,
+        "sample_size_quote": "A total of 23 cats (25 fractures) were included.",
+        "objective": "고양이 어깨뼈 골절의 분류, 동반 손상, 치료 방법 및 장기 결과를 평가하고 보고하는 것.",
+        "study_methods": "단일 전문 병원에서 진료받은 feline scapular fractures 23마리를 대상으로 후향적 기술 연구를 수행하였다. 환자의 임상 검사, 영상 소견, 동반 손상 유무, 골절 분류 및 치료법에 대한 자료를 수집하였다. 골절은 stable extra-articular (SEA), unstable extra-articular (UEA), intra-articular (IA)로 분류하였다. 장기 추적조사는 Feline Musculoskeletal Pain Index - short form을 사용한 보호자 설문을 포함하였다.",
+        "one_sentence_summary": "본 연구는 2010~2024년 동안 단일 병원에 내원한 23마리 고양이의 25건 scapular fracture를 후향적으로 분류하고 치료 및 장기 예후를 평가하였다. 12건이 stable extra-articular, 11건이 unstable extra-articular, 2건이 intra-articular로 분류되었으며, 주로 차량사고가 원인이었다. 17건은 보존적 치료, 3건은 외과적 치료를 받았고, 4마리는 치료 전 사망하였다. 장기 추적(12마리)에서 보존적 치료 대부분이 정상 활동으로 회복되었으나, 동반 척수 손상 환자 2마리는 그렇지 못했다.",
+        "key_results": [
+          {
+            "result": "골절 유형은 stable extra-articular 12건, unstable extra-articular 11건, intra-articular 2건으로 분류되었으며, unstable extra-articular 골절은 모두 분쇄 및 변위가 있었다.",
+            "evidence_quote": "Fractures were classified as stable extra-articular (12/25), unstable extra-articular (11/25) and intra-articular (2/25). All unstable extra-articular fractures were comminuted and displaced."
+          },
+          {
+            "result": "17건은 보존적 치료되었고(SEA 8건, UEA 8건, IA 1건), 3건은 외과적 치료되었으며(SEA 1건, UEA 1건, IA 1건), 4마리는 치료 전에 사망하였다.",
+            "evidence_quote": "Seventeen fractures were managed conservatively (8/12 stable extra-articular, 8/11 unstable extra-articular, 1/2 intra-articular) and three surgically (1/12 stable extra-articular, 1/11 unstable extra-articular, 1/2 intra-articular). Four cats (five fractures) died prior to fracture treatment."
+          },
+          {
+            "result": "기능 회복이 되지 않은 2마리는 모두 동반된 척수 손상 환자였다.",
+            "evidence_quote": "Concurrent spinal injury was responsible for the remaining two conservatively managed cats (2 UEA) not returning to normal activity."
+          }
+        ],
+        "authors_conclusion": "고양이의 어깨뼈 골절은 주로 extra-articular 형태이고 차량 사고 후 발생하며, 동반 손상이 많기 때문에 상세한 신체 검사가 필수이다. 불안정한 extra-articular 골절도 일부는 보존적 치료로 성공적으로 관리될 수 있음을 시사한다.",
+        "clinical_takeaway": "고양이 scapular fracture 환자에서 fracture 유형을 정확히 분류하고, 특히 치명적인 동반 손상 유무를 면밀히 평가하는 것이 중요하다. 본 연구에서 불안정한 extra-articular 골절이라도 보존적 치료로 기능적 회복이 가능함을 보여주므로, 모든 경우에 외과적 치료가 반드시 필요한 것은 아니다. 다만 동반 척수 손상이 있으면 예후가 좋지 않을 수 있으므로 이 경우 별도의 관리가 필요하다. 제한적으로 후향적이고 표본 크기가 작은 연구임을 고려해야 한다.",
+        "limitations": [
+          "후향적 연구 설계로 인과관계 입증에 한계가 있다.",
+          "표본 크기가 23마리로 상대적으로 작다.",
+          "단일 기관 데이터로 일반화에 제한이 있을 수 있다.",
+          "장기 추적은 12마리에 국한되어 일부 환자의 중재 효과 평가가 어렵다.",
+          "치료 결정에 대한 무작위 배정이 없어 선택 편향 가능성이 존재한다."
+        ],
+        "recommended": true,
+        "recommendation_reason": "임상 고양이 scapular fracture 환자에 대해 fracture 유형별 치료 반응과 장기 기능 회복을 보고하며, 보존적 치료의 성공 사례를 포함해 실제 임상 의사결정에 유용한 정보를 제공하기 때문이다."
+      },
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43235855/",
+      "evidence_sha256": "af718e4c4f715f58037dc5849c9c3c4f537b7940b254cd684a5bc3adcf7d16ed",
+      "summary_generated_at": "2026-12-25T03:21:32.514792Z",
+      "model": "gpt-4.1-mini",
+      "input_tokens": 2642,
+      "output_tokens": 1318,
+      "analysis_version": 2
     }
   ],
-  "last_successful_collection": "2026-12-24T03:13:42.042124Z",
-  "last_attempt": "2026-12-24T03:13:42.042124Z",
-  "ai_budget_date": "2026-12-24",
+  "last_successful_collection": "2026-12-25T03:03:10.344096Z",
+  "last_attempt": "2026-12-25T03:03:10.344096Z",
+  "ai_budget_date": "2026-12-25",
   "ai_budget_used": 12
 }

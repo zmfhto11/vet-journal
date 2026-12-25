@@ -1,9 +1,71 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T03:20:06.585279+00:00",
-  "last_successful_collection": "2026-12-24T03:13:42.042124Z",
+  "generated_at": "2026-12-25T03:26:07.259302+00:00",
+  "last_successful_collection": "2026-12-25T03:03:10.344096Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "Feline scapular fractures: classification, management and long-term outcomes in 23 cats (2010-2024).",
+      "journal": "Journal of Small Animal Practice",
+      "journal_id": "jsap",
+      "publication_date": "2026-12-23",
+      "online_publication_date": "2026-12-23",
+      "publication_date_raw": "2026-Dec-23",
+      "doi": "10.1111/jsap.70235",
+      "pmid": "43235855",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/jsap.70235",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235855/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 23마리의 임상 feline scapular fractures 사례를 대상으로 fracture 분류, 동반 손상, 치료법 및 장기 예후를 후향적으로 분석하였으며, 실제 환자에서의 보존적 및 외과적 치료 결과와 기능 회복 여부를 구체적으로 보고하였다.",
+      "primary_category": "surgery",
+      "tags": [
+        "orthopedics",
+        "surgery"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "feline scapular fractures",
+      "study_design": "retrospective",
+      "sample_size": 23,
+      "sample_size_quote": "A total of 23 cats (25 fractures) were included.",
+      "objective": "고양이 어깨뼈 골절의 분류, 동반 손상, 치료 방법 및 장기 결과를 평가하고 보고하는 것.",
+      "study_methods": "단일 전문 병원에서 진료받은 feline scapular fractures 23마리를 대상으로 후향적 기술 연구를 수행하였다. 환자의 임상 검사, 영상 소견, 동반 손상 유무, 골절 분류 및 치료법에 대한 자료를 수집하였다. 골절은 stable extra-articular (SEA), unstable extra-articular (UEA), intra-articular (IA)로 분류하였다. 장기 추적조사는 Feline Musculoskeletal Pain Index - short form을 사용한 보호자 설문을 포함하였다.",
+      "one_sentence_summary": "본 연구는 2010~2024년 동안 단일 병원에 내원한 23마리 고양이의 25건 scapular fracture를 후향적으로 분류하고 치료 및 장기 예후를 평가하였다. 12건이 stable extra-articular, 11건이 unstable extra-articular, 2건이 intra-articular로 분류되었으며, 주로 차량사고가 원인이었다. 17건은 보존적 치료, 3건은 외과적 치료를 받았고, 4마리는 치료 전 사망하였다. 장기 추적(12마리)에서 보존적 치료 대부분이 정상 활동으로 회복되었으나, 동반 척수 손상 환자 2마리는 그렇지 못했다.",
+      "key_results": [
+        {
+          "result": "골절 유형은 stable extra-articular 12건, unstable extra-articular 11건, intra-articular 2건으로 분류되었으며, unstable extra-articular 골절은 모두 분쇄 및 변위가 있었다.",
+          "evidence_quote": "Fractures were classified as stable extra-articular (12/25), unstable extra-articular (11/25) and intra-articular (2/25). All unstable extra-articular fractures were comminuted and displaced."
+        },
+        {
+          "result": "17건은 보존적 치료되었고(SEA 8건, UEA 8건, IA 1건), 3건은 외과적 치료되었으며(SEA 1건, UEA 1건, IA 1건), 4마리는 치료 전에 사망하였다.",
+          "evidence_quote": "Seventeen fractures were managed conservatively (8/12 stable extra-articular, 8/11 unstable extra-articular, 1/2 intra-articular) and three surgically (1/12 stable extra-articular, 1/11 unstable extra-articular, 1/2 intra-articular). Four cats (five fractures) died prior to fracture treatment."
+        },
+        {
+          "result": "기능 회복이 되지 않은 2마리는 모두 동반된 척수 손상 환자였다.",
+          "evidence_quote": "Concurrent spinal injury was responsible for the remaining two conservatively managed cats (2 UEA) not returning to normal activity."
+        }
+      ],
+      "authors_conclusion": "고양이의 어깨뼈 골절은 주로 extra-articular 형태이고 차량 사고 후 발생하며, 동반 손상이 많기 때문에 상세한 신체 검사가 필수이다. 불안정한 extra-articular 골절도 일부는 보존적 치료로 성공적으로 관리될 수 있음을 시사한다.",
+      "clinical_takeaway": "고양이 scapular fracture 환자에서 fracture 유형을 정확히 분류하고, 특히 치명적인 동반 손상 유무를 면밀히 평가하는 것이 중요하다. 본 연구에서 불안정한 extra-articular 골절이라도 보존적 치료로 기능적 회복이 가능함을 보여주므로, 모든 경우에 외과적 치료가 반드시 필요한 것은 아니다. 다만 동반 척수 손상이 있으면 예후가 좋지 않을 수 있으므로 이 경우 별도의 관리가 필요하다. 제한적으로 후향적이고 표본 크기가 작은 연구임을 고려해야 한다.",
+      "limitations": [
+        "후향적 연구 설계로 인과관계 입증에 한계가 있다.",
+        "표본 크기가 23마리로 상대적으로 작다.",
+        "단일 기관 데이터로 일반화에 제한이 있을 수 있다.",
+        "장기 추적은 12마리에 국한되어 일부 환자의 중재 효과 평가가 어렵다.",
+        "치료 결정에 대한 무작위 배정이 없어 선택 편향 가능성이 존재한다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "임상 고양이 scapular fracture 환자에 대해 fracture 유형별 치료 반응과 장기 기능 회복을 보고하며, 보존적 치료의 성공 사례를 포함해 실제 임상 의사결정에 유용한 정보를 제공하기 때문이다.",
+      "id": "doi:10.1111/jsap.70235",
+      "discovered_at": "2026-12-25 03:03:11.365077+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43235855/",
+      "summary_generated_at": "2026-12-25 03:21:32.514792+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "Should the owner stay? Owner presence during canine and feline veterinary examinations: welfare evidence and clinical risk assessment.",
       "journal": "Journal of Small Animal Practice",
@@ -6780,6 +6842,66 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Citation clarification regarding feline eltrombopag in the \"ACVIM consensus statement on the treatment of immune thrombocytopenia in dogs and cats\".",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-09-01",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Sep-01",
+      "doi": "10.1093/jvimsj/aalag213",
+      "pmid": "42725899",
+      "pmcid": "PMC13563665",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag213",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42725899/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "이 연구는 feline eltrombopag의 효능과 관련된 in vitro 실험적 증거와 문헌 인용의 혼란을 명확하게 하는 내용으로, 실제 임상 치료 효과에 대한 직접적 임상 연구는 아니며, 주로 학술적 정확성에 초점을 맞춘 간접적 관련성 연구입니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "immune thrombocytopenia",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "고양이에서 eltrombopag의 효능에 관해 미국수의내과학회(ACVIM) consensus statement에서 인용된 연구의 정확성을 검토하고 인용 문헌을 명확히 하는 것을 목적으로 하였습니다.",
+      "study_methods": "ACVIM consensus statement에서 고양이 immune thrombocytopenia 치료를 위한 thrombopoietin receptor agonists 부문에 인용된 선행 연구들을 검토하여, eltrombopag (SB-497115)와 유사하나 다른 화합물인 SB 394725를 평가한 연구가 잘못 인용된 사실을 밝혔습니다. 또한, eltrombopag 고양이 실험 데이터를 포함한 초기 학술 발표(Abstract)를 확인하여, 명확한 문헌 인용을 제안하였습니다.",
+      "one_sentence_summary": "이 연구는 ACVIM immune thrombocytopenia consensus statement에서 고양이에 대한 eltrombopag의 비효과성 근거 인용에 오류가 있음을 지적하였습니다. 본래 인용된 논문은 eltrombopag가 아닌 SB 394725라는 다른 화합물에 대해 다뤘으며, 고양이에서 eltrombopag의 비효과성은 초기 학술 발표(Abstract)에서 직접적인 실험 증거로 지지됨을 밝혔습니다. 이로써 eltrombopag의 고양이에서의 비효능성 결론은 유지되나, 인용 근거 문헌 교체 또는 보완이 권고되었습니다.",
+      "key_results": [
+        {
+          "result": "Eltrombopag (SB-497115)은 고양이 혈소판에서 활성 신호를 유발하지 않는 것으로 보고되었으며, 이는 고양이에서의 불활성 가능성을 시사한다.",
+          "evidence_quote": "In that study, SB-497115-induced signaling was detected in human and chimpanzee platelets, but not in feline platelets."
+        },
+        {
+          "result": "ACVIM consensus statement는 고양이에서 eltrombopag의 비효과성을 선언하였으나, 해당 근거 인용은 SB 394725에 대한 연구였으며, 이는 eltrombopag와는 다른 화합물이다.",
+          "evidence_quote": "In the treatment consensus statement, the evidence summary for thrombopoietin receptor agonists in cats states, “Eltrombopag is unlikely to be effective in cats,” citing reference 93.1 Reference 93 corresponds to the study by Erickson-Miller et al.2 describing the discovery and characterization of the nonpeptidyl thrombopoietin receptor agonist SB 394725. Although that study provides relevant evidence regarding the species specificity of this class of small-molecule thrombopoietin receptor agonists, the compound evaluated was SB 394725, which is a different compound from eltrombopag (SB-497115)."
+        },
+        {
+          "result": "SB-497115은 이후 eltrombopag로 개발되어 임상 사용되고 있다.",
+          "evidence_quote": "SB-497115 was subsequently developed clinically as eltrombopag."
+        }
+      ],
+      "authors_conclusion": "본 서한은 ACVIM consensus statement의 eltrombopag 관련 인용 오류를 지적하며, 고양이 대상 직접적인 실험 증거가 포함된 문헌으로 교체하길 제안합니다. 이로써 eltrombopag의 고양이에서의 비효능성 결론은 변하지 않지만, 인용의 정확성을 높일 수 있습니다.",
+      "clinical_takeaway": "고양이 immune thrombocytopenia 치료에서 eltrombopag의 효과가 낮을 것으로 간주하는 ACVIM consensus statement 내용은 기존 실험 데이터와 일치합니다. 다만, 임상적 판단 시 참고하는 문헌이 정확한 화합물에 대한 직접 실험 자료인지 확인하는 과정이 중요합니다. 본 연구는 정확한 문헌 인용의 중요성을 강조하며, 해당 약물의 고양이 대상 직접적 효능 연구 자체가 매우 제한적임을 상기시킵니다. 따라서 임상적 적용 전 추가적인 직접적인 임상 데이터 확보가 필요하며, 현재까지는 eltrombopag의 고양이에서의 효과 기대가 낮은 점을 고려해야 합니다.",
+      "limitations": [
+        "이 연구는 문헌 인용 오류 및 해명에 관한 서한으로, 별도의 임상시험이나 전향적 연구가 아님.",
+        "고양이에서 eltrombopag 직접 임상적 효능이나 부작용에 관한 데이터는 제공하지 않음.",
+        "전문가 의견 및 비임상 연구만으로 해석되어 실제 임상 적용에 제한이 있음.",
+        "초기 학술 발표(Abstract)에 의존한 부분이 있어 완전한 발표 논문에 비해 자료가 제한적임."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1093/jvimsj/aalag213",
+      "discovered_at": "2026-09-16 01:13:31.967749+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13563665",
+      "summary_generated_at": "2026-12-25 03:25:17.006419+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Retrospective analysis of 68 domestic ferrets with urethral obstruction shows high rate of euthanasia at presentation despite good survival to discharge.",
       "journal": "Journal of the American Veterinary Medical Association",
       "journal_id": "javma",
@@ -9646,6 +9768,70 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42429579/",
       "summary_generated_at": "2026-11-10 04:38:47.926811+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Surgery and Adjuvant Electrochemotherapy Compared to Surgery Alone for Treatment of Canine Incompletely Excised Soft Tissue Sarcomas.",
+      "journal": "Veterinary and Comparative Oncology",
+      "journal_id": "vco",
+      "publication_date": null,
+      "online_publication_date": "2026-07-09",
+      "publication_date_raw": "2026-Dec",
+      "doi": "10.1111/vco.70088",
+      "pmid": "42421602",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/vco.70088",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42421602/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 incompletely excised canine soft tissue sarcomas 환자에서 surgery 단독 치료와 surgery 후 adjuvant electrochemotherapy(ECT) 치료의 국소 재발률과 재발까지 기간(time to recurrence)을 비교하여, ECT가 국소 종양 조절에 미치는 영향을 직접적으로 평가했습니다. 따라서 연구 대상과 개입이 임상 현장에 직접 관련 있습니다.",
+      "primary_category": "oncology",
+      "tags": [
+        "internal_medicine",
+        "oncology",
+        "soft_tissue_surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine incompletely excised soft tissue sarcomas",
+      "study_design": "retrospective",
+      "sample_size": 43,
+      "sample_size_quote": "Forty-three dogs met the inclusion criteria: 22 underwent surgery alone, and 21 surgery followed by adjuvant ECT.",
+      "objective": "incompletely excised cutaneous or subcutaneous low and intermediate-grade soft tissue sarcomas 환자에서 surgery alone과 surgery 후 adjuvant electrochemotherapy의 재발률과 재발까지 기간(time to recurrence)을 비교하고 ECT 관련 독성을 평가함.",
+      "study_methods": "한 종양학 센터에서 비전이(non-metastatic)이고 완전한 검사(staged)가 이루어진, 최소 10개월 추적 관찰 가능한 43마리 개의 진료 기록을 후향적으로 검토했다. 대상은 surgery alone군(22마리)과 surgery 후 adjuvant ECT군(21마리)으로 나누었다. ECT는 며칠 간격으로 두 세션, 각각 정맥 내 bleomycin 투여 후 biphasic pulse를 plate 전극을 사용해 전달하는 방식이었다. 주요 평가 변수는 국소 재발률과 Kaplan-Meier법을 이용한 재발까지 기간(time to recurrence)이었고, ECT의 국소 독성도 기록했다.",
+      "one_sentence_summary": "비전이, low 및 intermediate-grade soft tissue sarcomas를 가진 43마리 개를 대상으로 한 후향적 연구에서, 22마리는 surgery alone을 받았고 21마리는 surgery 후 adjuvant electrochemotherapy(ECT)를 받았다. 재발률은 surgery alone군에서 68.2%, ECT군에서 33.3%였고, Kaplan-Meier 분석 결과 ECT군에서 재발까지 기간이 유의하게 더 길었다(median 미도달 vs. 534일, p=0.044). 치료는 대체로 잘 견뎌졌으며, 38%에서 경한 일시적 국소 염증이 관찰되었다.",
+      "key_results": [
+        {
+          "result": "surgery alone 군에서는 국소 재발률이 68.2%였고, surgery 후 ECT 군에서는 33.3%였다.",
+          "evidence_quote": "Recurrence occurred in 68.2% and 33.3% of cases, respectively."
+        },
+        {
+          "result": "Kaplan-Meier 분석에서 ECT군의 재발까지 기간이 surgery alone군에 비해 유의하게 길었으며, median time to recurrence는 ECT군에서 도달하지 않았고 surgery alone군에서 534일이었다(p = 0.044).",
+          "evidence_quote": "Kaplan-Meier analysis showed a significantly longer TTR in the ECT group (median not reached vs. 534 days; p = 0.044)."
+        },
+        {
+          "result": "ECT 치료는 비교적 안전했으며, 개의 38%에서 경한 일시적 국소 염증이 관찰되었다.",
+          "evidence_quote": "Treatment was well tolerated, with mild transient local inflammation in 38% of dogs."
+        }
+      ],
+      "authors_conclusion": "ECT는 incompletely excised canine soft tissue sarcomas 치료 시 국소 종양 조절을 개선하는 안전하고 유망한 보조치료법임을 본 연구는 시사했다.",
+      "clinical_takeaway": "incompletely excised soft tissue sarcomas 환자에서 surgery 단독 처치와 비교했을 때, surgery 후 adjuvant electrochemotherapy 치료는 국소 재발률을 절반 이하로 낮추고 재발까지 시간을 유의하게 연장시켰습니다. 이 연구는 ECT가 안전하게 잘 견뎌지며 경한 국소 염증 외 심각한 독성은 드물다는 점도 보고했습니다. 따라서 불완전 절제된 종양의 국소 재발 위험을 줄이기 위해 ECT 보조치료를 고려할 수 있는 근거를 제공합니다. 그러나 후향적 연구이고 표본 크기가 제한적이라는 점에서, 다양한 병기와 조직학적 특성의 환자에 대한 일반화는 신중해야 하며, 추가 전향적 연구가 필요합니다.",
+      "limitations": [
+        "후향적 연구 설계로 인한 편향 가능성",
+        "표본 크기가 43마리로 비교적 작음",
+        "단일 센터에서 수행되어 외적 타당성 제한",
+        "장기적 추적 관찰 부족으로 일부 재발이나 부작용이 누락되었을 가능성",
+        "환자별 종양 조직학적 세부 및 추가 치료변수가 제한적으로 보고됨",
+        "abstract만 제공되어 구체적 세부방법 및 통계분석 정보 부족"
+      ],
+      "recommended": true,
+      "recommendation_reason": "연구가 임상에서 실제 incompletely excised canine soft tissue sarcomas 환자에 적용 가능한 치료법으로 electrochemotherapy의 안전성과 효과를 직접적으로 평가해, 보조치료로 적극 고려할 만한 합리적 근거를 제시함으로써, 임상 의사결정에 실질적인 참고가 되기 때문입니다.",
+      "id": "doi:10.1111/vco.70088",
+      "discovered_at": "2026-11-10 04:36:50.247245+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42421602/",
+      "summary_generated_at": "2026-12-25 03:24:27.673849+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -15497,6 +15683,77 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Comparison of Four Sedation and Anaesthesia Protocols during Stress Radiography of the Coxofemoral Joint Using a Distension Device Modified for Force Measurements.",
+      "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+      "journal_id": "vcot",
+      "publication_date": null,
+      "online_publication_date": "2026-03-13",
+      "publication_date_raw": "2026-Nov",
+      "doi": "10.1055/a-2823-8773",
+      "pmid": "41825482",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1055/a-2823-8773",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41825482/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "이 연구는 개의 고관절 스트레스 방사선 촬영 시 사용되는 네 가지 서로 다른 sedation/anaesthesia protocol을 비교하여 직접적인 임상적 영향을 평가하였기 때문에 직접적인 연관성이 있습니다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "anesthesia",
+        "orthopedics",
+        "emergency_critical_care"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine hip dysplasia stress radiography sedation protocols",
+      "study_design": "prospective",
+      "sample_size": 10,
+      "sample_size_quote": "Ten Beagle dogs were randomly assigned",
+      "objective": "개의 고관절 스트레스 방사선 촬영 시 최대 laxity index에 대한 sedation/anaesthesia protocol의 영향을 평가하는 것입니다.",
+      "study_methods": "총 10마리의 Beagle 개가 무작위로 네 가지 서로 다른 sedation/anaesthesia protocol 하에서 세 차례의 스트레스 방사선 촬영을 받도록 배정되었습니다. 각 프로토콜마다 체온, 심박수, 호흡수 등의 생리학적 지표와 절차의 용이성 그리고 laxity index가 평가되었습니다.",
+      "one_sentence_summary": "10마리 Beagle 개를 대상으로 네 가지 sedation/anaesthesia protocol (A: dexmedetomidine/butorphanol, B: dexmedetomidine/butorphanol/midazolam, C: dexmedetomidine/ketamine, D: dexmedetomidine/propofol)을 무작위로 교차 적용하며 고관절 스트레스 방사선 촬영 시 최대 laxity index와 절차 용이성을 평가했습니다. 모든 프로토콜에서 주요 생리적 지표는 정상 범위 내에 있었으나 protocol C에서 한 마리가 발작을 경험하였고, protocol A와 B에서는 laxity 지수의 plateau phase가 확인되었습니다. 전반적으로 protocol B가 가장 높은 점수를 받으며 이상 반응 없이 최적의 sedation 프로토콜로 나타났습니다.",
+      "key_results": [
+        {
+          "result": "모든 protocol에서 체온, 심박수, 호흡수는 정상 범위 내에 유지되었다.",
+          "evidence_quote": "Parameters such as temperature, heart rate and respiratory rate remained within normal ranges for all protocols."
+        },
+        {
+          "result": "protocol C에서 dexmedetomidine과 ketamine 조합 사용 후 한 마리가 발작을 경험하였다.",
+          "evidence_quote": "One dog experienced a seizure after dexmedetomidine and ketamine sedation (protocol C)."
+        },
+        {
+          "result": "protocol B와 A는 절차의 용이성 면에서 protocol C와 D보다 유의미하게 더 좋은 평가를 받았다.",
+          "evidence_quote": "Protocol B (dexmedetomidine/butorphanol/midazolam) and protocol A (dexmedetomidine/butorphanol) scored significantly better than protocol C (dexmedetomidine/ketamine) and D (dexmedetomidine/propofol) in various aspects of ease of the procedure."
+        },
+        {
+          "result": "최대 laxity 지수는 protocol A, B, D에서 유사하였으나 plateau phase는 A와 B에서만 관찰되었다.",
+          "evidence_quote": "While the maximum laxity was similar between protocols A, B and D, only in protocols A and B, a plateau phase was reached."
+        },
+        {
+          "result": "protocol B가 전반적으로 가장 우수한 점수를 받았다.",
+          "evidence_quote": "Overall, protocols A and B performed similarly; the best scores were, however, consistently allocated to protocol B."
+        }
+      ],
+      "authors_conclusion": "고관절 스트레스 방사선 촬영 시 dexmedetomidine, butorphanol, midazolam 조합의 sedation protocol이 실용적이고 높은 laxity index를 제공하며 부작용이 없는 가장 바람직한 방법으로 평가된다.",
+      "clinical_takeaway": "개의 고관절 스트레스 방사선 촬영 시 선택하는 sedation protocol은 검사 정확도와 환자 안전에 매우 중요합니다. 이 연구에서 dexmedetomidine, butorphanol, midazolam 세 약물을 조합한 protocol B가 가장 우수한 절차의 용이성과 안정성을 보였으며, 최대 laxity index도 높아 임상에서 이상적인 선택이 될 수 있음을 시사합니다. 다만, 발작 등의 중대한 부작용은 ketamine 조합 프로토콜에서 관찰되어 주의가 필요합니다. 본 연구는 소수의 Beagle 개 대상이고 교차 시험 디자인이므로 다양한 품종과 임상 환경으로 확대 적용 시 신중한 해석이 요구됩니다. 따라서 protocol B는 고관절 이형성증 스트레스 촬영의 sedative로 유력하나, 환자 상태에 따라 맞춤 선택이 필요합니다.",
+      "limitations": [
+        "연구 대상이 10마리 Beagle 개로 제한되어 품종 간 차이가 반영되지 않았다.",
+        "세 차례의 교차 시험이였으나 해당 연구의 통계power나 장기적 부작용 평가는 언급되지 않았다.",
+        "abstract-only evidence로 상세한 프로토콜 용량 및 부작용 관리 방법 등이 부족하다.",
+        "임상 현장 다양한 환자군 적용 가능성 및 외부 타당도는 평가되지 않았다."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 개 고관절 스트레스 방사선 촬영에 직접 적용 가능한 여러 sedation protocol을 비교 분석하여, 명확한 부작용 사례와 작업 용이성 및 검사 지표 차이를 제시하였습니다. 이는 임상에서 sedation 선택 시 중요한 근거로써 활용 가능하며, 구체적 조합을 제시해 사용을 권장할 만합니다.",
+      "id": "doi:10.1055/a-2823-8773",
+      "discovered_at": "2026-11-15 02:38:26.275243+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41825482/",
+      "summary_generated_at": "2026-12-25 03:24:07.014712+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -16024,19 +16281,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 712
+        "received": 373
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 496
+        "received": 497
       }
     },
-    "started_at": "2026-12-24T03:13:42.042183+00:00",
-    "since": "2026-11-09",
-    "processed": 1,
+    "started_at": "2026-12-25T03:03:10.344146+00:00",
+    "since": "2026-11-10",
+    "processed": 4,
     "refreshed": 0,
-    "failed": 23,
-    "deferred": 1417,
-    "finished_at": "2026-12-24T03:20:06.403087+00:00"
+    "failed": 14,
+    "deferred": 1425,
+    "finished_at": "2026-12-25T03:26:07.083716+00:00"
   }
 }
