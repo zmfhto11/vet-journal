@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T03:26:07.259302+00:00",
-  "last_successful_collection": "2026-12-25T03:03:10.344096Z",
+  "generated_at": "2026-12-26T03:02:18.733948+00:00",
+  "last_successful_collection": "2026-12-26T02:57:52.868033Z",
   "mode": "live",
   "papers": [
     {
@@ -2543,6 +2543,80 @@
       "evidence_source": "abstract",
       "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43021593/",
       "summary_generated_at": "2026-11-14 03:14:24.824260+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
+      "title": "Ultrasound-measured renal length and corticomedullary thickness for the diagnosis and staging of chronic kidney disease in cats.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-11-02",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Nov-02",
+      "doi": "10.1093/jvimsj/aalag274",
+      "pmid": "43008072",
+      "pmcid": "PMC13750376",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag274",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43008072/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 임상 현장에서 반려 고양이의 만성 신부전(CKD) 진단에 초음파로 측정한 신장 길이와 corticomedullary 두께가 유용한 지표인지 직접 평가하였으며, 실제 환자 데이터를 바탕으로 결과를 도출하였다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "gastroenterology"
+      ],
+      "species": [
+        "cat"
+      ],
+      "disease_or_topic": "chronic kidney disease",
+      "study_design": "retrospective",
+      "sample_size": 259,
+      "sample_size_quote": "Two hundred fifty-nine client-owned cats: healthy (n = 179), CKD-affected (n = 38), and nonazotemic hyperthyroid (n = 42).",
+      "objective": "고양이에서 초음파로 측정한 신장 길이, renal cortical thickness (RCT), renal medullary thickness (RMT) 및 이들로부터 도출한 corticomedullary (CM) 비율이 CKD 진단과 중증도 평가에 유용한지, 그리고 하이퍼치로이드증의 영향을 평가하였다. 또한, 나이, 체중, 성별, 좌우 신장 차이 및 측정자 간 변동도 분석하였다.",
+      "study_methods": "수의과 대학 소규모 동물 클리닉에서 복부 초음파를 시행한 임상 고양이 기록을 후향적으로 검토하였다. 대상은 건강한 고양이 179마리, CKD 진단 38마리, 비아조템(hyperthyroid) 42마리로 구성되었다. 신장의 길이와 RCT, RMT를 각각 longitudinal, dorsal, transverse 초음파 영상에서 측정하였다. 초음파는 ECVDI 전문의 또는 지도하의 레지던트가 표준화된 프로토콜로 수행했고 측정은 전문의(전문가)와 초보 수의사가 독립적으로 진행하였다. 측정값의 그룹별 차이, 진단 정확성(ROC분석), 생물학적 요인들의 영향 및 측정자 간 일치도(ICCs)를 통계학적으로 분석하였다.",
+      "one_sentence_summary": "두백오십구 마리의 임상 반려 고양이(건강군 179, CKD 38, 하이퍼치로이드 42)에서 후향적으로 초음파 신장 길이와 corticomedullary 두께를 측정하였고, CKD 고양이에서는 신장 길이가 정상군 대비 평균 0.49cm(13.26%) 짧았고, corticomedullary thickness도 유의하게 감소하였다. ROC 분석에서 신장 길이 및 renal medullary thickness는 CKD 진단에서 상대적으로 높은 정확도를 보였으나, 신장 지표들은 CKD 중증도(IRIS 단계)를 반영하지 못했다. 연령, 체중, 성별, 좌우 신장 차이가 생리적 변이를 일으켰으며, 초음파 측정자의 경험 차이에 따른 변이가 상당하였다.",
+      "key_results": [
+        {
+          "result": "CKD 고양이는 건강 및 하이퍼치로이드 고양이와 비교해 신장 길이가 평균 -0.49 cm (-13.26%) 짧았다.",
+          "evidence_quote": "Compared with age-comparable healthy cats, CKD-affected cats had shorter kidneys (-0.49 cm, -13.26%, P < .001)"
+        },
+        {
+          "result": "CKD 고양이는 CKD 비대상 고양이보다 dorsal plane에서 cortical thickness가 -0.10 cm (16.23%) 감소하였다.",
+          "evidence_quote": "thinner cortices (dorsal: -0.10 cm, -16.23%, P < .001"
+        },
+        {
+          "result": "CKD 고양이는 dorsal plane에서 medullary thickness가 -0.28 cm (26.25%) 감소하였다.",
+          "evidence_quote": "thinner medullae (dorsal: -0.28 cm, -26.25%, P < .001"
+        },
+        {
+          "result": "CKD 고양이와 연령대가 비슷한 건강 고양이를 구분하는 데, 신장 길이 3.33 cm 이하가 민감도 70%, 특이도 80%였다.",
+          "evidence_quote": "For renal length, the optimal cut-off was set at 3.33 cm, yielding a sensitivity of 70% and a specificity of 80%."
+        },
+        {
+          "result": "Dorsal plane에서 renal medullary thickness 0.99 cm 이하가 CKD 진단 기준으로 민감도 87%, 특이도 67%였다.",
+          "evidence_quote": "For dorsally measured RMT, the optimal cut-off was set at 0.99 cm, yielding a sensitivity of 87% and specificity of 67%."
+        },
+        {
+          "result": "CKD의 IRIS 단계별로 신장 길이, RCT, RMT는 명확히 구분되지 않아 질병 중증도를 반영하지 못했다.",
+          "evidence_quote": "none of the measurements distinguished among the different IRIS stages of disease"
+        }
+      ],
+      "authors_conclusion": "초음파로 측정한 신장 길이와 renal medullary thickness는 고양이 CKD 진단에 유용한 지표였으나, 생물학적 변이와 측정자 간 변동성 때문에 이를 고려해야 한다. 반면, corticomedullary ratio는 진단적 가치가 미흡하며 질병 중증도 판단에도 제한적이다.",
+      "clinical_takeaway": "이 연구는 임상에서 초음파로 평가한 신장 길이와 renal medullary thickness가 CKD 고양이를 정상 또는 하이퍼치로이드 고양이와 구분하는 데 유용할 수 있음을 시사한다. 그러나 CKD 중증도 구별에는 한계가 있으며, 나이, 체중, 성별 등의 생물학적 차이와 초음파 경험 차이가 측정 결과에 상당한 영향을 미칠 수 있다. 따라서 진단적 해석 시 초음파 측정자의 전문성과 좌우 신장 차이 같은 생리적 변이 요소를 함께 고려하는 것이 중요하며, 단일 신장 측정보다는 양측 신장 평균값을 사용하는 접근이 추천된다. 본 결과는 다기관, 전향적 연구와 더 다양하고 경험이 균일한 측정자 간의 재현성 평가가 추가로 필요함을 보여준다.",
+      "limitations": [
+        "후향적 연구 디자인으로 동일 고양이에 대한 추적 관찰이 없어 질병 진행에 따른 신장 변화 평가 어려움.",
+        "12년간 여러 초음파 기기 및 다양한 검사자가 관여해 영상 일관성 저하 가능성.",
+        "CKD 진단을 혈청 및 소변 생화학 중심으로 하여 초기 CKD 발견에 제한적일 수 있음.",
+        "하이퍼치로이드 고양이는 미치료 상태로, 일부에서 잠재적 CKD 동반 가능성 배제 어려움.",
+        "CKD 군에 IRIS 1, 4단계 고양이 수가 적어 중증도와 신장 지표 연관성 분석에 통계적 제약 존재."
+      ],
+      "recommended": true,
+      "recommendation_reason": "임상 반려 고양이에서 CKD 진단과 감별에 직결되는 초음파 신장 길이 및 renal medullary thickness의 사용 가치를 대규모 환자군으로 실증하였으며, 측정자 변이를 포함한 현실적 한계까지 명확히 제시해 현실적 진단 지침 개선에 기여할 수 있기 때문임.",
+      "id": "doi:10.1093/jvimsj/aalag274",
+      "discovered_at": "2026-11-11 02:46:05.855603+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC13750376",
+      "summary_generated_at": "2026-12-26 02:59:35.932831+00:00",
       "analysis_model": "gpt-4.1-mini"
     },
     {
@@ -15754,6 +15828,67 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Biomechanical Analysis of Orthogonal Plating and Plate-Rod Combination in a Canine Tibial Fracture Gap Model.",
+      "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+      "journal_id": "vcot",
+      "publication_date": null,
+      "online_publication_date": "2026-03-11",
+      "publication_date_raw": "2026-Nov",
+      "doi": "10.1055/a-2817-6823",
+      "pmid": "41812685",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1055/a-2817-6823",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41812685/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 대형견의 경골 골절 간격 모델에서 다양한 이차 고정 방법을 비교하여 임상에서 골절 치료에 직접 적용 가능한 기계적 강도 차이를 평가했습니다.",
+      "primary_category": "surgery",
+      "tags": [
+        "orthopedics",
+        "surgery"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "canine tibial fracture fixation biomechanics",
+      "study_design": "prospective",
+      "sample_size": 12,
+      "sample_size_quote": "Twelve paired tibiae from large-breed dogs were examined.",
+      "objective": "대형견 경골 골절 간격 모델에서 단일 3.5 mm locking plate, 3.5 LP와 2.8 mm intramedullary pin 병합 고정, 그리고 두 개의 2.0 mm 또는 2.7 mm orthogonal locking plates를 사용한 이차 고정 방법들의 기계적 강도를 비교하는 것이 목표였다.",
+      "study_methods": "12쌍의 대형견 경골을 무작위 블록 설계로 네 그룹으로 분류하였다. 각 그룹에서 3.5 mm locking plate 단독(3.5 LP), 3.5 LP와 2.8 mm intramedullary pin 병합(3.5 LP/2.8 IM pin), 두 개의 2.0 mm orthogonal locking plates (3.5/2.0 LP), 두 개의 2.7 mm orthogonal locking plates (3.5/2.7 LP)를 사용하였다. 네 점 굽힘과 비틀림의 비파괴적 테스트 및 전후방(크라니오코달) 및 측내외(라테로메디알) 굽힘에서 파괴적 시험을 실시했다.",
+      "one_sentence_summary": "대형견 12쌍의 경골을 이용해 3.5 mm locking plate 단독, 3.5 LP와 2.8 mm intramedullary pin 병합, 2.0 mm 또는 2.7 mm orthogonal locking plates 병합을 비교한 전향적 연구이다. 비파괴적 비틀림 시험에서 3.5/2.7 LP 그룹이 가장 높은 torsional stiffness를 보였고(p < 0.001), 크라니오코달 굽힘 파괴 시험에서 3.5/2.7 LP가 가장 높은 yield stiffness와 bending moment를 나타내었다(각 비교군 대비 p ≤ 0.041). 라테로메디알 굽힘에서는 3.5 LP/2.8 IM pin 그룹이 가장 높은 yield angle을 가졌다(p ≤ 0.020).",
+      "key_results": [
+        {
+          "result": "3.5/2.7 LP 그룹이 비파괴적 비틀림 시험에서 다른 그룹보다 유의하게 높은 torsional stiffness를 보였다.",
+          "evidence_quote": "In the non-destructive tests, the 3.5/2.7 LP had higher torsional stiffness than the others (p < 0.001)."
+        },
+        {
+          "result": "크라니오코달 굽힘 파괴 시험에서 3.5/2.7 LP는 yield stiffness와 bending moment에서 3.5 LP, 3.5 LP/2.8 IM pin, 3.5/2.0 LP 모두에 비해 유의하게 높았다.",
+          "evidence_quote": "In the destructive tests with the craniocaudal bending, the 3.5/2.7 LP had higher yield stiffness (vs. 3.5 LP, p = 0.002; vs. 3.5 LP/2.8 IM pin, p = 0.041; vs. 3.5/2.0 LP, p = 0.021) and bending moment (vs. 3.5 LP, p = 0.002; vs. 3.5 LP/2.8 IM pin, p = 0.017; vs. 3.5/2.0 LP, p = 0.038) than the others."
+        },
+        {
+          "result": "라테로메디알 굽힘 시험에서 3.5 LP/2.8 IM pin 그룹이 3.5/2.0 LP와 3.5/2.7 LP에 비해 유의하게 높은 yield angle을 보였다.",
+          "evidence_quote": "In lateromedial bending, the 3.5 LP/2.8 IM pin had a higher yield angle than the other constructs (vs. 3.5/2.0 LP, p = 0.020; vs. 3.5/2.7 LP, p = 0.012)."
+        }
+      ],
+      "authors_conclusion": "3.5/2.7 LP를 사용한 orthogonal plating 기법이 가장 강한 구조물을 형성하며, 시험한 다른 이차 고정 방식에 비해 기계적 이점이 있을 수 있다고 결론지었다.",
+      "clinical_takeaway": "대형견 경골 골절 치료 시 3.5 mm locking plate와 2.7 mm orthogonal locking plate의 병합 고정은 더 높은 torsional stiffness와 yield stiffness, bending moment를 보여 가장 강인한 고정법이 될 수 있다. 이는 특히 부하에 대한 내구성면에서 기계적 안정성이 중요시되는 증례에서 적용할 수 있는 근거가 된다. 그러나 본 연구는 실험적 골절 간격 모델에 한정되어 임상적 골절 변형 및 골유합 과정과는 차이가 있을 수 있으므로 개별 환자 상황과 임상 판단이 필요하다.",
+      "limitations": [
+        "임상 현장에서 발생하는 다양한 골절 조건이나 골 유합 환경과 차이가 있는 실험실 모델임",
+        "소규모 샘플(12쌍)로 일반화에 제한이 있음",
+        "단기간 기계적 강도 평가에 집중, 장기 생체적합성 및 임상 결과는 평가하지 않음",
+        "abstract-only 증거로 전체 논문 내용 부족"
+      ],
+      "recommended": true,
+      "recommendation_reason": "직접적인 대형견 경골 골절 모델에 기반한 기계적 비교 분석으로, 수술적 골절 고정 시 고정법 선택에 실질적 참고가 되는 구체적 수치와 차등을 제공하므로 임상적 근거로 권장한다.",
+      "id": "doi:10.1055/a-2817-6823",
+      "discovered_at": "2026-11-15 02:38:27.091475+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41812685/",
+      "summary_generated_at": "2026-12-26 02:58:35.952027+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -16281,19 +16416,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 373
+        "received": 372
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 497
+        "received": 437
       }
     },
-    "started_at": "2026-12-25T03:03:10.344146+00:00",
-    "since": "2026-11-10",
-    "processed": 4,
+    "started_at": "2026-12-26T02:57:52.868085+00:00",
+    "since": "2026-11-11",
+    "processed": 2,
     "refreshed": 0,
-    "failed": 14,
-    "deferred": 1425,
-    "finished_at": "2026-12-25T03:26:07.083716+00:00"
+    "failed": 29,
+    "deferred": 1412,
+    "finished_at": "2026-12-26T03:02:18.523374+00:00"
   }
 }
