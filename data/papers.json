@@ -1,9 +1,66 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T03:02:18.733948+00:00",
-  "last_successful_collection": "2026-12-26T02:57:52.868033Z",
+  "generated_at": "2026-12-27T02:37:12.479917+00:00",
+  "last_successful_collection": "2026-12-27T02:32:45.727025Z",
   "mode": "live",
   "papers": [
+    {
+      "title": "Canine Immune Response Evaluation Criteria in Solid Tumours (ciRECIST): A Consensus Modification of the Veterinary Cooperative Oncology Group (cRECIST v1.0) for Use in Canine Trials Testing Immunotherapeutics.",
+      "journal": "Veterinary and Comparative Oncology",
+      "journal_id": "vco",
+      "publication_date": "2026-12-25",
+      "online_publication_date": "2026-12-25",
+      "publication_date_raw": "2026-Dec-25",
+      "doi": "10.1111/vco.70136",
+      "pmid": "43242327",
+      "pmcid": null,
+      "publisher_url": "https://doi.org/10.1111/vco.70136",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43242327/",
+      "source": "pubmed",
+      "clinical_relevance": "indirect",
+      "relevance_reason": "이 연구는 canine immunotherapy trials에서 치료 반응 평가 기준을 표준화하기 위한 새로운 평가 체계(ciRECIST)를 제안하고 있으나, 임상에서 직접 적용할 치료 결과 분석이나 환자 예후와 같은 임상적 치료 효과 검증 결과는 포함하고 있지 않습니다. 따라서 임상적 직접 적용보다는 연구 및 임상 시험 설계에 참고하는 간접적인 근거로 활용됩니다.",
+      "primary_category": "oncology",
+      "tags": [
+        "oncology",
+        "internal_medicine"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "immune response evaluation in canine solid tumours",
+      "study_design": "other",
+      "sample_size": null,
+      "sample_size_quote": null,
+      "objective": "개에서 면역치료제 시험 시 종양 반응 평가를 표준화하기 위해 canine immune RECIST(ciRECIST)를 개발하고, 기존 cRECIST v1.0과의 차별점을 기술하는 것이 목적입니다.",
+      "study_methods": "기존 canine Response Evaluation Criteria in Solid Tumours (cRECIST v1.0)을 기반으로, 인간 면역치료 평가 기준인 immune RECIST(iRECIST)를 참고하여 면역치료에 특화된 평가체계 ciRECIST를 제안하였습니다. ciRECIST는 새로운 평가 개념(iUPD, iCPD, iCPD 후 면역 지연 반응 등)을 포함하고, cRECIST v1.0과 ciRECIST 평가를 병행하여 기록하도록 설계되었습니다. 본 연구는 제안과 개념 소개에 한정되고, 전향적 유효성 검증은 수행되지 않았습니다.",
+      "one_sentence_summary": "이 연구는 개에서 면역항암치료 시험 중 종양 반응 평가의 정확성을 높이기 위해 기존 cRECIST v1.0을 면역치료 특성에 맞게 수정한 canine immune RECIST(ciRECIST)를 제안하였습니다. ciRECIST는 면역치료에서 흔히 관찰되는 pseudoprogression을 구별하기 위해 최초 진행반응 후 확인평가(iUPD, iCPD)를 요구하며, 새로운 병변과 기존 병변을 별도로 기록하는 등 면역치료 반응 패턴을 고려한 평가 체계를 포함합니다. 다만, 제안된 평가 기준은 임상 적용 이전에 전향적 검증이 필요하며 현재 임상시험 데이터 수집 및 보고에 활용 가능하다는 점을 한계로 갖고 있습니다.",
+      "key_results": [
+        {
+          "result": "cRECIST v1.0과 병행하여 ciRECIST 반응을 각 평가 시점에 기록할 것을 권고한다.",
+          "evidence_quote": "Like iRECIST, ciRECIST is intended to standardize trial data collection and reporting rather than to guide clinical practice, and recommends recording cRECIST v1.0 and ciRECIST responses in parallel at each assessment time point."
+        },
+        {
+          "result": "ciRECIST는 전향적 유효성 검증이 필요하다.",
+          "evidence_quote": "Prospective validation will be required before ciRECIST can be considered an established standard for canine response assessment."
+        }
+      ],
+      "authors_conclusion": "개 임상 면역항암제 시험에서 표준화된 치료 반응 평가를 가능케 하는 ciRECIST를 제안하였으나, 이는 임상 진료 지도보다는 시험 데이터 수집을 위한 도구이며, 전향적 검증 없이는 확립된 표준으로 간주할 수 없다는 점을 강조하였다.",
+      "clinical_takeaway": "개에서 면역치료제를 평가할 때 기존 cRECIST v1.0 기준만을 사용할 경우, pseudoprogression으로 인한 오진단 가능성이 있습니다. 이번 연구에서 제안된 ciRECIST는 iUPD, iCPD와 같은 면역반응 특이 평가를 도입하여 이러한 문제를 완화하려고 하며, 임상 시험에서 면역치료 반응을 보다 정확히 측정할 수 있는 표준화된 체계를 제공합니다. 다만, 이 평가지침은 아직 임상적 검증이 부족하여 진료 현장 적용보다 연구 및 임상 시험 설계 시 참고용으로 활용해야 하며, 반드시 기존 평가와 병행 기록하는 것이 권장됩니다. 따라서 개 면역항암 치료 반응 모니터링 시 사용 시 신중한 해석과 추가 연구가 필요합니다.",
+      "limitations": [
+        "본 연구는 ciRECIST의 제안 및 개념 소개에 한정되어 있으며, 전향적 임상 시험 또는 실제 임상 적용에서의 유효성 및 신뢰성 검증이 이루어지지 않았다.",
+        "제안된 평가 기준이 임상 진료 가이드라인으로 개발된 것이 아니라 임상 시험 데이터 수집 보조 도구임을 명확히 해야 한다.",
+        "표본 크기 및 구체적인 임상 시험 데이터가 없어 임상 치료 결과와의 직접적인 연관성 평가가 불가능하다.",
+        "초록 정보만 제공되어 상세 연구방법 및 통계 분석 내용이 부족하다."
+      ],
+      "recommended": false,
+      "recommendation_reason": null,
+      "id": "doi:10.1111/vco.70136",
+      "discovered_at": "2026-12-27 02:32:46.659642+00:00",
+      "evidence_source": "abstract",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43242327/",
+      "summary_generated_at": "2026-12-27 02:33:35.748099+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
     {
       "title": "Feline scapular fractures: classification, management and long-term outcomes in 23 cats (2010-2024).",
       "journal": "Journal of Small Animal Practice",
@@ -16416,19 +16473,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 372
+        "received": 369
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 437
+        "received": 410
       }
     },
-    "started_at": "2026-12-26T02:57:52.868085+00:00",
-    "since": "2026-11-11",
-    "processed": 2,
+    "started_at": "2026-12-27T02:32:45.727079+00:00",
+    "since": "2026-11-12",
+    "processed": 1,
     "refreshed": 0,
-    "failed": 29,
-    "deferred": 1412,
-    "finished_at": "2026-12-26T03:02:18.523374+00:00"
+    "failed": 17,
+    "deferred": 1425,
+    "finished_at": "2026-12-27T02:37:12.291668+00:00"
   }
 }
