@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T02:37:12.479917+00:00",
-  "last_successful_collection": "2026-12-27T02:32:45.727025Z",
+  "generated_at": "2026-12-28T03:01:52.854037+00:00",
+  "last_successful_collection": "2026-12-28T02:51:02.780837Z",
   "mode": "live",
   "papers": [
     {
@@ -15946,6 +15946,76 @@
       "analysis_model": "gpt-4.1-mini"
     },
     {
+      "title": "Effect of the sodium glucose transporter-2 inhibitor dapagliflozin on urine and blood biomarkers in dogs with heart disease.",
+      "journal": "Journal of Veterinary Internal Medicine",
+      "journal_id": "jvim",
+      "publication_date": "2026-03-02",
+      "online_publication_date": null,
+      "publication_date_raw": "2026-Mar-02",
+      "doi": "10.1093/jvimsj/aalag036",
+      "pmid": "41802285",
+      "pmcid": "PMC12971008",
+      "publisher_url": "https://doi.org/10.1093/jvimsj/aalag036",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41802285/",
+      "source": "pubmed",
+      "clinical_relevance": "direct",
+      "relevance_reason": "본 연구는 심장 질환이 있는 반려견에서 sodium glucose transporter-2 inhibitor (SGLT2i)인 dapagliflozin의 단기간 경구 투여가 안전하며 생체 지표에 미치는 영향을 직접 조사하여 임상 적용 가능성을 평가하였다.",
+      "primary_category": "internal_medicine",
+      "tags": [
+        "internal_medicine",
+        "cardiology"
+      ],
+      "species": [
+        "dog"
+      ],
+      "disease_or_topic": "Heart disease in dogs",
+      "study_design": "prospective",
+      "sample_size": 10,
+      "sample_size_quote": "Data from the remaining 10 dogs were analyzed.",
+      "objective": "심장 질환이 있는 반려견에서 dapagliflozin이 소변 내 glucose 및 sodium 농도와 혈액 및 소변의 산화 및 염증 바이오마커에 미치는 영향을 탐색하고, 안전성 및 잠재적 작용 기전에 대한 통찰을 제공하고자 하였다.",
+      "study_methods": "5~7일간 dapagliflozin을 0.45~1 mg/kg/일 경구 투여한 심장 질환을 가진 10마리의 내원 반려견을 대상으로, 투여 전후에 혈액과 소변에서 glucose, sodium, potassium, creatinine 농도 및 다양한 산화 및 염증 바이오마커를 평가하였다. 비뚤림 없는 다기관 전향적 오픈라벨 연구로 진행되었으며, 기존 심장 약물들은 최소 7일 전부터 용량 변경이 없도록 하였고, 투여 후 부작용과 품질 지수 변화를 모니터링하였다.",
+      "one_sentence_summary": "심장 질환을 가진 10마리의 내원견을 대상으로 단기간(5-7일) 경구 dapagliflozin (0.45-1 mg/kg/일)을 투여한 전향적 연구에서, uGlu 농도가 유의하게 (+3102 mg/dL) 증가하고 FEGlu가 급격히 증가했으나 uNa 및 FENa는 변화하지 않았다. 혈중 total thiol 농도는 증가하여 항산화 효과가 암시되었으며, 심각한 부작용은 관찰되지 않았다. 이 연구는 dapagliflozin이 반려견에서 잘 견딜 수 있으며 이뇨 및 나트륨 배설 이외의 대사적 및 항염증적 효과의 가능성을 제시한다.",
+      "key_results": [
+        {
+          "result": "단기간 dapagliflozin 치료 후 uGlu 농도가 baseline 14 mg/dL (IQR 2-19)에서 치료 효과로 +3102 mg/dL (IQR 2390-4387)로 유의하게 증가하였다 (P = .002).",
+          "evidence_quote": "A treatment effect was observed for uGlu (baseline, 14 mg/dL; IQR, 2-19 mg/dL; treatment effect +3102 mg/dL; IQR, 2390-4387 mg/dL; P = .002)"
+        },
+        {
+          "result": "uNa 농도는 baseline 75 mmol/L (IQR 28-129)에서 치료 후 -41 mmol/L (IQR -96-21)로 변화하였으나 통계적으로 유의하지 않았다 (P = .12).",
+          "evidence_quote": "but not for uNa (baseline, 75 mmol/L; IQR, 28-129 mmol/L; treatment effect, -41 mmol/L; IQR, -96-21 mmol/L; P = .12)"
+        },
+        {
+          "result": "혈중 total thiol 농도가 baseline 145 μmol/L (SD 32)에서 +7 μmol/L (SD 9) 증가하여 항산화 효과가 추론되었다 (P = .04).",
+          "evidence_quote": "Serum total thiol concentration increased (baseline, 145 μmol/L; SD, 32 μmol/L; treatment effect, +7 μmol/L; SD, 9 μmol/L; P = .04)"
+        },
+        {
+          "result": "단기간의 dapagliflozin 경구 투여 동안 심혈관 및 신장 기능 지표인 sNa, sCr, BUN, NT-proBNP는 유의한 변화가 없었고 심한 혈당 저하, 케토산증, 또는 기타 심각한 부작용은 관찰되지 않았다.",
+          "evidence_quote": "Serious adverse effects, including hypoglycemia or ketoacidosis, were not observed."
+        },
+        {
+          "result": "염증 및 산화 바이오마커 중 haptoglobin과 total thiol에서 치료 후 유의한 증가가 관찰되어 항염증 및 항산화 작용이 암시되었다.",
+          "evidence_quote": "a treatment effect on the anti-inflammatory biomarker haptoglobin and antioxidative stress biomarker total thiol was observed."
+        }
+      ],
+      "authors_conclusion": "단기간 0.47~0.96 mg/kg/일 경구 dapagliflozin 투여는 강아지 심장 질환 환자에서 잘 견뎌졌으며, glucosuria를 유발하였으나 natriuresis는 나타나지 않았다. 따라서 반려견에서도 SGLT2i의 임상적 이점은 비-나트륨성 기전, 즉 항염증, 항산화 또는 대사적 효과를 포함할 수 있음을 시사한다.",
+      "clinical_takeaway": "이 연구는 심장 질환을 가진 반려견에서 dapagliflozin의 단기간 경구 투여가 안전하며, 주요 혈액 및 소변 생체지표 개선 없이도 유의한 glucosuria를 유도한다는 사실을 보여준다. uNa 및 FENa의 변화가 없다는 점에서, dapagliflozin의 이점은 나트륨 배설 증대에 기인하는 것이 아니라 항산화 및 항염증 작용과 같은 대사적 기전일 수 있음을 시사한다. 이를 토대로 반려견 심장 질환에서 SGLT2i는 기존 루프 이뇨제와 병용할 때 추가적인 치료적 이점을 제공할 가능성이 크며, 향후 장기 임상시험에서 대사, 산화 및 염증 바이오마커를 포함한 광범위한 평가가 필요하다. 다만, 본 연구는 소수의 개체 및 단기간 평가로 한계가 있으므로 장기 안전성과 유효성에 대한 추가 연구가 요구된다.",
+      "limitations": [
+        "소수의 반려견(10마리)만 포함된 전향적 비대조 연구이며, 짧은(5-7일) 투여 기간으로 장기 안전성 및 임상 효능 평가에는 한계가 있음.",
+        "개체별 심장 질환 종류와 배경 치료가 다양하여 개별 질환군별 효과 평가가 이루어지지 않음.",
+        "대조군이 없고 무작위 배정 없이 오픈라벨 디자인으로, 위약 효과 및 기타 교란 요인 가능성을 완전히 배제할 수 없음.",
+        "품질 지수 변화 및 일부 임상 변수를 간략히 평가했으나, 임상증상 개선 여부에 대한 구체적 자료 부족.",
+        "혈액 및 소변 케톤체 평가가 일부에 한정되어 대사학적 영향에 대한 추가 분석 필요."
+      ],
+      "recommended": true,
+      "recommendation_reason": "본 연구는 심장 질환을 가진 내원 반려견을 대상으로 직접 경구 dapagliflozin 투여 후 생화학적 및 바이오마커 변화를 체계적으로 측정하여 안전성과 작용 기전을 탐색하였고, 임상 적용 가능성이 높은 일차 근거를 제공하므로 임상 현장에 직접 활용 가능한 정보로 추천한다.",
+      "id": "doi:10.1093/jvimsj/aalag036",
+      "discovered_at": "2026-09-16 01:13:36.196349+00:00",
+      "evidence_source": "full_text",
+      "evidence_url": "https://europepmc.org/articles/PMC12971008",
+      "summary_generated_at": "2026-12-28 02:57:26.879093+00:00",
+      "analysis_model": "gpt-4.1-mini"
+    },
+    {
       "title": "Utility of the ACTH/cortisol ratio for differentiating pituitary microadenomas from macroadenomas in dogs with pituitary-dependent hypercortisolism.",
       "journal": "Journal of Veterinary Internal Medicine",
       "journal_id": "jvim",
@@ -16473,19 +16543,19 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 369
+        "received": 361
       },
       "europe_pmc": {
         "status": "ok",
         "received": 410
       }
     },
-    "started_at": "2026-12-27T02:32:45.727079+00:00",
-    "since": "2026-11-12",
+    "started_at": "2026-12-28T02:51:02.780896+00:00",
+    "since": "2026-11-13",
     "processed": 1,
     "refreshed": 0,
-    "failed": 17,
+    "failed": 16,
     "deferred": 1425,
-    "finished_at": "2026-12-27T02:37:12.291668+00:00"
+    "finished_at": "2026-12-28T03:01:52.697658+00:00"
   }
 }
