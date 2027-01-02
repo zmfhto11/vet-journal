@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T03:47:35.548772+00:00",
-  "last_successful_collection": "2027-01-01T03:47:10.504329Z",
+  "generated_at": "2027-01-02T03:28:25.195471+00:00",
+  "last_successful_collection": "2027-01-02T03:28:06.653126Z",
   "mode": "live",
   "papers": [
     {
@@ -16862,20 +16862,20 @@
     "sources": {
       "pubmed": {
         "status": "ok",
-        "received": 344
+        "received": 341
       },
       "europe_pmc": {
         "status": "ok",
-        "received": 380
+        "received": 345
       }
     },
-    "started_at": "2027-01-01T03:47:10.504366+00:00",
-    "since": "2026-11-17",
+    "started_at": "2027-01-02T03:28:06.653191+00:00",
+    "since": "2026-11-18",
     "processed": 0,
     "refreshed": 0,
     "failed": 1,
     "deferred": 1447,
     "api_error": "openai_http_429_credit_balance_exhausted",
-    "finished_at": "2027-01-01T03:47:35.365315+00:00"
+    "finished_at": "2027-01-02T03:28:25.064525+00:00"
   }
 }
